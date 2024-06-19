@@ -260,7 +260,10 @@ Op basis van de uitkomst van de FunderScan kunnen verschillende risiconiveaus en
 
 ## Applicatie
 
-FunderMaps biedt de mogelijkheid om meetwaarden in te vullen en eventueel aan te vullen met bekende gegevens zoals pandzakkingsdata. De beoordeling wordt geautomatiseerd uitgevoerd, maar het is ook mogelijk om de uitkomst te overrule, mits onderbouwd. Alle metingen en interpretaties worden op een kaart weergegeven en er kan een rapport worden gegenereerd. Er is een applicatie in ontwikkeling die helpt om buiten de meetwaarden in te voeren. Alle bromgegevens als metingen worden gekoppeld pandniveau zijn te downloaden.
+FunderMaps biedt de mogelijkheid om meetwaarden in te vullen en eventueel aan te vullen met bekende gegevens zoals pandzakkingsdata. Naast invullen kan data ook worden ingelezen vanuit deze excelfile: 
+[template_gevelscans_12062024.xlsx](https://github.com/user-attachments/files/15905656/template_gevelscans_12062024.xlsx)
+
+De beoordeling wordt geautomatiseerd uitgevoerd, maar het is ook mogelijk om de uitkomst te overrule, mits onderbouwd. Alle metingen en interpretaties worden op een kaart weergegeven en er kan een rapport worden gegenereerd. Er is een applicatie in ontwikkeling die helpt om buiten de meetwaarden in te voeren. Alle bromgegevens als metingen worden gekoppeld pandniveau zijn te downloaden.
 
 ![image](https://github.com/Laixer/FunderMaps/assets/46600362/d30409c9-c7e2-4aa5-bbeb-bd336319f0ea)
 
