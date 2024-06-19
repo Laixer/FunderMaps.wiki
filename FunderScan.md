@@ -1,8 +1,29 @@
+# Inleiding
+
+De FunderScan is een set bestaande metingen uit de KCAF-richtlijn "Funderingen onder gebouwen" die samen een nieuwe methodiek vormen, speciaal ontworpen om een snelle en effectieve indicatie van de funderingstoestand mogelijk te maken aan de hand van de gevelconditie en positie van een gebouw. Deze aanpak erkent dat uitwendige metingen van een gebouw een belangrijke indicator kunnen zijn voor het inschatten van onderliggende funderingsproblemen.
+
+Referentie van de norm: Richtlijn "Funderingen onder gebouwen", uitgegeven door het Kennis Centrum Aanpak Funderingsproblematiek (KCAF).
+
+De uitkomst van een FunderScan is conform het stoplichtmodel A-E, maar wordt samengevat naar een Laag, Midden of Hoog risico en geeft een bijhorend handelingsperspectief. Deze adviezen variëren van geen actie tot het herhalen van de FunderScan over 5 jaar (monitoring) of het uitbreiden van de FunderScan naar een compleet funderingsonderzoek. De onderdelen van de FunderScan zijn alle onderdeel van een compleet funderingsonderzoek. Opschaling naar een volledig onderzoek is daarmee goed mogelijk tegen lage kosten.
+
+## Overzicht FunderScan Onderdelen
+
+| Onderdeel                        | Beschrijving                                                                         | Paragraaf in de Norm |
+|----------------------------------|--------------------------------------------------------------------------------------|----------------------|
+| Basisgegevens- en archiefonderzoek | Verzamelen van beschikbare relevante informatie over het pand, de fundering en de bodemopbouw | 2.1                  |
+| Visuele inspectie pand           | Inventariseren van zichtbare aspecten die duiden op verminderd functioneren van de fundering | 2.2                  |
+| Scheefstandsmetingen             | Metingen van gevelelementen om vervormingen vast te stellen                           | 2.3                  |
+| Hoogtemetingen                   | Vaststellen van absolute zakking en zakkingssnelheid                                  | 2.4                  |
+| Omgevingsfactoren                | Verkrijgen van informatie over de directe omgevingsfactoren                           | 2.5                  |
+| Funderingsinspectie              | Inspectie van de funderingsconstructie op representatieve plaatsen                    | 2.6                  |
+
+In aanvulling op de FunderScan kunnen gegevens uit de FunderMaps-database zoals funderingstypes, archiefgegevens, bouwkundige eenheden en pandzakkingsnelheden uit satellietdata worden gebruikt, indien beschikbaar, om de databeschikbaarheid te vergroten.
+
+Een uniek aspect van de FunderScan is het beoordelingsschema dat wordt gebruikt. Dit schema analyseert de verzamelde gegevens om een uniforme risicobeoordeling te genereren. Dit resulteert in een duidelijk en nauwkeurig inzicht in de gezondheid van de fundering van het gebouw, gebaseerd op de staat van de gevel.
+
+Het eindresultaat is een snelle en efficiënte manier om funderingsproblemen op te sporen en te beoordelen, wat van onschatbare waarde is voor vastgoedeigenaren, bouwinspecteurs, ingenieurs en andere professionals in de bouwsector. Naast deze geautomatiseerde beoordeling is er ook ruimte voor deskundig oordeel om een risico te duiden en te bepalen. Dat betekent dat er van de beoordeling afgeweken kan worden indien onderbouwd.
+
 Tot juni 2024 was de werktitel van dit product "GevelScan", maar vanaf heden heet het "FunderScan".
-
-De FunderScan is een nieuw product dat speciaal is ontworpen om een snelle en effectieve indicatie van de funderingstoestand mogelijk te maken aan de hand van de gevelconditie van een gebouw. Deze aanpak erkent dat de gevel van een gebouw een cruciale indicator kan zijn van de onderliggende funderingsproblemen. Het systeem maakt gebruik van verschillende essentiële metingen die snel buiten bij een pand uitgevoerd kunnen worden. 
-
-In aanvulling op de FunderScan kunnen gegevens uit de FunderMaps-database, archiefgegevens en pandzakkingsnelheden uit satellietdata worden gebruikt, indien beschikbaar, om de databeschikbaarheid te vergroten.
 
 # Metingen
 
@@ -12,15 +33,14 @@ De verzamelde metingen worden beoordeeld volgens de beoordelingscriteria die zij
 Scheuren in de gevel kunnen een indicatie zijn van funderingsproblemen. Door het analyseren van de scheuren kunnen we de ernst van mogelijke funderingsproblemen inschatten. Voor de vijf varianten van de scheuren wordt de grootste meegenomen in de beoordeling.
 
 ### Beoordeling scheuren:
-| Scheuren       | Benaming         | Kleurcode Fundermaps | Database waarde in Fundermaps |
-|----------------|------------------|----------------------|-------------------------------|
-| 0              | Geen             |                      | none (BE=0)                   |
-| Haarscheuren   | zeer klein       | #D1FF33              | nil (BE=1)                    |
-| 0,5-1          | Klein            | #FFEC33              | small (BE=2)                  |
-| 1-3            | Matig            | #FFAC33              | mediocre (BE=3)               |
-| > 3            | Groot            | #FF5533              | big (BE=4)                    |
 
-`Naam FM: crack_ (numerieke waarden) indien niet bekend crack_type (type)`
+| Scheuren       | Benaming         |
+|----------------|------------------|
+| 0              | Geen             |
+| Haarscheuren   | Zeer klein       |
+| 0,5-1          | Klein            |
+| 1-3            | Matig            |
+| > 3            | Groot            |
 
 Deze indeling helpt bij het uniform beoordelen en interpreteren van scheuren in de gevels van gebouwen, wat essentieel is voor het vaststellen van de funderingsconditie.
 
@@ -28,29 +48,27 @@ Deze indeling helpt bij het uniform beoordelen en interpreteren van scheuren in 
 Deze meting beoordeelt de verticaliteit van de gevel en kan aangeven of er beweging in de fundering is opgetreden die tot scheuren of kanteling van de gevel heeft geleid. Loodmetingen worden bij voorkeur uitgevoerd met een waterpas van 2 meter, een theodoliet of een tachymeter (meetnauwkeurigheid ± 10 mm). Hiermee wordt de scheefstand, of deze nu naar voren of naar achteren is, gemeten en eventuele bolling in de gevel gedetecteerd. De afwijking van het lood wordt gemeten in millimeters en vervolgens gedeeld door de hoogte van de gevel om de mate van scheefstand in millimeters per meter (mm/m) te bepalen.
 
 ### Beoordeling loodmeting:
-| Rotatie         | Schadetypering  | Benaming        | Kleurcode Fundermaps | Database waarde in Fundermaps |
-|-----------------|-----------------|-----------------|-----------------------|------------------------------|
-| < 1:300         | Geen            | Nihil           | #42FF33               | nil (BE=0)                   |
-| 1:300 tot 1:200 | Architectonisch | Klein           | #D1FF33               | small (BE=1)                 |
-| 1:200 tot 1:100 | Architectonisch | Matig           | #FFEC33               | mediocre (BE=2)              |
-| 1:100 tot 1:75  | Constructief    | Groot           | #FFAC33               | big (BE=3)                   |
-| > 1:75          | Constructief    | Zeer groot      | #FF5533               | very_big (BE=4)              |
 
-`Naam FM: skewed_perpendicular (numerieke waarden) indien niet bekend facade_skewed_perpendicular (type)`
+| Rotatie         | Schadetypering  | Benaming        |
+|-----------------|-----------------|-----------------|
+| < 1:300         | Geen            | Nihil           |
+| 1:300 tot 1:200 | Architectonisch | Klein           |
+| 1:200 tot 1:100 | Architectonisch | Matig           |
+| 1:100 tot 1:75  | Constructief    | Groot           |
+| > 1:75          | Constructief    | Zeer groot      |
 
 ## Lintvoegwaterpassing
 Door het meten van de hoogteverschillen in de lintvoegen kunnen eventuele zettingen in de fundering worden opgemerkt. Bij een lintvoegwaterpassing, die uitgevoerd wordt met een baak of een slangenwaterpas (meetnauwkeurigheid ± 2,5 mm), wordt het verschil in zetting tussen bouwmuren of andere relevante meetpunten gemeten. Het totale verschil in zetting (mm) wordt vervolgens gedeeld door de afstand tussen de meetpunten (m) om de mate van scheefstand in millimeters per meter (mm/m) te bepalen.
 
 ### Beoordeling lintvoegwaterpassing:
-| Rotatie         | Schadetypering  | Benaming        | Kleurcode Fundermaps | Database waarde in Fundermaps |
-|-----------------|-----------------|-----------------|-----------------------|------------------------------|
-| < 1:300         | Geen            | Nihil           | #42FF33               | nil                          |
-| 1:300 tot 1:200 | Architectonisch | Klein           | #D1FF33               | small                        |
-| 1:200 tot 1:100 | Architectonisch | Matig           | #FFEC33               | mediocre                     |
-| 1:100 tot 1:75  | Constructief    | Groot           | #FFAC33               | big                          |
-| > 1:75          | Constructief    | Zeer groot      | #FF5533               | very_big                     |
 
-`Naam FM: skewed_parallel (numerieke waarde) indien niet bekend facade_skewed_parallel (type)`
+| Rotatie         | Schadetypering  | Benaming        |
+|-----------------|-----------------|-----------------|
+| < 1:300         | Geen            | Nihil           |
+| 1:300 tot 1:200 | Architectonisch | Klein           |
+| 1:200 tot 1:100 | Architectonisch | Matig           |
+| 1:100 tot 1:75  | Constructief    | Groot           |
+| > 1:75          | Constructief    | Zeer groot      |
 
 **Beoordeling scheefstand**
 Als er een scheefstand gemeten is in millimeters per meter (mm/m), moet deze worden omgezet naar de verhouding zoals vastgelegd in de richtlijn voor funderingsonderzoek. Deze omzetting zorgt ervoor dat de resultaten in lijn zijn met de gevestigde normen en op de correcte manier geïnterpreteerd kunnen worden.
@@ -75,44 +93,44 @@ Voor dit voorbeeld betekent dit een beoordeling van:
 
 Middels Remote Monitoring (satellietdata) kan het zakkingsgedrag van panden over meerdere jaren worden gemeten. Deze zakkingsmetingen worden uitgevoerd met behulp van InSAR-technologie (Interferometric Synthetic Aperture Radar), die de bewegingen van het aardoppervlak nauwkeurig in kaart brengt. De zakkingssnelheid per pand wordt bepaald over het langlopend gemiddelde van de meetdata.
 
-### Beoordeling pandzakkingsnelheid:
-| Zakking [mm/jaar] | Benaming       | Kleurcode Fundermaps | Database waarde in Fundermaps |
-|-------------------|----------------|----------------------|-------------------------------|
-| 0,0-0,5           | Nihil          | #42FF33              | nil                           |
-| 0,5-2             | Klein          | #D1FF33              | small                         |
-| 2-3               | Matig          | #FFEC33              | mediocre                      |
-| 3-4               | Groot          | #FFAC33              | big                           |
-| > 4               | Zeer groot     | #FF5533              | very_big                      |
+### Beoordeling pandzakkingsnelheid
+
+| Zakking [mm/jaar] | Benaming       |
+|-------------------|----------------|
+| 0,0-0,5           | Nihil          |
+| 0,5-2             | Klein          |
+| 2-3               | Matig          |
+| 3-4               | Groot          |
+| > 4               | Zeer groot     |
 
 ## Absolute zakking
 Deze wordt verkregen uit de lintvoegwaterpassing. Een pand kan rechtstandig zakken maar daardoor binnen een bouweenheid wel problemen ondervinden. Deze meting helpt bij het vaststellen van de absolute zakking van een pand, zelfs als het pand zelf geen scheefstand vertoont.
 
 De verzamelde metingen worden beoordeeld volgens de beoordelingscriteria die zijn vastgesteld door de KCAF/F3o-richtlijn. Dit zorgt ervoor dat de analyse van de gegevens gebeurt volgens de formele richtlijn.
 
-### Beoordeling absolute zakking:
-| Zakking [mm] | Benaming       | Kleurcode Fundermaps | Database waarde in Fundermaps |
-|---------------|----------------|----------------------|-------------------------------|
-| <10           | Nihil          | #42FF33              | nil                           |
-| 10-30         | Klein          | #D1FF33              | small                         |
-| 30-50         | Matig          | #FFEC33              | mediocre                      |
-| 50-70         | Groot          | #FFAC33              | big                           |
-| > 70          | Zeer groot     | #FF5533              | very_big                      |
+### Beoordeling absolute zakking
 
-Naam FM: absolute_settlement (numerieke waarden) indien niet bekend settlement_type (type)
+| Zakking [mm] | Benaming       |
+|--------------|----------------|
+| < 10         | Nihil          |
+| 10-30        | Klein          |
+| 30-50        | Matig          |
+| 50-70        | Groot          |
+| > 70         | Zeer groot     |
 
 # Beoordeling en Interpretatie
 
-Voor de beoordeling en interpretatie van de FunderScan wordt een beoordelingsschema gebruikt. Dit schema beoordeelt de beschikbare meetgegevens om een uniforme risicobeoordeling te genereren. Het eindresultaat is een snelle en efficiënte manier om funderingsproblemen op te sporen en te beoordelen. Naast deze geautomatiseerde beoordeling is er ook ruimte voor deskundig oordeel om een risico te duiden en te bepalen. Dit betekent dat er, indien onderbouwd, van de beoordeling kan worden afgeweken. De uitkomst van een FunderScan is conform het stoplichtmodel A-E, maar dient te worden samengevat naar een Laag, Midden of Hoog risico.
+Voor de beoordeling en interpretatie van de FunderScan wordt een beoordelingsschema gebruikt. Dit schema beoordeelt de beschikbare meetgegevens om een uniforme risicobeoordeling te genereren. De beoordeling wordt altijd eerst gedaan op pandniveau. Naast deze geautomatiseerde beoordeling is er ook ruimte voor interpretatie en het oordeel van deskundige om een risico te duiden en te bepalen. Dit betekent dat er, indien onderbouwd, van de beoordelingssystematiek kan worden afgeweken. De uitkomst van een FunderScan is conform het stoplichtmodel A-E, maar dient te worden samengevat naar een Laag, Midden of Hoog risico.
 
 Het uitgangspunt daarbij is:
 
-| Risico | Omschrijving                              | Kleurcode Fundermaps |
-|--------|-------------------------------------------|----------------------|
-| A      | Geen risico                               | #42FF33              |
-| B      | Laag risico                               | #D1FF33              |
-| C      | Midden risico                             | #FFEC33              |
-| D      | Hoog risico                               | #FFAC33              |
-| E      | Hoog risico met acute signalen            | #FF5533              |
+| Risico | Omschrijving                              |
+|--------|-------------------------------------------|
+| A      | Geen risico                               |
+| B      | Laag risico                               |
+| C      | Midden risico                             |
+| D      | Hoog risico                               |
+| E      | Hoog risico met acute signalen            |
 
 ## Beoordelingsschema 
 
@@ -187,15 +205,33 @@ Deze multicriteria analyse helpt bij het beoordelen van de funderingstoestand va
 ### Risicoklassen op basis van genormaliseerde eindscore
 De verdeling van de risicoklassen op basis van de S-curve:
 
-| Risico                     | Eindscore bereik | Kleurcode Fundermaps |
-|----------------------------|------------------|----------------------|
-| A (Geen risico)            | 0 - 1.16         | #42FF33              |
-| B (Laag risico)            | 1.16 - 2.52      | #D1FF33              |
-| C (Midden risico)          | 2.52 - 3.28      | #FFEC33              |
-| D (Verhoogd risico)        | 3.28 - 4.64      | #FFAC33              |
-| E (Verhoogd risico met acute signalen) | 4.64 - 5         | #FF5533              |
+| Risico | Omschrijving                              | Eindscore bereik |
+|--------|-------------------------------------------|------------------|
+| A      | Geen risico                               | 0 - 1.16         |
+| B      | Laag risico                               | 1.16 - 2.52      |
+| C      | Midden risico                             | 2.52 - 3.28      |
+| D      | Hoog risico                               | 3.28 - 4.64      |
+| E      | Hoog risico met acute signalen            | 4.64 - 5         |
 
 De S-curve gebruikt om een vloeiende overgang te creëren tussen de risicoklassen, waarbij het merendeel van de eindscore zich concentreert rond het midden van het bereik. Dit zorgt voor een realistische verdeling die rekening houdt met de natuurlijke variabiliteit van de eindscore.
+
+## Beoordeling op bouwblok
+Nadat alle panden een individuele beoordeling hebben gekregen, worden deze individuele beoordelingen gebruikt met dezelfde prioriteitsfactoren als bij de individuele panden. Vervolgens wordt een gewogen gemiddelde voor het hele bouwblok berekend.
+
+### Beoordelingsschema Bouwblok
+
+| Meetmethode            | Prioriteitsfactor | Berekening Bouwblok (voorbeeld)                             |
+|------------------------|-------------------|-------------------------------------------------------------|
+| Lintvoegwaterpassing   | 4                 | (Score pand A * 4 + Score pand B * 4 + Score pand C * 4 + ...) / aantal panden |
+| Absolute zakking       | 2                 | (Score pand A * 2 + Score pand B * 2 + Score pand C * 2 + ...)  / aantal panden |
+| Scheuranalyse          | 2                 | (Score pand A * 2 + Score pand B * 2 + Score pand C * 2 + ...)  / aantal panden |
+| Loodmeting             | 1                 | (Score pand A * 1 + Score pand B * 1 + Score pand C * 1 + ...)  / aantal panden |
+| Pandzakkingsnelheid    | 3                 | (Score pand A * 3 + Score pand B * 3 + Score pand C * 3 + ...)  / aantal panden |
+
+### Eindscore Normalisatie (bij ontbrekende metingen)
+
+- Als een meting ontbreekt, tel dan alleen de beschikbare prioriteitsfactoren op.
+- Bereken de gewogen totaalscore en deel deze door de som van de beschikbare prioriteitsfactoren.
 
 # Conclusie en advies
 
@@ -222,12 +258,80 @@ Op basis van de uitkomst van de FunderScan kunnen verschillende risiconiveaus en
 
 # FunderMaps
 
-FunderMaps biedt de mogelijkheid om meetwaarden in te vullen en eventueel aan te vullen met bekende gegevens zoals pandzakkingsdata. De beoordeling wordt geautomatiseerd uitgevoerd, maar het is ook mogelijk om de uitkomst te overrule, mits onderbouwd. Alle metingen en interpretaties worden op een kaart weergegeven en er kan een rapport worden gegenereerd. Er is een applicatie in ontwikkeling die helpt om buiten de meetwaarden in te voeren.
+## Applicatie
 
-# Aandachtspunten:
+FunderMaps biedt de mogelijkheid om meetwaarden in te vullen en eventueel aan te vullen met bekende gegevens zoals pandzakkingsdata. De beoordeling wordt geautomatiseerd uitgevoerd, maar het is ook mogelijk om de uitkomst te overrule, mits onderbouwd. Alle metingen en interpretaties worden op een kaart weergegeven en er kan een rapport worden gegenereerd. Er is een applicatie in ontwikkeling die helpt om buiten de meetwaarden in te voeren. Alle bromgegevens als metingen worden gekoppeld pandniveau zijn te downloaden.
 
-* Bouwbolok booerdeling
-* Handleingperspectieven ook o pkaart
-* Plaatsjes opneen vN KAART E INVOER
-* laten lezen doorFrank en Ben
-* Gemaakte scans vergelijken (gevoeligheid)
+![image](https://github.com/Laixer/FunderMaps/assets/46600362/d30409c9-c7e2-4aa5-bbeb-bd336319f0ea)
+
+
+## Technische documentatie FunderMaps
+
+**Beoordeling scheuren**
+
+| Scheuren       | Benaming         | Kleurcode Fundermaps | Database waarde in Fundermaps |
+|----------------|------------------|----------------------|-------------------------------|
+| 0              | Geen             |                      | none (BE=0)                   |
+| Haarscheuren   | Zeer klein       | #D1FF33              | nil (BE=1)                    |
+| 0,5-1          | Klein            | #FFEC33              | small (BE=2)                  |
+| 1-3            | Matig            | #FFAC33              | mediocre (BE=3)               |
+| > 3            | Groot            | #FF5533              | big (BE=4)                    |
+
+`Naam FM: crack_ (numerieke waarden) indien niet bekend crack_type (type)`
+
+**Beoordeling loodmeting**
+
+| Rotatie         | Schadetypering  | Benaming        | Kleurcode Fundermaps | Database waarde in Fundermaps |
+|-----------------|-----------------|-----------------|-----------------------|------------------------------|
+| < 1:300         | Geen            | Nihil           | #42FF33               | nil                          |
+| 1:300 tot 1:200 | Architectonisch | Klein           | #D1FF33               | small                        |
+| 1:200 tot 1:100 | Architectonisch | Matig           | #FFEC33               | mediocre                     |
+| 1:100 tot 1:75  | Constructief    | Groot           | #FFAC33               | big                          |
+| > 1:75          | Constructief    | Zeer groot      | #FF5533               | very_big                     |
+
+`Naam FM: skewed_perpendicular (numerieke waarden) indien niet bekend facade_skewed_perpendicular (type)`
+
+**Beoordeling lintvoegwaterpassing**
+
+| Rotatie         | Schadetypering  | Benaming        | Kleurcode Fundermaps | Database waarde in Fundermaps |
+|-----------------|-----------------|-----------------|-----------------------|------------------------------|
+| < 1:300         | Geen            | Nihil           | #42FF33               | nil                          |
+| 1:300 tot 1:200 | Architectonisch | Klein           | #D1FF33               | small                        |
+| 1:200 tot 1:100 | Architectonisch | Matig           | #FFEC33               | mediocre                     |
+| 1:100 tot 1:75  | Constructief    | Groot           | #FFAC33               | big                          |
+| > 1:75          | Constructief    | Zeer groot      | #FF5533               | very_big                     |
+
+`Naam FM: skewed_parallel (numerieke waarde) indien niet bekend facade_skewed_parallel (type)`
+
+**Beoordeling pandzakkingsnelheid**
+
+| Zakking [mm/jaar] | Benaming       | Kleurcode Fundermaps | Database waarde in Fundermaps |
+|-------------------|----------------|----------------------|-------------------------------|
+| 0,0-0,5           | Nihil          | #42FF33              | nil                           |
+| 0,5-2             | Klein          | #D1FF33              | small                         |
+| 2-3               | Matig          | #FFEC33              | mediocre                      |
+| 3-4               | Groot          | #FFAC33              | big                           |
+| > 4               | Zeer groot     | #FF5533              | very_big                      |
+
+**Beoordeling absolute zakking**
+
+| Zakking [mm]      | Benaming       | Kleurcode Fundermaps | Database waarde in Fundermaps |
+|-------------------|----------------|----------------------|-------------------------------|
+| < 10              | Nihil          | #42FF33              | nil                           |
+| 10-30             | Klein          | #D1FF33              | small                         |
+| 30-50             | Matig          | #FFEC33              | mediocre                      |
+| 50-70             | Groot          | #FFAC33              | big                           |
+| > 70              | Zeer groot     | #FF5533              | very_big                      |
+
+`Naam FM: absolute_settlement (numerieke waarden) indien niet bekend settlement_type (type)`
+
+**Risico**
+
+| Risico | Omschrijving                              | Kleurcode Fundermaps |
+|--------|-------------------------------------------|----------------------|
+| A      | Geen risico                               | #42FF33              |
+| B      | Laag risico                               | #D1FF33              |
+| C      | Midden risico                             | #FFEC33              |
+| D      | Hoog risico                               | #FFAC33              |
+| E      | Hoog risico met acute signalen            | #FF5533              |
+
