@@ -1,10 +1,10 @@
 # Asset Management Systeem
 
-Het registreren van archiefgegevens, funderingsonderzoeken en monitoringsresultaten op adresniveau kan snel leiden tot een situatie waarbij het overzicht verloren gaat. FunderMaps heeft daarom een ingebouwd Asset Management Systeem ontwikkeld, dat de informatie koppelt aan adressen en het bronbestand koppelt als bewijsvoering. 
+Het registreren van archiefgegevens, funderingsonderzoeken en monitoringsresultaten op adresniveau kan snel leiden tot een situatie waarbij het overzicht verloren gaat. FunderMaps heeft daarom een ingebouwd Asset Management Systeem ontwikkeld, dat de informatie koppelt aan adressen en het bronbestand koppelt als bewijsvoering.
 
 Binnen een organisatie werken verschillende gebruikers met verschillende rollen om deze informatie te verwerken. De data-intake is een belangrijk en secuur proces, want "Garbage in is garbage out" geldt hier zeker.
 
-### Voordelen
+### Voordelen applicatie
 
 - **Controle over rechten:** De hoofdgebruiker heeft de volledige controle over de rechten van alle accounts binnen de organisatie.
 - **Onbeperkt aantal accounts:** Een onbeperkt aantal accounts voor medewerkers en/of betrokkenen kan door de hoofdgebruiker aangemaakt worden.
@@ -50,8 +50,6 @@ De Map-app is de kaartviewer van het FunderMaps-platform. In deze kaartviewer wo
 * Incidenten
 
 
-
-
 ### Overige kenmerken
 
 - **Automatisch verversen:** Kaarten verversen zich automatisch 1x per 24 uur, waardoor alle nieuw ingevoerde data op de kaart zichtbaar wordt.
@@ -60,3 +58,29 @@ De Map-app is de kaartviewer van het FunderMaps-platform. In deze kaartviewer wo
 ### Applicaties
 - [AMS](https://app.fundermaps.com)
 - [Map-app](https://maps.fundermaps.com)
+
+# Duiding data-lagen
+
+## Onderzoekstype
+
+In FunderMaps kunnen verschillende soorten gegevens worden verwerkt, variërend van gedetailleerd funderingsonderzoek tot grove inventarisaties (QuickScans) en archiefonderzoek. Hiervoor hanteert de applicatie een bepaalde hiërarchie voor de verwerking van de data, van meest betrouwbaar naar minst betrouwbaar.
+
+1. Funderingsonderzoek `foundation_research`
+1. Inspectieput `inspectionpit`
+1. Second opinion `second_opinion`
+1. Notitie `note`
+1. Aanvullend onderzoek `additional_research`
+1. Sloopgrens onderzoek `demolition_research`
+1. Funderingsadvies `architectural_research`
+1. Archiefgegevens `archive_research`
+1. QuickScan `quickscan`
+
+De FunderScan wordt hierin niet meegenomen, dat is een aparte registratie.
+
+## Funderingskwaliteit
+
+Op basis van beschikbare onderzoeksgegevens binnen het projectgebied is de funderingskwaliteit en de handhavingstermijnen van enkele funderingen bekend. Deze informatie wordt in de funderingsrisicoanalyses als vastgesteld uitgangspunt opgenomen.
+
+## Handhavingstermijn fundering
+
+De handhavingstermijnen worden grafisch uitgezet ten opzichte van de rapportdatum, het jaar waarin de beoordeling is afgegeven. Verlopen handhavingstermijnen met een afgegeven kwaliteit van "goed" of "voldoende" dienen niet direct als risicovol gezien te worden. Er is een grote kans dat die funderingen nog steeds goed functioneren. Verlopen handhavingstermijnen met een "matige" tot "slechte" kwaliteit zijn wel risicoverhogend. Reeds ontstane schade verdwijnt niet, en de situatie wordt nooit beter. Wel kan verdere schadeontwikkeling zijn vertraagd.
