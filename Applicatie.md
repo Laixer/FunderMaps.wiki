@@ -1,6 +1,6 @@
 # Asset Management Systeem
 
-Het registreren van archiefgegevens, funderingsonderzoeken en monitoringsresultaten op adresniveau kan snel leiden tot een situatie waarbij het overzicht verloren gaat. FunderMaps heeft daarom een ingebouwd Asset Management Systeem (AMS) ontwikkeld, dat de informatie koppelt aan adressen en het bronbestand koppelt als bewijsvoering. 
+Het registreren van archiefgegevens, funderingsonderzoeken en monitoringsresultaten op adresniveau kan snel leiden tot een situatie waarbij het overzicht verloren gaat. FunderMaps heeft daarom een ingebouwd Asset Management Systeem ontwikkeld, dat de informatie koppelt aan adressen en het bronbestand koppelt als bewijsvoering. 
 
 Binnen een organisatie werken verschillende gebruikers met verschillende rollen om deze informatie te verwerken. De data-intake is een belangrijk en secuur proces, want "Garbage in is garbage out" geldt hier zeker.
 
@@ -20,19 +20,37 @@ De Map-app is de kaartviewer van het FunderMaps-platform. In deze kaartviewer wo
 
 ### Beschikbare kaartlagen
 
-* Funderingstype op basis van onderzoeksgegevens van klant
-* Funderingstype op basis van onderzoeksgegevens beschikbaar in de nationale FunderMaps-database
+* Funderingstype
 * Herstelde funderingen op basis van het Nationaal Funderingsherstel Register
-* Herstelde funderingen op basis van beschikbare vergunningen en onderzoeksgegevens van klant
-* Schouwgegevens: scheuren, scheefstanden en vervormingen op kaart
-* Overzicht van de locaties van onderzoekstype
-* Overzicht van afgegeven kwaliteit uit onderzoek
-* Overzicht van afgegeven handhavingstermijnen uit onderzoek
-* Overzicht van afgegeven schadeoorzaken
-* Overzicht van het eigendom
-* Overzicht van het bouwjaar
-* Indicatief funderingstype op basis van FunderMaps-model
-* Indicatieve funderingsrisico's op basis van FunderMaps-model
+* Pandzakking 
+* Rapportagtype
+* Uit verwerkte onderzoeksgegevens
+  * Kwaliteit
+  * Handhavingstermijnen
+  * Schadeoorzaken
+* Eigendom
+* Bouwjaar
+* Bouwkundige eenheid
+* Risico
+  * Droogstand
+  * Optrekkend vocht
+  * Negatieve kleef
+  * Bacteriële aantasting
+  * Negatieve kleef
+  * Verschilzakking
+  * Vastgesteld uit onderzoek
+* Herstelkosten
+* FunderScan
+  * Scheuren
+  * Lintvoegmetingen
+  * Loodmetingen
+  * Absolute zakking
+  * Pandzakking
+  * Risico FunderScan
+* Incidenten
+
+
+
 
 ### Overige kenmerken
 
