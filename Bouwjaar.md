@@ -1,0 +1,1 @@
+Op basis van de BAG (Basisregistratie Adressen en Gebouwen) wordt het bouwjaar vermeld. Hiermee wordt in een kaartlaag een overzicht verkregen van de verschillende (wijk)uitbreidingen en historische (stads)delen. Indien afwijkende bouwjaren ten opzichte van de BAG in FunderMaps zijn ingevoerd, zijn deze ingevoerde bouwjaren leidend en worden getoond.
