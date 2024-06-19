@@ -1,3 +1,62 @@
+### Voorgeschiedenis
+
+Een klein overzichtje van de verschillende kaarten die er zijn zal het geheel verduidelijken vermoed ik.
+[Funderingsviewer Indicatieve Aandachtsgebieden](https://www.kcaf.nl/funderingsviewer/) - 2017
+[Klimaat schade Schatter](https://klimaatschadeschatter.nl/) - 2020 (De paper van Deltares waarna je refereert is hier de basis).
+In de [Klimaat Effecten Atlas](https://www.klimaateffectatlas.nl/nl/risicokaarten-funderingen) van [CAS](https://climateadaptationservices.com/) was sinds 2017 het kaartmateriaal uit de [Funderingsviewer Indicatieve Aandachtsgebieden](https://www.kcaf.nl/funderingsviewer/) ontsloten en vanaf 2020 is deze  geüpdatet naar [Klimaat schade Schatter](https://klimaatschadeschatter.nl/).
+
+Aan beide kaarten (1 en 2) heeft KCAF specifieke kennis ingebracht die ten grondslag liggen aan kansen voor voorkomen funderingstypes en risico's per regio. Alsmede kengetallen voor schadebedragen. Deze kennis is ingebracht als zogenaamde "expert judgement" middels verschillende kennis sessie die voor kaart 1 in 2017 door RvO zijn georganiseerd en voor kaart 2 in 2020 door Deltares voor haar onderzoek voor het verbond van verzekeraars.
+De gebruikte data naast deze kennis voor beide benaderingen is de landelijk beschikbare grove data uit de BAG en PDOK gebruikt, zoals in mijn voorgaande mail aangestipt of zoals te lezen in het kaartverhaal behorende bij [Klimaat schade Schatter](https://klimaatschadeschatter.nl/) (2). 
+
+De [Klimaat schade Schatter](https://klimaatschadeschatter.nl/) is een verbetering tov de [Funderingsviewer Indicatieve Aandachtsgebieden](https://www.kcaf.nl/funderingsviewer/) maar berust nog steeds op algemeenheden, grove data en kengetallen en indicaties. Het is met deze abstracte data wel het best haalbare.
+
+Beide baneringen geven overigens de 1 miljoen panden met een verhoogd risico, op basis berekeningen op de daa achter de kaarten.
+Daar zijn op andere, nog abstractere data, vergelijkbare berekeningen voor gedaan;
+Door het KCAF: https://www.kcaf.nl/https-www-kcaf-nl-de-nationale-funderingsramp-deel-1/
+Door Sweco: https://www.sweco.nl/wp-content/uploads/sites/5/2024/01/Whitepaper-Ruimte-voor-de-toekomst.pdf
+
+
+In 2020 heeft het KCAF samen met onderzoeksprograma een TV programma in een drieluik over fundeirngsproblematiek gemaakt.
+Onderdeel van de laatste uitzendig was een website waarin op basis van bonenstaande data op pandniveau het risico is bepaald gekoppeld aan een herstlebedrag. Deze actie was bedoeld voor aandacht en het pleiten voor een funderings"label" voor panden.
+https://pointer.kro-ncrv.nl/huizen-krijgen-funderingslabel-urgentie-voor-250000-huizen
+ De actie was een succes en werd goed goed opgepakt door verschillende media, zeker 3 dagen lang.
+Een google-search geeft hier als snel inzicht in.
+
+De website is 1 miljoen keer bevraagd (900.000 panden zijn bevraagd), veel meer dan verwacht.
+Duidelijk is geworden dat er veel fouten waren door misclaasificaties van funderingen, voornamelijk door het gebrek aan betrouwbare data.
+Dat heeft er voro gezorgd dat binnen 3 weken de test is stop gezet. De aandacht is goed voor d eprob,ematiek maar de beeldvormign ging de verkeerde kant op; het leide vooral tot veel onrust. NIet het doel van de KCAF met deze actie.
+
+https://pointer.kro-ncrv.nl/testfase-funderingslabel-vervroegd-beeindigd-na-bezorgde-reacties
+Duidelijk is ook geworden dat er beheote was aan een dergelijke registraie maar dit wel op basis van betere data moest.
+Vanuit de 1 miljone bevragingen zijn 30.000 reactie gekomen van pandeigenaren die data aanleverde van herstelde fudnerignen of andere gegevns over fudneringen. Ook hebben verschillende gemntees zich gemeld die data aanboden voor betere inzicthen.
+
+In de periode na de test is in samnewrking met verschillende paritjen, overheden en gemeentes besloten een formele database aan te leggen.
+Een database met hoogbetrouwbare data die op detail niveau funderigen beschrijft en kwaliteiten inzichtelijk maakt.
+Die database is FudnerMasp geworden in sinds 2020 uigebreid door de grootste en enige database met gegevsn over funderingen.
+Vele gementes, woning corpersteis, waterschappen gebruiken deze data datae en leverenc data.
+Voor hen is er een applicaie gemakt die inicht geeft en hen i nstaat stelt data te verwerkne.
+
+Met de groei van cdeeze applicatie is er er inmiddels een heel organisati om heen hegroeid.
+Met sterk gferoeied team  wordt er gewekt om allelrei aanvulledne data uti aerchieven en aangeskloten (fundeirngsondrzoeks)onderzoekbureau te verwrken.
+Ca. 35% van Nederland heeft inmiddesl ee vastgestsel funderignstype en kwalitietsgwevesn uit op locatie uitgevoerd onderzoek beschibaar.
+
+Deze data wordt gecombineer met xakkign metingen vanuti satellet (iInSAR data) en gegevens over grodnwter uit modellen en peilbuis netwerlen.
+GeoTop vormt de basis voor de ondergrond.
+
+VAnuit het pand berendeerd is er daarmee een vast uitgansgpunt van het fundeirngstype, een best mogelijk uitgansgputn voor de ondergrodn en gronswater.
+Vetgelekken met nationale Grondwater model en geogtafische indeling van necerland een totaal nadre benaering.
+
+
+Modellen vergroten in FunderMAps
+Fundermaps betere risic oonschattingen
+RLI rapport geeft op basis van FunderMap niet 1 miljoen maar 425k.
+Onderzoek deltarws binnen RLi rapport oo bijgesteld
+
+
+
+
+https://www.deltares.nl/nieuws/funderingsschade-nederland-kaart-nationale-aanpak
+
 ### Bedrijf
 
 FunderMaps is een innovatief bedrijf dat zich bevindt op het kruispunt van informatietechnologie en funderingsproblematiek.
