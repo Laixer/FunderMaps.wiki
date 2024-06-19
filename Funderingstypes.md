@@ -1,8 +1,7 @@
-### Funderingstype
-
+# Inleiding
 In Nederland zijn er diverse typen funderingen die toegepast worden bij de bouw van gebouwen en constructies. De keuze voor een specifiek type fundering hangt af van diverse factoren zoals de bodemgesteldheid, het type gebouw en de belasting die de fundering moet dragen. Historisch gezien is een nog groter aantal type funderingen toegepast, vaak met verschillende kwaliteit en variatie in factoren als tijdsgeest, omgeving en wetgeving. Hieronder volgt een overzicht van enkele veelvoorkomende funderingstypen in Nederland.
 
-#### Verschillende soorten funderingen
+# Verschillende soorten funderingen
 
 Globaal zijn er twee typen funderingen:
 
@@ -12,7 +11,7 @@ Globaal zijn er twee typen funderingen:
 Binnen deze types zijn er verschillende varianten:
 ![web_funderingstype_fm](https://github.com/Laixer/FunderMaps/assets/46600362/8ec30130-d605-4876-9b87-e134b6b51a4d)
 
-### Betrouwbaarheid
+# Betrouwbaarheid
 
 In FunderMaps wordt op basis van bewijslast, zoals een funderingsonderzoek of archieftekening, het funderingstype vastgelegd. Op basis van deze data kan ook het funderingstype voor naastgelegen panden worden afgeleid of kan een model, gebaseerd op de ingevoerde data, het meest waarschijnlijke funderingstype bepalen. We kennen drie niveaus van betrouwbaarheid:
 
@@ -20,17 +19,17 @@ In FunderMaps wordt op basis van bewijslast, zoals een funderingsonderzoek of ar
 - **Afgeleid:** Er is een vastgesteld gegeven van nabij gebruikt voor de bepaling van het funderingstype. De betrouwbaarheidsindicator geeft dan 'afgeleid' of '(super)cluster' aan in de dataset behorende bij het betreffende pand. Op FunderMaps kaartmateriaal worden de panden in harde kleuren weergegeven in de kaartlaag 'Funderingstype indicatief'.
 - **Vastgesteld:** Er is een vastgesteld gegeven gebruikt voor het funderingstype. De betrouwbaarheidsindicator geeft dan 'vastgesteld' of 'established' aan in de dataset behorende bij het betreffende pand. Op FunderMaps kaartmateriaal worden de panden in harde kleuren weergegeven in de kaartlaag 'Funderingstype vastgesteld'.
 
-#### Funderingstype vastgesteld
+## Funderingstype vastgesteld
 
 Op basis van ingevoerde gegevens (samples) in het Asset Management Systeem (AMS) van FunderMaps op adresniveau wordt het funderingstype vastgesteld voor het pand. Er kunnen vanuit verschillende bronnen meer gegevens, waaronder kwaliteits- en onderzoeksgegevens, op adresniveau worden vastgelegd.
 
 Het FunderMaps-model beoordeelt welke sample leidend is op basis van de ingevoerde gegevens. Hierbij wordt rekening gehouden met de betrouwbaarheid van de bron en de datum van het onderzoeksgegeven. Zo worden een funderingsonderzoek en archiefonderzoek als betrouwbaarder beschouwd dan een uitgevoerde quickscan, waarbij het subjectieve oordeel van een waarnemer de basis vormt. Nieuwere documenten, binnen hetzelfde type bron, worden standaard aangehouden. De oude gegevens worden daarna als referentiepunt gebruikt.
 
-#### Funderingstype afgeleid
+## Funderingstype afgeleid
 
 Met de lokale data kunnen uitgangspunten voor het funderingstype op basis van slimme relaties in analyses worden bijgesteld naar een vastgestelde waarde. Met beperkte data van een enkel pand kan voor meerdere panden zonder aanvullende informatie een verfijnde indicatie worden gegeven (virtuele data verruiming). In eerste instantie wordt daarvoor gekeken of binnen de gedetecteerde bouwkundige eenheden (bouwblokken) onderzoeksgegevens bekend zijn. Die gegevens gelden dan ook voor de andere panden binnen het bouwblok.
 
-#### Funderingstype indicatief
+## Funderingstype indicatief
 
 Niet alle data hoeft beschikbaar te zijn voor het uitvoeren van deze modelanalyses. Over het algemeen geldt: hoe meer data beschikbaar is in een gebied, hoe betrouwbaarder de analyses uitgevoerd kunnen worden. Het funderingstype indicatief wordt bepaald op basis van een model, dat gebruik maakt van o.a. onderstaande datalagen:
 
