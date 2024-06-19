@@ -224,7 +224,10 @@ Op basis van de uitkomst van de FunderScan kunnen verschillende risiconiveaus en
 
 FunderMaps biedt de mogelijkheid om meetwaarden in te vullen en eventueel aan te vullen met bekende gegevens zoals pandzakkingsdata. De beoordeling wordt geautomatiseerd uitgevoerd, maar het is ook mogelijk om de uitkomst te overrule, mits onderbouwd. Alle metingen en interpretaties worden op een kaart weergegeven en er kan een rapport worden gegenereerd. Er is een applicatie in ontwikkeling die helpt om buiten de meetwaarden in te voeren.
 
-# aandachtspunten:
+# Aandachtspunten:
 
 * Bouwbolok booerdeling
 * Handleingperspectieven ook o pkaart
+* Plaatsjes opneen vN KAART E INVOER
+* laten lezen doorFrank en Ben
+* Gemaakte scans vergelijken (gevoeligheid)
