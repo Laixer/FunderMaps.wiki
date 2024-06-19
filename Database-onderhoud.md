@@ -1,16 +1,20 @@
+# Database backup
+`./pg_dump -h HOST -p PORT -U USER -v -F t fundermaps -N public -f ~/Documents/fundermaps_dump.tar`
+ 
+# BAG import
 Instructie voor het verwerken van een nieuwe BAG dump.
 
-#### Download
+## Download
 De nieuwe BAG 2.0 wordt elke maand geleverd als GeoPackage. Download de GeoPackage via de volgende link: 
 [Download BAG 2.0 GeoPackage](https://service.pdok.nl/lv/bag/atom/downloads/bag-light.gpkg)
 
-#### Importeer
+## Importeer
 Importeer de GeoPackage lagen in de database via GDAL/OGR met het volgende commando:
 ```
 ogr2ogr -f PostgreSQL PG:"dbname='' host='' port='' user='' password=''" ./bag-light.gpkg
 ```
 
-#### Verwerk
+## Verwerk
 Roep per geïmporteerde laag de juiste procedure aan:
 
 - Pand:
@@ -35,7 +39,7 @@ Creëer de link met een buurt per pand:
 CALL geocoder.populate_neighborhood();
 ```
 
-#### Rebuild indexes:
+## Rebuild indexes:
 Herbouw de indexes met het volgende commando:
 ```
 REINDEX TABLE geocoder.building;
