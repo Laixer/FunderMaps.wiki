@@ -1,3 +1,5 @@
+# Funderingsproblematiek Nederland
+
 De funderingsproblematiek in Nederland varieert op basis van funderingstype, bouwjaar en regio:
 <<afbeelding Nederland en problemen>>
 
@@ -17,6 +19,151 @@ De risicoanalyses van FunderMaps zijn gebaseerd op:
 2. Modellen voor risicobepaling, gebaseerd op een mix van vastgestelde en aangenomen funderingstypes. Deze modellen gebruiken verschillende soorten en varianten van datasets, zoals van de ondergrond, grondwaterstanden en pandeigenschappen. Allen uit diverse bronnen met variërende nauwkeurigheid en resolutie. Het unieke aspect van deze risicomodellen is dat ze zoveel mogelijk uitgaan van pand- en regionaalspecifieke meet- en onderzoeksresultaten in plaats van generieke aannames zoals classificatie van funderingstype op basis van bouwjaar. Zo kunnen bijvoorbeeld metingen van de aanleghoogte van funderingen dienen als uitgangspunt voor vergelijkbare panden in een wijk. Bij datalacunes worden regionale gemiddelden en kengetallen van ervaringsdeskundigen gebruikt. De modelresultaten worden gevalideerd met vastgestelde kwaliteitsinformatie. Zie de documentatie voor meer details over het funderingsrisicomodel.
 
 Op deze manier kan voor elk pand in Nederland een funderingsspecifiek risicoprofiel worden bepaald, gebaseerd op een combinatie van onderzoeksresultaten en gevalideerde modelberekeningen.
+
+In aanvulling hierop worden enkele cumulatieve risicokaarten toegevoegd voor een groter gebied en wordt een indicatie per pand gegeven voor eventuele kosten voor funderingsherstel:
+
+- Cumulatieve risicokaart op buurtniveau (niet beschikbaar).
+- Cumulatieve risicokaart op wijkniveau (niet beschikbaar).
+- Kaart voor [herstelkosten](https://wiki.laixer.com/herstelkosten) (niet beschikbaar).
+
+# Risicoanalyse
+
+## Risico bacteriële aantasting (palenpest)
+
+Naast schimmels kunnen ook bacteriën houten funderingspalen verzwakken. Bacteriën gebruiken net als schimmels hout als voedingsstof. Een belangrijk verschil is dat sommige bacteriesoorten geen zuurstof nodig hebben om te overleven. Grenenhout is gevoelig voor bacteriële aantasting, ook wel palenpest genoemd. Dit betreft een consortium van ongeveer 10 gespecialiseerde bacteriesoorten. Anders dan vaak wordt gedacht, gaat het niet om de anaerobe Pseudomonas. Deze bacteriesoorten kunnen elkaar in leven houden, ook zonder zuurstof. Grenenhout, afkomstig van de grove den (Pinus sylvestris), heeft een open celstructuur waardoor water en bacteriën gemakkelijk doorheen kunnen stromen. Dit maakt grenenhout kwetsbaarder dan vurenhout (Picea abies), dat een dichtere structuur heeft.
+
+Bacteriële aantasting treft ongeveer 33% van de houten paalfunderingen in Nederland en komt voornamelijk voor in gebieden waar de draagkrachtige zandlaag hoger ligt, zoals rond de Zaanstreek, Amsterdam en Gouda. In Rotterdam, waar de draagkrachtige zandlaag dieper ligt, komen bacteriële aantastingen minder vaak voor, omdat daar langere en duurdere vurenhouten heipalen werden gebruikt. Grenenhout werd tot de jaren ’60 veel gebruikt voor heipalen, daarna werd het verboden en vervangen door betonnen heipalen.
+
+### Uitgangspunten
+
+In FunderMaps wordt het risico op bacteriële aantasting bepaald op basis van:
+
+1. De diepteligging van de draagkrachtige zandlaag (GeoTOP).
+2. De maximale paallengte voor grenenhout.
+3. Het bouwjaar van het pand.
+
+### Risicoclassificatie
+
+- **Risico A:** Fundering van het pand is hersteld of heeft een betonpaalfundering.
+- **Risico B:** De maximale paallengte is voldoende lang.
+- **Risico C:** De maximale paallengte bevindt zich in de marge.
+- **Risico D:** De maximale paallengte is te kort.
+- **Risico E:** De maximale paallengte is te kort en voldoet aan één van de volgende criteria:
+  - Er is een vastgestelde schadeoorzaak van bacteriële aantasting.
+  - De pandzakkingssnelheid is groter dan normaal voor de omgeving.
+
+### Betrouwbaarheid
+
+- **Indicatief:** Geen vastgestelde gegevens beschikbaar.
+- **Afgeleid:** Vastgesteld gegeven afkomstig van een ander pand binnen de bouweenheid.
+- **Vastgesteld:** Vastgesteld gegeven voortkomend uit onderzoek.
+
+## Risico op droogstand (paalrot)
+
+Schimmels kunnen houten funderingspalen aantasten wanneer deze aan zuurstof worden blootgesteld door een daling van de grondwaterstand. Dit proces, bekend als paalrot, leidt tot instabiliteit en uiteindelijk het bezwijken van de fundering. Schimmels groeien en eten de paal letterlijk op wanneer de bovenzijde van de paal droog komt te staan.
+
+### Uitgangspunten
+
+Het risico op schimmelaantasting wordt in FunderMaps berekend op basis van drie uitgangspunten voor de grondwaterstand:
+
+1. Lokale grondwaterstand vastgesteld op pandniveau.
+2. Basisregistratie Ondergrond voor de Gemiddeld Laagste Grondwaterstand (GLG).
+3. Nationaal Water Model voor de Gemiddeld Laagste Grondwaterstand (GLG).
+
+### Risicoclassificatie
+
+- **Risico A:** Fundering van het pand is hersteld of heeft een betonpaalfundering.
+- **Risico B:** Het funderingshout staat doorgaans onder water.
+- **Risico C:** Het funderingshout bevindt zich in een marge.
+- **Risico D:** Het funderingshout staat doorgaans boven water.
+- **Risico E:** Het funderingshout staat doorgaans boven water en voldoet aan één van de volgende criteria:
+  - Vastgestelde schadeoorzaak van droogstand.
+  - De pandzakkingssnelheid is groter dan normaal voor de omgeving.
+
+### Betrouwbaarheid
+
+- **Indicatief:** Geen vastgestelde gegevens beschikbaar.
+- **Afgeleid:** Vastgesteld gegeven afkomstig van een ander pand binnen de bouweenheid.
+- **Vastgesteld:** Vastgesteld gegeven voortkomend uit onderzoek.
+
+## Risico op negatieve kleef
+
+Negatieve kleef treedt op wanneer zakkende grondlagen harder zakken dan de funderingspalen van een gebouw, wat extra belasting op de palen veroorzaakt. Dit komt voornamelijk voor bij houten funderingspalen.
+
+### Uitgangspunten en Risicoclassificatie
+
+Volgen nog.
+
+### Betrouwbaarheid
+
+- **Indicatief:** Geen vastgestelde gegevens beschikbaar.
+- **Afgeleid:** Vastgesteld gegeven afkomstig van een ander pand binnen de bouweenheid.
+- **Vastgesteld:** Vastgesteld gegeven voortkomend uit onderzoek.
+
+## Risico op te kort aan ontwateringsdiepte
+
+Bij panden die op staal gefundeerd zijn, mag de grondwaterstand niet te hoog staan om optrekkend vocht en schimmelvorming te voorkomen.
+
+### Uitgangspunten
+
+Het risico wordt berekend op basis van de grondwaterstand volgens drie uitgangspunten:
+
+1. Lokale grondwaterstand vastgesteld op pandniveau.
+2. Basisregistratie Ondergrond voor de Gemiddeld Laagste Grondwaterstand (GLG).
+3. Nationaal Water Model voor de Gemiddeld Hoogste Grondwaterstand (GHG).
+
+### Risicoclassificatie
+
+- **Risico A:** Fundering van het pand is hersteld of heeft een betonpaalfundering.
+- **Risico B:** De grondwaterstand staat doorgaans onder de ontwateringsdiepte.
+- **Risico C:** De grondwaterstand bevindt zich in een marge.
+- **Risico D:** De grondwaterstand staat doorgaans in de ontwateringsdiepte.
+- **Risico E:** De grondwaterstand staat doorgaans in de ontwateringsdiepte en voldoet aan één van de volgende criteria:
+  - Vastgestelde schadeoorzaak van optrekkend vocht.
+  - De pandzakkingssnelheid is groter dan normaal voor de omgeving.
+
+### Betrouwbaarheid
+
+- **Indicatief:** Geen vastgestelde gegevens beschikbaar.
+- **Afgeleid:** Vastgesteld gegeven afkomstig van een ander pand binnen de bouweenheid.
+- **Vastgesteld:** Vastgesteld gegeven voortkomend uit onderzoek.
+
+# Risico vastgesteld
+
+In FunderMaps kunnen alle soorten funderingsproblematiek worden vastgelegd als “vastgestelde gegevens” volgens onderzoek.
+
+### Risicoclassificatie
+
+- **Risico A:** Pand is hersteld.
+- **Risico B:** Funderingskwaliteit is goed of matig, handhavingstermijn >25 jaar.
+- **Risico C:** Wordt bewust vermeden.
+- **Risico D:** Funderingskwaliteit is matig, handhavingstermijn >10 jaar.
+- **Risico E:** Funderingskwaliteit is slecht, handhavingstermijn <10 jaar.
+
+### Betrouwbaarheid
+
+- **Indicatief:** Geen vastgestelde gegevens beschikbaar.
+- **Afgeleid:** Vastgesteld gegeven afkomstig van een ander pand binnen de bouweenheid.
+- **Vastgesteld:** Vastgesteld gegeven voortkomend uit onderzoek.
+
+### Verschilzakking
+
+Bij panden die niet onderheid zijn, zogenaamd op staal gefundeerd, kan ophoging van straten zorgen voor verschilzakking. Deze panden kunnen als gevolg van de belastingtoename aan de gevel grenzend aan de straat naar de straatzijde gaan zakken of als geheel anders zakken dan naastgelegen panden. Binnen een bouwblok kan dit per pand verschillen, waardoor deze verschillende zakkingsnelheden op termijn tot spanningen in het casco leiden die scheuren en scheefstanden tot gevolg hebben.
+
+#### Uitgangspunten
+
+Op basis van funderingsoppervlak, bouwjaar en pandhoogte worden aaneengesloten panden geclusterd in een indicatieve bouwkundige eenheid. Wanneer in de afzonderlijke panden die de bouwkundige eenheid vormen het onderling verschil in zakkingsnelheid groter is dan de standaarddeviatie van het statistisch gemiddelde van de zakkingssnelheid en de zakkingsnelheid groter is dan die van de lokale bodemdalingssnelheid, wordt het pand geclassificeerd als verhoogd risico (D). Bij zakkingssnelheden significant groter dan de standaarddeviatie wordt het als risico E geclassificeerd.
+
+#### Risicoclassificatie
+
+- **Risico D:** Verschilzakking gedetecteerd
+- **Risico E:** Verschilzakking groot
+
+#### Betrouwbaarheid
+
+De betrouwbaarheid geldt per beoordeling en wordt alleen afgegeven op basis van vastgestelde meetgegevens.
+
+- **Vastgesteld:** Er is een vastgesteld meetgegeven gebruikt voor de pandzakking.
 
 
 
