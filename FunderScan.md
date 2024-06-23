@@ -327,14 +327,3 @@ De beoordeling wordt geautomatiseerd uitgevoerd, maar het is ook mogelijk om de 
 | > 70              | Zeer groot     | #FF5533              | very_big                      |
 
 `Naam FM: absolute_settlement (numerieke waarden) indien niet bekend settlement_type (type)`
-
-**Risico**
-
-| Risico | Omschrijving                              | Kleurcode Fundermaps |
-|--------|-------------------------------------------|----------------------|
-| A      | Geen risico                               | #42FF33              |
-| B      | Laag risico                               | #D1FF33              |
-| C      | Midden risico                             | #FFEC33              |
-| D      | Hoog risico                               | #FFAC33              |
-| E      | Hoog risico met acute signalen            | #FF5533              |
-
