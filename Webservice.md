@@ -14,22 +14,25 @@ Authenticatie via de query string geeft de API key mee als onderdeel van de URL 
 Deze authenticatiemethode wordt niet aangeraden voor een webservice koppeling.
 Voorbeeld product call:
 
-`curl 'https://ws.fundermaps.com/api/v3/product/analysis/NL.IMBAG.NUMMERAANDUIDING.0399200000000095?authkey=fmsk.GpU22Ywf3xIflqqyUR6JsJnCQMdDdRwp'`
+```
+curl 'https://ws.fundermaps.com/api/v3/product/analysis/NL.IMBAG.NUMMERAANDUIDING.0399200000000095?authkey=fmsk.GpU22Ywf3xIflqqyUR6JsJnCQMdDdRwp'
+```
 
 ## Authenticatie via header
 Authenticatie via authorization header geeft de API key mee in de Authorization header van de HTTP aanvraag met de AuthKey identifier. Deze methode wordt aangeraden voor webservice koppelingen.
 Authorization header gebruikt GEEN Bearer token maar een AuthKey token.
 Voorbeeld product call:
 
-`curl 'https://ws.fundermaps.com/api/v3/product/analysis/NL.IMBAG.NUMMERAANDUIDING.0399200000000095' \`
-   `-H "Authorization: AuthKey fmsk.GpU22Ywf3xIflqqyUR6JsJnCQMdDdRwp"`
+```
+curl 'https://ws.fundermaps.com/api/v3/product/analysis/NL.IMBAG.NUMMERAANDUIDING.0399200000000095' \
+-H "Authorization: AuthKey fmsk.GpU22Ywf3xIflqqyUR6JsJnCQMdDdRwp"
+```
 
 # REST API endpoints
 De volgende API endpoints kunnen bevraagd worden na authenticatie. In alle calls moet de eerdergenoemde JWT token meegegeven worden.
 
 * Product 'analyse': `https://ws.fundermaps.com/api/v3/product/analysis/{id}`
 * Product 'statestiek': `https://ws.fundermaps.com/api/v3/product/statistics/{id}`
-* Product 'risico indicatie': `https://ws.fundermaps.com/api/v3/product/at_risk/{id}`
 
 De {id} parameter in een endpoint wordt gebruikt voor het aavragen van een object. De volgende waarde worden geaccepteerd als object:
 * BAG pand 1.0 (Voorbeeld: `0505100000043060`)
@@ -42,7 +45,6 @@ Voor het product 'statestiek' kan enkel een buurtcode worden opgevraagd via `{id
 Voor het testen van de webservice is een staging omgeving ingericht. Deze omgeving verschilt alleen op domein. Aanvragen verlopen exact hetzelfde op de staging omgeving als op de productie omgeving, inclusief dezelfde authenticatiegegevens en product data. Dezelfde API key zal dus werken op zowel de staging omgeving als op de productie omgeving.
 * Product 'analyse': `https://ws-staging.fundermaps.com/api/v3/product/analysis/{id}`
 * Product 'statestiek': `https://ws-staging.fundermaps.com/api/v3/product/statistics/{id}`
-* Product 'risico indicatie': `https://ws-staging.fundermaps.com/api/v3/product/at_risk/{id}`
 
 Na het gebruik van de staging omgeving kan naadloos en zonder extra gegevens gebruik worden gemaakt van de productie omgeving.
 
