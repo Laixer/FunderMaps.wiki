@@ -23,7 +23,7 @@ Een uniek aspect van de FunderScan is het beoordelingsschema dat wordt gebruikt.
 
 Het eindresultaat is een snelle en efficiënte manier om funderingsproblemen op te sporen en te beoordelen, wat van onschatbare waarde is voor vastgoedeigenaren, bouwinspecteurs, ingenieurs en andere professionals in de bouwsector. Naast deze geautomatiseerde beoordeling is er ook ruimte voor deskundig oordeel om een risico te duiden en te bepalen. Dat betekent dat er van de beoordeling afgeweken kan worden indien onderbouwd.
 
-Tot juni 2024 was de werktitel van dit product "GevelScan", maar vanaf heden heet het "FunderScan".
+Tot juni 2024 was de werktitel van dit product "GevelScan", maar vanaf heden heet het "FunderScan". In oudere versies van de funderingsonderzoeksrichtlijnen bestond een vergelijkbaar onderzoek, bekend als "QuickScan" en/of "Funderingsonderzoek, fasse 1". Die namen zijn ook vervallen.
 
 # Metingen
 
