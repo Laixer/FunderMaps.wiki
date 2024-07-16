@@ -13,9 +13,10 @@
 
 | Risico | Omschrijving                              | Kleurcode Fundermaps |
 |--------|-------------------------------------------|----------------------|
-| Goed      | Geen risico                               | #42FF33              |
-| Redelijk      | Laag risico                               | #D1FF33              |
-| Matig tot goed| Midden risico                             | #FFEC33              |
-| matig tot slecht      | Hoog risico                               | #FFAC33              |
-| slecht      | Hoog risico met acute signalen            | #FF5533              |
+| good | Goed                                | #96ed51|
+| tolerable | Redelijk                                     | #d3e14d|
+| mediocre_good | Matig tot goed                            | #FFEC33              |
+| mediocre | Matig                               | #c9b441 |
+| mediocre_bag      | Matig tot slecht                               | #9d592d |
+| bad | Slecht            | #7b2a2d |
 
