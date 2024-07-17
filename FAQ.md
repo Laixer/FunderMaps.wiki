@@ -3,7 +3,7 @@
 #### Kostenramingen voor herstel
 
 **Vraag:** Hoe worden de herstelkosten bepaald en waarop zijn de uitgangspunten gebaseerd?  
-**Antwoord:** De herstelkosten worden berekend op basis van een vierkante meterprijs per regio. Deze prijs wordt bepaald door marktonderzoek naar herstelkosten bij bedrijven die deelnemen aan de erkenningsregeling van het KCAF. Herstelmethoden verschillen voor paalfunderingen en ondiepe funderingen. Bij grote panden op houten paalfunderingen kunnen de kosten aanzienlijk hoger zijn. Voor ondiepe funderingen kunnen goedkopere herstelmethoden, zoals grondinjectie, worden gebruikt, wat resulteert in een lagere vierkante meterprijs.
+**Antwoord:** De herstelkosten worden berekend op basis van een vierkante meterprijs per regio, bepaald door marktonderzoek naar herstelkosten bij erkende bedrijven. De herstelmethoden verschillen per funderingstype, waarbij paalfunderingen en ondiepe funderingen andere kostenstructuren hebben. Grotere panden op houten paalfunderingen kunnen hogere kosten hebben, terwijl ondiepe funderingen vaak goedkopere herstelmethoden zoals grondinjectie gebruiken.
 
 **Vraag:** Kunnen de herstelkosten gespecificeerd worden op basis van verschillende risico’s, zoals paalrot of ontwateringsdiepte?  
 **Antwoord:** Funderingsrisico’s zijn afhankelijk van het type fundering, en herstelmethoden variëren ook dienovereenkomstig. De relatie tussen de kosten en het type fundering kan worden vastgesteld.
@@ -35,8 +35,6 @@
 **Vraag:** Hoe verloopt de gegevensoverdracht in de praktijk?  
 **Antwoord:** Gegevensoverdracht kan plaatsvinden via een CSV-bestand met BAGPandID's, maar onze voorkeur gaat uit naar het gebruik van onze webservice voor een efficiëntere verwerking.
 
-#### Nieuwe vragen
-
 **Vraag:** Hoe wordt funderingsinformatie in taxatierapporten gepresenteerd en gecontextualiseerd?  
 **Antwoord:** De informatie over funderingsrisico’s in taxatierapporten wordt via het NWWI verstrekt en bereikt particuliere huiseigenaren en hypotheekverstrekkers via de taxateur. De taxateur plaatst de gegevens in de juiste context, zowel schriftelijk in het rapport als mondeling.
 
@@ -48,8 +46,6 @@
 
 **Vraag:** Hoe nauwkeurig zijn de modelschattingen voor verschillende funderingstypen en risicocategorieën?  
 **Antwoord:** De nauwkeurigheid van modelschattingen varieert vaak binnen een risicoklasse. Bij specifieke funderingstypen kunnen de afwijkingen groter zijn, afhankelijk van hun reactie op omgevingsfactoren.
-
-#### Nieuwe vragen
 
 **Vraag:** Binnen welke periode geldt de vermelde ‘kans op schade’?  
 **Antwoord:** De vermelding ‘kans op schade <40%’ verwijst meestal naar een langere periode, zoals 30 jaar, tenzij anders aangegeven. Voor kortere periodes moet de kans opnieuw worden berekend op basis van specifieke gegevens en risicofactoren.
@@ -65,3 +61,33 @@
 
 **Vraag:** Hoe wordt toekomstig inzicht in schadeontwikkeling verbeterd?  
 **Antwoord:** We plannen historische data-analyse, statistische analyse, ontwikkeling van voorspellende modellen en integratie van deze bevindingen in het FunderMaps-platform om risicoklassen naar schaderisicovoorspellingen te vertalen.
+
+**Vraag:** Wat is FunderMaps en waarvoor wordt het gebruikt?  
+**Antwoord:** FunderMaps is een platform dat informatie biedt over funderingsrisico's en schade aan gebouwen. Het wordt gebruikt door professionals zoals taxateurs, hypotheekverstrekkers en huiseigenaren om geïnformeerde beslissingen te nemen over vastgoed.
+
+**Vraag:** Hoe werkt de FunderMaps-abonnementsdienst?  
+**Antwoord:** De abonnementsdienst biedt toegang tot uitgebreide data en analyses over funderingsrisico's. Gebruikers kunnen zich abonneren voor verschillende termijnen en toegangsniveaus, afhankelijk van hun behoeften.
+
+**Vraag:** Wat is de rol van bouwjaar in de FunderMaps-data?  
+**Antwoord:** Het bouwjaar van een pand is een cruciale factor in de analyse van funderingsrisico's. Oudere gebouwen hebben vaak andere funderingstechnieken en materialen die vatbaarder kunnen zijn voor bepaalde risico's.
+
+**Vraag:** Hoe worden bouwkundige eenheden in kaart gebracht?  
+**Antwoord:** Bouwkundige eenheden worden gedetailleerd geanalyseerd op basis van hun structuur, funderingstype, en omgevingsfactoren. Deze gegevens helpen bij het bepalen van specifieke risicoprofielen.
+
+**Vraag:** Wat houdt de FunderScan-methodiek in?  
+**Antwoord:** FunderScan is een nieuwe onderzoeksmethodiek die gebruikmaakt van geavanceerde technieken zoals satellietdata en externe metingen om nauwkeurige informatie over funderingscondities te verzamelen.
+
+**Vraag:** Hoe worden eigendomsgegevens geïntegreerd in FunderMaps?  
+**Antwoord:** Eigendomsgegevens worden gebruikt om de relatie tussen eigenaar en pand vast te stellen, wat helpt bij het beoordelen van verantwoordelijkheid en mogelijke herstelacties.
+
+**Vraag:** Wat zijn de standaard kaartkleuren in FunderMaps?  
+**Antwoord:** Standaard kaartkleuren worden gebruikt om verschillende risicocategorieën en funderingscondities visueel te onderscheiden, wat de interpretatie van de gegevens vergemakkelijkt.
+
+**Vraag:** Hoe wordt technisch onderhoud verwerkt in FunderMaps?  
+**Antwoord:** Technisch onderhoud wordt gedocumenteerd en geanalyseerd om de invloed ervan op funderingscondities te begrijpen en toekomstige risico's te voorspellen.
+
+**Vraag:** Hoe kunnen gebruikers een CSV-bestand voorbereiden voor gebruik in FunderMaps?  
+**Antwoord:** Gebruikers kunnen een CSV-bestand voorbereiden door specifieke gegevensvelden in te vullen volgens de richtlijnen van FunderMaps. Dit bestand kan vervolgens worden geüpload voor analyse.
+
+**Vraag:** Wat zijn de belangrijkste stappen bij schadeontwikkeling en kansenanalyse?  
+**Antwoord:** De belangrijkste stappen omvatten het verzamelen van historische schadegegevens, statistische analyse, ontwikkeling van voorspellende modellen, en integratie van deze bevindingen in het platform om nauwkeurige risico- en schaderamingen te bieden.
