@@ -42,3 +42,7 @@ Niet alle data hoeft beschikbaar te zijn voor het uitvoeren van deze modelanalys
 - FunderMaps database met vastgestelde en afgeleide fudneirngstypes.
 
 Deze funderingstypes worden gebruikt voor de analyse van de verschillende funderingsrisico's.
+
+## Funderingschade: Een Tijdloos Probleem
+
+Funderingschade komt al decennialang voor. Huizen gebouwd tot ongeveer 1940 met een laag budget en eenvoudige, ondiepe fundering hebben vaker schade. Ook na 1945 werden veel woningen snel en goedkoop gebouwd, wat resulteerde in meer funderingsproblemen. Slecht onderhoud en discutabele verbouwingen verergeren dit probleem. De huidige huizenmarkt waardeert woningen op een levensduur van maximaal 75 jaar, wat betekent dat toekomstige generaties vergelijkbare problemen kunnen ervaren als het huidige onderhoud en funderingsbeheer niet verbeteren. Inflatie en woningnood drijven de prijzen verder op, waardoor funderingsproblemen vaak over het hoofd worden gezien.
