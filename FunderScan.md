@@ -132,7 +132,7 @@ Het uitgangspunt daarbij is:
 | D      | Hoog risico                               |
 | E      | Hoog risico met acute signalen            |
 
-## Beoordelingsschema 
+## Beoordelingsschema op pandniveau
 
 De FunderScan omvat verschillende meetmethoden die essentieel zijn voor een uitgebreide beoordeling van de funderingsconditie van een gebouw. De metingen die altijd worden uitgevoerd zijn de loodmeting, lintvoegwaterpassing en scheuranalyse. Van deze drie is de lintvoegwaterpassing de belangrijkste meting, gevolgd door absolute zakking, scheuranalyse en loodmeting in volgorde van belangrijkheid. De pandzakkingsnelheid wordt optioneel uitgevoerd, maar is net zo belangrijk als de loodmeting als deze beschikbaar is. Deze systematische aanpak zorgt voor een uitgebreide en betrouwbare beoordeling van de funderingstoestand van het gebouw.
 
@@ -218,7 +218,7 @@ De S-curve gebruikt om een vloeiende overgang te creëren tussen de risicoklasse
 ## Beoordeling op bouwblok
 Nadat alle panden een individuele beoordeling hebben gekregen, worden deze individuele beoordelingen gebruikt met dezelfde prioriteitsfactoren als bij de individuele panden. Vervolgens wordt een gewogen gemiddelde voor het hele bouwblok berekend.
 
-### Beoordelingsschema Bouwblok
+### ## Beoordelingsschema op bouwblokniveau
 
 | Meetmethode            | Prioriteitsfactor | Berekening Bouwblok (voorbeeld)                             |
 |------------------------|-------------------|-------------------------------------------------------------|
