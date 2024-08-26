@@ -1,0 +1,1 @@
+Het is voor iedere woningeigenaar mogelijk een melding van funderingsschade of herstel  te maken. Dit kan via verschillende landelijke of lokale loketten worden ingediend. Het landelijk funderingsloket op https://loket.kcaf.nl/ is daar een voorbeeld van.
