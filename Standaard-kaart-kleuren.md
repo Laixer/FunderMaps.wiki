@@ -1,3 +1,6 @@
+
+
+
 **Risico**
 
 | Risico | Omschrijving                              | Kleurcode Fundermaps |
@@ -19,4 +22,17 @@
 | mediocre | Matig                               | #c9b441 |
 | mediocre_bag      | Matig tot slecht                               | #9d592d |
 | bad | Slecht            | #7b2a2d |
+
+**Funderingstype**
+
+| Funderingstype                   | Kleurcode Fundermaps |
+|-----------------------------------|----------------------|
+| Ondiepe fundering                 | #CE0015              |
+| Betonpaal                         | #6A6C70              |
+| Houten paal met betonoplanger      | #B59E3C              |
+| Houten paal                       | #8C3A28              |
+
+
+
+
 
