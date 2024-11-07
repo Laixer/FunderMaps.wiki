@@ -44,3 +44,31 @@ De pandzakkingsmeetwaarden worden gebruikt in de funderingsrisicokaarten. Daar w
 # Schadeoorzaak
 
 Wanneer er (funderings-)onderzoek is uitgevoerd bij panden, kan de schadeoorzaak zijn vastgesteld. Deze kaartlaag presenteert die informatie. De vastgestelde schadeoorzaken worden in de funderingsrisicoanalyses als vastgesteld uitgangspunt opgenomen en als zodanig verwerkt. Deze kaartlaag geeft de vastgestelde schadeoorzaak weer.
+
+# Bouwjaar
+Op basis van de BAG (Basisregistratie Adressen en Gebouwen) wordt het bouwjaar vermeld. Hiermee wordt in een kaartlaag een overzicht verkregen van de verschillende (wijk)uitbreidingen en historische (stads)delen. Indien afwijkende bouwjaren ten opzichte van de BAG in FunderMaps zijn ingevoerd, zijn deze ingevoerde bouwjaren leidend en worden getoond.
+
+# Bouwkundige Eenheden
+
+## Bouwkundige Eenheden
+
+Bouwkundige eenheden kenmerken zich door panden met dezelfde uitgangspunten:
+
+- Bouwjaar
+- Vergelijkbare vergunning
+- Gevelaanzicht
+- Pandhoogte
+- Funderingsoppervlak
+
+In FunderMaps worden aan elkaar grenzende panden met eenzelfde bouwjaar en oppervlak (binnen een bepaalde tolerantie) als cluster geclassificeerd. Dit staat in FunderMaps gelijk aan een bouwkundige eenheid.
+
+## Bouwstromen
+
+Bouwstromen zijn een groepering van bouwkundige eenheden en kenmerken zich door:
+
+- Clusters met hetzelfde bouwjaar
+- Gebouwd binnen 200 meter ten opzichte van het beschouwde cluster
+
+In FunderMaps worden deze clusters als supercluster geclassificeerd. Dit staat in FunderMaps gelijk aan een bouwstroom.
+
+Clusters en superclusters worden gebruikt om funderingstypes van in clusters voorkomende "established" waarden over te nemen.
