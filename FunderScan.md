@@ -132,69 +132,6 @@ Het uitgangspunt daarbij is:
 | D      | Hoog risico                               |
 | E      | Hoog risico met acute signalen            |
 
-
-
-
-## Technische documentatie FunderMaps
-
-**Beoordeling scheuren**
-
-| Scheuren       | Benaming         | Kleurcode Fundermaps | Database waarde in Fundermaps |
-|----------------|------------------|----------------------|-------------------------------|
-| 0              | Geen             |                      | none (BE=0)                   |
-| Haarscheuren   | Zeer klein       | #D1FF33              | nil (BE=1)                    |
-| 0,5-1          | Klein            | #FFEC33              | small (BE=2)                  |
-| 1-3            | Matig            | #FFAC33              | mediocre (BE=3)               |
-| > 3            | Groot            | #FF5533              | big (BE=4)                    |
-
-`Naam FM: crack_ (numerieke waarden) indien niet bekend crack_type (type)`
-
-**Beoordeling loodmeting**
-
-| Rotatie         | Schadetypering  | Benaming        | Kleurcode Fundermaps | Database waarde in Fundermaps |
-|-----------------|-----------------|-----------------|-----------------------|------------------------------|
-| < 1:300         | Geen            | Nihil           | #42FF33               | nil                          |
-| 1:300 tot 1:200 | Architectonisch | Klein           | #D1FF33               | small                        |
-| 1:200 tot 1:100 | Architectonisch | Matig           | #FFEC33               | mediocre                     |
-| 1:100 tot 1:75  | Constructief    | Groot           | #FFAC33               | big                          |
-| > 1:75          | Constructief    | Zeer groot      | #FF5533               | very_big                     |
-
-`Naam FM: skewed_perpendicular (numerieke waarden) indien niet bekend facade_skewed_perpendicular (type)`
-
-**Beoordeling lintvoegwaterpassing**
-
-| Rotatie         | Schadetypering  | Benaming        | Kleurcode Fundermaps | Database waarde in Fundermaps |
-|-----------------|-----------------|-----------------|-----------------------|------------------------------|
-| < 1:300         | Geen            | Nihil           | #42FF33               | nil                          |
-| 1:300 tot 1:200 | Architectonisch | Klein           | #D1FF33               | small                        |
-| 1:200 tot 1:100 | Architectonisch | Matig           | #FFEC33               | mediocre                     |
-| 1:100 tot 1:75  | Constructief    | Groot           | #FFAC33               | big                          |
-| > 1:75          | Constructief    | Zeer groot      | #FF5533               | very_big                     |
-
-`Naam FM: skewed_parallel (numerieke waarde) indien niet bekend facade_skewed_parallel (type)`
-
-**Beoordeling pandzakkingsnelheid**
-
-| Zakking [mm/jaar] | Benaming       | Kleurcode Fundermaps | Database waarde in Fundermaps |
-|-------------------|----------------|----------------------|-------------------------------|
-| 0,0-0,5           | Nihil          | #42FF33              | nil                           |
-| 0,5-2             | Klein          | #D1FF33              | small                         |
-| 2-3               | Matig          | #FFEC33              | mediocre                      |
-| 3-4               | Groot          | #FFAC33              | big                           |
-| > 4               | Zeer groot     | #FF5533              | very_big                      |
-
-**Beoordeling absolute zakking**
-
-| Zakking [mm]      | Benaming       | Kleurcode Fundermaps | Database waarde in Fundermaps |
-|-------------------|----------------|----------------------|-------------------------------|
-| < 10              | Nihil          | #42FF33              | nil                           |
-| 10-30             | Klein          | #D1FF33              | small                         |
-| 30-50             | Matig          | #FFEC33              | mediocre                      |
-| 50-70             | Groot          | #FFAC33              | big                           |
-| > 70              | Zeer groot     | #FF5533              | very_big                      |
-
-`Naam FM: absolute_settlement (numerieke waarden) indien niet bekend settlement_type (type)`
-
 # Beoordeling en Interpretatie
 ## Beoordeling op pandniveau
 Voor de interpretatie van een FunderScan wordt een beoordelingsschema gebruikt. Dit schema maakt gebruik van meerdere meetcriteria en geeft een uniforme risicobeoordeling volgens een stoplichtmodel (A-E). De initiële beoordeling vindt plaats op pandniveau, waarbij een geautomatiseerde beoordeling wordt aangevuld met interpretatie door een deskundige. Afwijkingen van de standaardbeoordeling zijn mogelijk wanneer deze voldoende onderbouwd zijn. De uitkomst van een FunderScan wordt vertaald naar een risicoklasse.
