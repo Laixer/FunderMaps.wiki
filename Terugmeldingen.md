@@ -1,1 +1,0 @@
-Terugmeldingen van gegevens die na onderzoek anders zijn dan aangehouden kunnen worden teruggekoppeld via de API, een persoonlijk  [FunderMaps account](https://staging.fundermaps.com/) of via het [meldingen portaal](https://loket.fundermaps.com/).
