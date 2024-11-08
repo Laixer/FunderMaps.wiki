@@ -10,4 +10,8 @@ Vanuit projecten waar aan het KCAF of een van haar partners een bijdrage levert 
 
 ## Beschikbaarheid data 
 
-Alle attributen, met uitzondering van de met ‘Indien beschikbaar’ aangeduide attributen, kunnen voor 99,9% van de bevraging (1 bevraging = 1 adres) worden ontsloten. Het komt in 0,1% van de bevragingen voor dat er gegevens voor dat object ontbreken. In dat geval ontbreken er een of meer uitgangspunten die noodzakelijk zijn voor de analyse of bepaalde uitgangspunten vallen buiten de toleranties. In dat geval wordt “onbekend” teruggegeven. 
+Alle attributen, met uitzondering van de met ‘Indien beschikbaar’ aangeduide attributen, kunnen voor 99,9% van de bevraging (1 bevraging = 1 adres) worden ontsloten. Het komt in 0,1% van de bevragingen voor dat er gegevens voor dat object ontbreken. In dat geval ontbreken er een of meer uitgangspunten die noodzakelijk zijn voor de analyse of bepaalde uitgangspunten vallen buiten de toleranties. In dat geval wordt “onbekend” teruggegeven.
+
+## Terugmeldingen
+
+Terugmeldingen van gegevens die na onderzoek anders zijn dan aangehouden kunnen worden teruggekoppeld via de API, een persoonlijk  [FunderMaps account](https://staging.fundermaps.com/) of via het [meldingen portaal](https://loket.fundermaps.com/). 
