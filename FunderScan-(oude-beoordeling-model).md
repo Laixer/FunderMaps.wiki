@@ -59,7 +59,7 @@ Deze multicriteria analyse helpt bij het beoordelen van de funderingstoestand va
 | Pandzakkingsnelheid: niet beschikbaar                       | Pandzakkingsnelheid: Matig (3 punten)                    |
 |                                                             |                                                          |
 | **Berekening:**                                             | **Berekening:**                                          |
-| Lintvoegwaterpassing: 4 * 4 = 16                            | Lintvoegwaterpassing: 4 * 4 = 16                         |
+| Lintvoegwaterpassing: 4 * 2,5 = 16                          | Lintvoegwaterpassing: 4 * 2,5 = 16                         |
 | Absolute zakking: 3 * 2 = 6                                 | Absolute zakking: 3 * 2 = 6                              |
 | Scheuranalyse: 2 * 2 = 4                                    | Scheuranalyse: 2 * 2 = 4                                 |
 | Loodmeting: 5 * 1 = 5                                       | Loodmeting: 5 * 1 = 5                                    |
@@ -73,11 +73,11 @@ De verdeling van de risicoklassen op basis van de S-curve:
 
 | Risico | Omschrijving                              | Eindscore bereik |
 |--------|-------------------------------------------|------------------|
-| A      | Geen risico                               | 0 - 1.16         |
-| B      | Laag risico                               | 1.16 - 2.52      |
-| C      | Midden risico                             | 2.52 - 3.28      |
-| D      | Hoog risico                               | 3.28 - 4.64      |
-| E      | Hoog risico met acute signalen            | 4.64 - 5         |
+| A      | Geen risico                               |<5        |
+| B      | Laag risico                               | 10     |
+| C      | Midden risico                             | 15      |
+| D      | Hoog risico                               | 20      |
+| E      | Hoog risico met acute signalen            |<20          |
 
 De S-curve gebruikt om een vloeiende overgang te creëren tussen de risicoklassen, waarbij het merendeel van de eindscore zich concentreert rond het midden van het bereik. Dit zorgt voor een realistische verdeling die rekening houdt met de natuurlijke variabiliteit van de eindscore.
 
