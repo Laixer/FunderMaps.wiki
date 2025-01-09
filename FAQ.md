@@ -91,3 +91,32 @@
 
 **Vraag:** Wat zijn de belangrijkste stappen bij schadeontwikkeling en kansenanalyse?  
 **Antwoord:** De belangrijkste stappen omvatten het verzamelen van historische schadegegevens, statistische analyse, ontwikkeling van voorspellende modellen, en integratie van deze bevindingen in het platform om nauwkeurige risico- en schaderamingen te bieden.
+
+**Vraag:** Hoe is het documentnummer van de NWWI Funderingsrisicorapportage opgebouwd?  
+**Antwoord:** 
+
+* Eerste letter = onbekend
+* 4 cijfers en 2 letters = postcode
+* Huisnummer, voorloop '0' voor huisnummer betekend nieuwbouw. Kan zijn adres nog niet bestaat of pand nog niet is gebouwd (status BAG is bijvoorbeeld; vergunning verleend, bouw gestart)
+* Huisnummertoevoeging (eventueel)
+* _1 = versie
+
+Enkele voorbeelden:
+
+W1474CB031_1
+W6247AV06_1
+W4208CA072_1
+W1861GM015_1
+W7627RZ5_1
+W1339SB263_1
+W5383KA06_1
+W8931EB015_1
+W6562LD036c_1
+W2282MZ0319F207_1
+
+
+
+</body>
+
+</html>
+
