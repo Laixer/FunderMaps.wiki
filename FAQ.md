@@ -94,6 +94,7 @@
 
 **Vraag:** Waarom zit er meer data in de webservice teruglevering?  
 **Antwoord:** We  vullen de webservice regelmatig aan met nieuwe velden. Wanneer deze gebruikt kunnen worden zijn benoemd op de productpagina.
+[fm_ws_19062024.xlsx](https://github.com/user-attachments/files/18641346/fm_ws_19062024.xlsx)
 
 **Vraag:** Hoe is het documentnummer van de NWWI Funderingsrisicorapportage opgebouwd?  
 **Antwoord:** 
