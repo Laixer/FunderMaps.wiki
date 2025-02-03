@@ -92,6 +92,9 @@
 **Vraag:** Wat zijn de belangrijkste stappen bij schadeontwikkeling en kansenanalyse?  
 **Antwoord:** De belangrijkste stappen omvatten het verzamelen van historische schadegegevens, statistische analyse, ontwikkeling van voorspellende modellen, en integratie van deze bevindingen in het platform om nauwkeurige risico- en schaderamingen te bieden.
 
+**Vraag:** Waarom zit er meer data in de webservice teruglevering?  
+**Antwoord:** We  vullen de webservice regelmatig aan met nieuwe velden. Wanneer deze gebruikt kunnen worden zijn benoemd op de productpagina.
+
 **Vraag:** Hoe is het documentnummer van de NWWI Funderingsrisicorapportage opgebouwd?  
 **Antwoord:** 
 
