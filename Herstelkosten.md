@@ -7,11 +7,11 @@ De herstelkosten variëren per situatie en zijn afhankelijk van:
 * De grootte van het pand of het te herstellen bouwblok
 * De beschikbaarheid van aannemers in de regio
 
-## Methoden en prijsbepaling
+## Uitgangspunten
 
 FunderMaps berekent de indicatieve herstelkosten op basis van verschillende uitgangspunten:
 ### Funderingsmethode
-* Voor panden met houten palen wordt uitgegaan van herstel via de tafellmethode. Andere technieken, zoals paalkopverlaging of gedeeltelijk herstel, worden door veel gemeenten niet meer vergund vanwege risico’s voor aangrenzende panden en het gebrek aan duurzaamheid van deze methoden.
+* Voor panden met houten palen wordt uitgegaan van herstel via de tafelmethode. Andere technieken, zoals paalkopverlaging of gedeeltelijk herstel, worden door veel gemeenten niet meer vergund vanwege risico’s voor aangrenzende panden en het gebrek aan duurzaamheid van deze methoden.
 * Voor panden met een fundering op staal is onderheien mogelijk, maar vaker wordt gebruikgemaakt van injectietechnieken. De toepasbaarheid van injecties is echter locatieafhankelijk.
 * Het verschil in kosten tussen de tafelmethode (houten palen) en injectietechnieken (ondiepe funderingen) is aanzienlijk.
 ### Diepte van de fundering
