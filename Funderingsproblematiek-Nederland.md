@@ -1,52 +1,17 @@
-## Inleiding
-Funderingsproblematiek is een groeiend zorgpunt in Nederland, vooral door variërende grondwaterstanden en bodemdaling. Het begrijpen en interpreteren van data over funderingsrisico's is cruciaal voor banken, verzekeraars en andere belanghebbenden. Dit artikel biedt een overzicht van de interpretatie van de data van Fundermaps en de geplande stappen om verdere inzichten te verschaffen.
+# Funderingsproblematiek in Nederland
 
-## Huidige Data-Interpretatie
-De huidige dataset van Fundermaps biedt inzicht in verschillende risico's die funderingen kunnen lopen, zoals droogstand en ontwateringsdiepte. Deze risico's zijn ingedeeld in risicoklassen (A-E) die aangeven hoe groot de kans op schade is.
+Funderingsproblematiek is een groeiend en vaak nog onderschat risico in Nederland. Oorzaken als bodemdaling, wisselende grondwaterstanden en verouderde funderingstypen zorgen in toenemende mate voor schade aan gebouwen. Vooral in gebieden met houten paalfunderingen of ondiepe funderingen op staal ontstaan problemen, die niet altijd direct zichtbaar zijn maar op termijn verstrekkende gevolgen kunnen hebben voor de waarde, veiligheid en bruikbaarheid van vastgoed.
 
-## Risico- en Schadeclassificatie
-1.	Droogstandsrisico: Dit risico verwijst naar de kans dat de fundering schade oploopt door een dalende grondwaterstand. Blootstelling van houten funderingspalen aan lucht kan leiden tot schimmelvorming en paalrot.
-2.	Ontwateringsrisico: Dit risico betreft panden met ondiepe funderingen die kwetsbaar zijn voor veranderingen in de ontwateringsdiepte.
-De classificatie in de risicocategorieën A-E is gebaseerd op de huidige situatie en de bijbehorende risicofactoren, zoals het type fundering, bodemtype, grondwaterstand, aanwezigheid van bomen en vegetatie, en lokale infrastructuurveranderingen.
-Enkele specifieke vragen gesteld over de data-interpretatie:
-1.	Tijdskader van Schade: De vraag of een indicatie van het tijdskader voor schade kan worden gegeven, werd gesteld. Fundermaps gaf aan dat voor houten palen een periode van 20-40 jaar is aangegeven voordat de palen niet meer voldoende houtdoorsnede hebben.
-2.	Combinatie van Risico’s: De vraag over hoe de totale kans op schade kan worden bepaald door droogstand en ontwateringsrisico te combineren, werd beantwoord met de uitleg dat deze risico’s niet samen voorkomen in classificatie A.
-## Overzicht Funderingsproblematiek in Nederland
+FunderMaps verzamelt en analyseert sinds 2020 grootschalig data over funderingstypen en risicofactoren in samenwerking met gemeenten, woningcorporaties, onderzoeksbureaus, taxateurs en banken. Inmiddelsgaat de  volledigheid van de database richting de 30% van de ruim 6,4 miljoen panden met een woon- of commerciële functie in Nederland waarvoor een funderingstype vastgesteld. Voor de overige panden wordt met behulp van modellen een inschatting gedaan op basis van onder meer bouwjaar, locatie, ondergrondgegevens en kenmerken van nabijgelegen panden. Deze modellen werken met een gelaagde betrouwbaarheid — van indicatief tot vastgesteld — en worden voortdurend gevalideerd aan de hand van praktijkonderzoek.
 
-De funderingsproblematiek in Nederland varieert op basis van funderingstype, bouwjaar en regio. Er zijn verschillende oorzaken van funderingsproblemen, waaronder:
+De risicoanalyse in FunderMaps richt zich met name op vier hoofdthema’s: droogstand (paalrot), ontwateringsdiepte (optrekkend vocht), bacteriële aantasting van houten palen (ook wel ‘palenpest’ genoemd), en negatieve kleef bij paalfunderingen. Droogstand ontstaat wanneer de grondwaterstand langdurig onder de bovenkant van houten palen komt te liggen, waardoor schimmels de fundering aantasten. Dit proces kan jaren duren, maar resulteert uiteindelijk in afname van draagkracht en verzakkingen. Bij ondiep gefundeerde panden vormt juist een té hoge grondwaterstand een probleem: vocht kruipt omhoog in muren en vloeren, wat leidt tot schimmelvorming en gezondheidsproblemen.
 
-- Droogstand houten palen (paalrot)
-- Optrekkend vocht in panden met ondiepe funderingen
-- Bacteriële aantasting houten palen (palenpest)
-- Negatieve kleef aan palen (extra belasting door historische ophogingen)
+In bepaalde regio’s, zoals Amsterdam, Gouda en de Zaanstreek, komt daarnaast veel bacteriële aantasting voor. Vooral grenenhouten palen — tot in de jaren '60 veel toegepast — zijn hier gevoelig voor. Anders dan schimmels, kunnen bacteriën ook zonder zuurstof overleven. Dat maakt dit type schade moeilijk te detecteren en nog lastiger te voorspellen.
 
-Voor een accurate risicoanalyse is het funderingstype cruciaal. Tot voor kort ontbrak er een landelijke database voor funderingstypes. In 2020 startte FunderMaps met het vastleggen van funderingstypes voor panden in Nederland. Hierbij worden archief- en onderzoeksgegevens verzameld in samenwerking met gemeenten, corporaties, onderzoeksbureaus, makelaars, taxateurs en banken. 
+Een ander fenomeen is negatieve kleef. Dit ontstaat wanneer de bodem rond funderingspalen sneller zakt dan de palen zelf, bijvoorbeeld door ophoging van wegen of natuurlijke bodemdaling. Hierdoor ontstaat extra wrijving en wordt de fundering zwaarder belast dan waarvoor deze oorspronkelijk is ontworpen.
 
-Anno 2024 is ongeveer **35% van de 6.424.561 panden** met een woon- of commerciële functie geïnventariseerd op funderingstype. Voor panden met onbekende funderingstypes wordt een inschatting gemaakt op basis van een getraind model. Dit model classificeert funderingstypes met verschillende betrouwbaarheidsniveaus, van *indicatief* tot *vastgesteld*. Zie de documentatie voor meer details over het funderingstypemodel.
+Wat de situatie extra complex maakt, is dat funderingsrisico’s zich niet netjes per pand beperken, maar vaak per bouwkundige eenheid of straatbeeld verspreid zijn. Als één pand funderingsschade toont, is de kans groot dat naastgelegen panden binnen dezelfde bouwstroom ook risico lopen. FunderMaps houdt daarom niet alleen rekening met individuele panddata, maar werkt met afgeleide informatie op basis van bouwkundige eenheden en regionale patronen.
 
+Voor veel gemeenten, provincies en financiële instellingen is het cruciaal om deze risico’s vroegtijdig te signaleren. Om die reden werkt FunderMaps ook aan kaarten met cumulatieve risico-informatie, die in de nabije toekomst beschikbaar komen op wijk- en buurtniveau. Daarnaast wordt gewerkt aan een kaart met indicatieve herstelkosten per pand, zodat betrokken partijen vroegtijdig kunnen anticiperen op noodzakelijke maatregelen.
 
-De funderingsproblematiek in Nederland varieert op basis van funderingstype, bouwjaar en regio:
-<<afbeelding Nederland en problemen>>
-
-Er zijn verschillende oorzaken van funderingsproblemen, waaronder:
-- Droogstand houten palen (Paalrot)
-- Optrekkend vocht in panden met ondiepe funderingen
-- Bacteriële aantasting houten palen (Palenpest)
-- Negatieve kleef aan palen (extra belasting door historische ophogingen)
-
-Voor een accurate risicoanalyse is het funderingstype cruciaal. Tot voor kort ontbrak er een landelijke database voor funderingstypes. In 2020 startte FunderMaps met het vastleggen van funderingstypes voor panden in Nederland. Hierbij worden archief- en onderzoeksgegevens verzameld in samenwerking met gemeenten, corporaties, onderzoeksbureaus, makelaars, taxateurs en banken.
-
-Anno 2024 is ongeveer 35% van de 6.424.561 panden met een woon- of commerciële functie geïnventariseerd op funderingstype. Voor panden met onbekende funderingstypes wordt een inschatting gemaakt op basis van een getraind model. Dit model classificeert funderingstypes met verschillende betrouwbaarheidsniveaus, van indicatief tot vastgesteld. Zie de documentatie voor meer details over het funderingstypemodel.
-
-De risicoanalyses van FunderMaps zijn gebaseerd op:
-1. Vastgestelde kwaliteitsinformatie van panden of afgeleide gegevens voor naastgelegen panden, gebaseerd op historische beoordelingen van funderingskwaliteit. Panden binnen een bouwkundige eenheid met aangetoonde funderingsschade impliceren dat andere panden in dezelfde eenheid mogelijk ook schade hebben of zullen ontwikkelen. Dit geldt ook voor panden met herstelde funderingen in een bouwkundige eenheid of bouwstroom. De betrouwbaarheid van deze analyse neemt toe met de hoeveelheid beschikbare vastgestelde informatie.
-
-2. Modellen voor risicobepaling, gebaseerd op een mix van vastgestelde en aangenomen funderingstypes. Deze modellen gebruiken verschillende soorten en varianten van datasets, zoals van de ondergrond, grondwaterstanden en pandeigenschappen. Allen uit diverse bronnen met variërende nauwkeurigheid en resolutie. Het unieke aspect van deze risicomodellen is dat ze zoveel mogelijk uitgaan van pand- en regionaalspecifieke meet- en onderzoeksresultaten in plaats van generieke aannames zoals classificatie van funderingstype op basis van bouwjaar. Zo kunnen bijvoorbeeld metingen van de aanleghoogte van funderingen dienen als uitgangspunt voor vergelijkbare panden in een wijk. Bij datalacunes worden regionale gemiddelden en kengetallen van ervaringsdeskundigen gebruikt. De modelresultaten worden gevalideerd met vastgestelde kwaliteitsinformatie. Zie de documentatie voor meer details over het funderingsrisicomodel.
-
-Op deze manier kan voor elk pand in Nederland een funderingsspecifiek risicoprofiel worden bepaald, gebaseerd op een combinatie van onderzoeksresultaten en gevalideerde modelberekeningen.
-
-In aanvulling hierop worden enkele cumulatieve risicokaarten toegevoegd voor een groter gebied en wordt een indicatie per pand gegeven voor eventuele kosten voor funderingsherstel:
-
-- Cumulatieve risicokaart op buurtniveau (niet beschikbaar).
-- Cumulatieve risicokaart op wijkniveau (niet beschikbaar).
-- Kaart voor [herstelkosten]
+Dankzij de combinatie van velddata, archiefonderzoek en slimme modellering is het mogelijk om voor elk pand in Nederland een funderingsspecifiek risicoprofiel op te stellen. Daarmee dragen de analyses van FunderMaps bij aan het vergroten van bewustzijn, het verbeteren van beleidskeuzes en het stimuleren van tijdig funderingsherstel. Wat ooit als lokaal probleem werd gezien, blijkt inmiddels een nationaal vraagstuk van grote maatschappelijke impact.
