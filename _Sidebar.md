@@ -14,8 +14,6 @@
 - [[Platformoverzicht]]
 - [[Kaartlagen-overzicht]]
 - [[Kaartlaag-Funderingsrisico]]
-- [[Funderingsrisico-interpretatie]]
-- [[Funderingsrisico-uitbreiding]]
 - [[Kaartlaag-Pandzakking]]
 - [[Kaartlaag-Rapportagegegevens]]
 - [[Kaartlaag-BAG-AHN]]
@@ -24,7 +22,13 @@
 - [[Kaartlaag-Funderingstypes]]
 - [[Kaartlaag-Herstelde-funderingen]]
 
+## 3. Funderingsrisico's
+- [[Funderingsproblematiek Nederland]]
+- [[Shadeontwikkeling en Kansen]]
+
 ## 3. QuickScan
+- [[Wat is een QuickScan]]
+- [Beoordleingn]]
 - [[Software]]
 
 ## 4. Data en Risico
