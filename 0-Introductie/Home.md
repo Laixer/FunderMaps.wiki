@@ -30,4 +30,23 @@ Sinds de oprichting in 2017 heeft FunderMaps samengewerkt met tal van gemeenten,
 
 Door de combinatie van nauwkeurige data-invoer, geavanceerde analyses en gedetailleerde risicokaarten biedt FunderMaps een gedetailleerd risicobeeld op pandniveau, wat verder gaat dan bestaande tools zoals de funderingsviewer van KCAF en de Klimaatschadeschatter. De Data as a Service (DaaS) binnen het SaaS-platform biedt een continu bijgewerkt en betrouwbaar inzicht, waardoor gebruikers tijdig geïnformeerd worden en de juiste herstelmaatregelen kunnen treffen.
 
+---
 
+## 📬 Contact
+
+Heb je vragen of wil je meer weten over FunderMaps? Neem gerust contact op:
+
+**Don Zandbergen**  
+✉️ [don@fundermaps.com](mailto:don@fundermaps.com)
+
+📎 Volg ons op [LinkedIn](https://www.linkedin.com/company/26521848/admin/dashboard/)
+
+---
+
+## 🤝 Samenwerking met KCAF
+
+FunderMaps is ontwikkeld in samenwerking met het Kennis Centrum Aanpak Funderingsproblematiek (KCAF).  
+Het KCAF ondersteunt gemeenten, corporaties en andere organisaties bij de aanpak van funderingsproblematiek en is betrokken bij standaardisatie, kennisdeling en beleidsontwikkeling.
+
+🌐 Meer informatie: [kcaf.nl](https://www.kcaf.nl)  
+📎 KCAF op [LinkedIn](https://www.linkedin.com/company/5355729/admin/dashboard/)

@@ -65,3 +65,10 @@ Op basis van de ingevoerde gegevens voert FunderMaps automatisch analyses uit, z
 - **Beheer van gebruikersrechten:** Hoofdgebruikers kunnen accounts beheren en rechten toewijzen
 - **Automatische koppelngen met openbare bronnen.
 - **Volledige controle over data:** Gebruikers hebben toegang tot alle ingevoerde en verwerkte gegevens op adresniveau
+---
+
+## Instelbaarheid per organisatie
+
+Binnen het platform kunnen specifieke kaartlagen beschikbaar worden gesteld per organisatie. Hierdoor krijgen gebruikers alleen toegang tot de kaartinformatie waarvoor zij gemachtigd zijn.
+
+Daarnaast vindt afbakening plaats op basis van een zogenoemde **Geofence**: een digitale contour die bepaalt welke geografische gebieden voor een organisatie toegankelijk zijn.

@@ -13,8 +13,6 @@ In FunderMaps kunnen verschillende soorten gegevens worden verwerkt, variërend 
 1. Archiefgegevens `archive_research`
 1. QuickScan `quickscan`
 
-De QuickScan wordt hierin niet meegenomen, dat is een aparte registratie.
-
 ## Hiërarchie Samples
 
 **Rapportdatum ouder dan bouwjaar**
@@ -39,7 +37,4 @@ De handhavingstermijnen worden grafisch uitgezet ten opzichte van de rapportdatu
 
 Wanneer er (funderings-)onderzoek is uitgevoerd bij panden, kan de schadeoorzaak zijn vastgesteld. Deze kaartlaag presenteert die informatie. De vastgestelde schadeoorzaken worden in de funderingsrisicoanalyses als vastgesteld uitgangspunt opgenomen en als zodanig verwerkt. Deze kaartlaag geeft de vastgestelde schadeoorzaak weer.
 
-
-
-
-
+> 🔧 *Enhancement: In de toekomst wordt een waarschuwing getoond wanneer een gebruiker gegevens invult voor een pand waarvan het bouwjaar buiten het analysebereik valt.*
