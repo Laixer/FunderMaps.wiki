@@ -17,8 +17,8 @@ In afwijking van artikel 6.3 van de koopovereenkomst en in afwijking van artikel
 
 Koper aanvaardt door de aankoop van deze woning alle risico’s vanwege schade aan de fundering of schade vanwege verzakking van de woning zoals in deze omgeving kan ontstaan en koper vrijwaart verkoper van alle aanspraken welke hieruit zouden kunnen voortvloeien
 
-Eventueel kan nog worden toegevoegd, dat met dit risico rekening is gehouden in de verkoopprijs en dan zou je dat nog kunnen toevoegen als volgt: “De gerealiseerde koopprijs is het resultaat van de onderhandeling tussen partijen waarbij met het voorstaande risico rekening is gehouden”
----
+> ✎ Eventueel kan nog worden toegevoegd, dat met dit risico rekening is gehouden in de verkoopprijs en dan zou je dat nog kunnen toevoegen als volgt: “De gerealiseerde koopprijs is het resultaat van de onderhandeling tussen partijen waarbij met het voorstaande risico rekening is gehouden”
+
 
 ## Voor opname in een verkoopovereenkomst
 
