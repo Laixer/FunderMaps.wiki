@@ -35,3 +35,6 @@ Coaching wordt aangeboden door KCAF voor zowel intern als extern gebruik. Versch
 * Presentaties
 
 FunderMaps biedt gemeenten, corporaties en andere belanghebbenden een krachtig platform dat uitgebreide inzichten biedt in funderingsproblemen en risico’s. Door de combinatie van nauwkeurige risicoanalyses, toegang tot satellietdata, een lokaal funderingsloket en aanvullende diensten, ondersteunt FunderMaps gebruikers bij het effectief beheren en oplossen van funderingsproblemen. Het transparante kostenmodel en de herinvestering van opbrengsten zorgen ervoor dat het platform blijft groeien en verbeteren. Hierdoor krijgen gebruikers toegang tot betrouwbare, up-to-date informatie en kunnen zij effectieve beslissingen nemen over herstel en onderhoud van funderingen.
+## Inhoud
+
+Deze pagina bevat momenteel beperkte inhoud.

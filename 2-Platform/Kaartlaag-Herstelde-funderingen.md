@@ -12,3 +12,6 @@ Minder gangbare vormen van herstel die vroeger zijn gebruikt betreffen:
 
 - **Paalkopverlaging:** Het houten kopdeel wordt vervangen door een betonnen opzetter.
 - **Partieel herstel:** Herstel vindt slechts plaats bij één pand in een bouwblok.
+## Inhoud
+
+Deze pagina bevat momenteel beperkte inhoud.

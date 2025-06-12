@@ -1,4 +1,3 @@
-# Herstelkosten bij funderingsproblemen
 
 FunderMaps geeft een indicatie van de funderingsherstelkosten, **ongeacht het risiconiveau** dat aan een pand is toegekend. Deze kosteninschatting is bedoeld als hulpmiddel voor:
 

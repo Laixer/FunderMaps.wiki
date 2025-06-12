@@ -71,4 +71,4 @@ Op basis van de ingevoerde gegevens voert FunderMaps automatisch analyses uit, z
 
 Binnen het platform kunnen specifieke kaartlagen beschikbaar worden gesteld per organisatie. Hierdoor krijgen gebruikers alleen toegang tot de kaartinformatie waarvoor zij gemachtigd zijn.
 
-Daarnaast vindt afbakening plaats op basis van een zogenoemde **Geofence**: een digitale contour die bepaalt welke geografische gebieden voor een organisatie toegankelijk zijn.
+Daarnaast vindt afbakening vindt plaats op basis van een zogenoemde **Geofence**: een digitale contour die bepaalt welke geografische gebieden voor een organisatie toegankelijk zijn.

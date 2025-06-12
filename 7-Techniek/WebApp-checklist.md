@@ -1,4 +1,3 @@
-# WebApp Checklist
 ### HTTPS
 * Dual stack IP when possible
 * Enabled HTTP/2
@@ -59,3 +58,6 @@ Herbouw de indexes met het volgende commando:
 ```
 REINDEX TABLE geocoder.building;
 ```
+## Inhoud
+
+Deze pagina bevat momenteel beperkte inhoud.

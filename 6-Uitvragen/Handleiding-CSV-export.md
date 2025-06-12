@@ -12,3 +12,7 @@ Output in DigitalOcean wordt opgeslagen volgens het volgende format:
 
 Voorbeeld: `export_rabobank_Q4_2024_02122024`
 
+
+## Inhoud
+
+Deze pagina bevat momenteel beperkte inhoud.

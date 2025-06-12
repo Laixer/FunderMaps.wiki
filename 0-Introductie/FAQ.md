@@ -1,4 +1,3 @@
-### FAQ
 
 #### Kostenramingen voor herstel
 
@@ -124,3 +123,7 @@ W2282MZ0319F207_1
 
 </html>
 
+
+## Inhoud
+
+Deze pagina bevat momenteel beperkte inhoud.

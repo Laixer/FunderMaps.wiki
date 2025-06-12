@@ -27,8 +27,6 @@
 - [[Kaartlaag-Herstelde-funderingen]]
 
 ## 3. QuickScan
-- [[Wat is QuickScan]]
-- [[Beoordelingsproces]]
 - [[Software]]
 
 ## 4. Data en Risico

@@ -10,3 +10,6 @@ De CSV-bestanden zijn bedoeld om grote hoeveelheden panden in FunderMaps te lade
   - Voorzie BAG nummeraanduiding-id van de prefix `NL.IMBAG.NUMMERAANDUIDING.`
 
 Door deze richtlijnen te volgen, zorgt u ervoor dat de gegevens consistent en correct zijn voor verdere verwerking door de FunderMaps webservice.
+## Inhoud
+
+Deze pagina bevat momenteel beperkte inhoud.

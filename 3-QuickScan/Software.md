@@ -1,4 +1,3 @@
-# QuickScan Software
 
 In het voorjaar van 2025 volgt er een applicatie voor het maken, rapporteren en verwerken van de meetgegevens uit een QuickScan-opname. Aanmelden voor een proefperiode kan via [info@fundermaps.com](mailto:info@fundermaps.com).
 
