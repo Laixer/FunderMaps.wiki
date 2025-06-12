@@ -1,3 +1,16 @@
+## Inleiding
+Funderingsproblematiek is een groeiend zorgpunt in Nederland, vooral door variërende grondwaterstanden en bodemdaling. Het begrijpen en interpreteren van data over funderingsrisico's is cruciaal voor banken, verzekeraars en andere belanghebbenden. Dit artikel biedt een overzicht van de interpretatie van de data van Fundermaps en de geplande stappen om verdere inzichten te verschaffen.
+
+## Huidige Data-Interpretatie
+De huidige dataset van Fundermaps biedt inzicht in verschillende risico's die funderingen kunnen lopen, zoals droogstand en ontwateringsdiepte. Deze risico's zijn ingedeeld in risicoklassen (A-E) die aangeven hoe groot de kans op schade is.
+
+## Risico- en Schadeclassificatie
+1.	Droogstandsrisico: Dit risico verwijst naar de kans dat de fundering schade oploopt door een dalende grondwaterstand. Blootstelling van houten funderingspalen aan lucht kan leiden tot schimmelvorming en paalrot.
+2.	Ontwateringsrisico: Dit risico betreft panden met ondiepe funderingen die kwetsbaar zijn voor veranderingen in de ontwateringsdiepte.
+De classificatie in de risicocategorieën A-E is gebaseerd op de huidige situatie en de bijbehorende risicofactoren, zoals het type fundering, bodemtype, grondwaterstand, aanwezigheid van bomen en vegetatie, en lokale infrastructuurveranderingen.
+Enkele specifieke vragen gesteld over de data-interpretatie:
+1.	Tijdskader van Schade: De vraag of een indicatie van het tijdskader voor schade kan worden gegeven, werd gesteld. Fundermaps gaf aan dat voor houten palen een periode van 20-40 jaar is aangegeven voordat de palen niet meer voldoende houtdoorsnede hebben.
+2.	Combinatie van Risico’s: De vraag over hoe de totale kans op schade kan worden bepaald door droogstand en ontwateringsrisico te combineren, werd beantwoord met de uitleg dat deze risico’s niet samen voorkomen in classificatie A.
 ## Overzicht Funderingsproblematiek in Nederland
 
 De funderingsproblematiek in Nederland varieert op basis van funderingstype, bouwjaar en regio. Er zijn verschillende oorzaken van funderingsproblemen, waaronder:
