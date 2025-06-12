@@ -8,7 +8,6 @@
 ## 1. Werkwijze
 - [[Funderingsloketten]]
 - [[Herstelkosten]]
-- [[Verkoop-en-juridisch]]
 - [[Samenwerking]]
 
 ## 2. Platform
@@ -39,13 +38,14 @@
 - [[API-statistics]]
 - [[Webservice-overzicht]]
 
-## 6. Uitvragen
-- [[CSV-voorbereiding]]
-- [[Handleiding-CSV-export]]
+## 6. Programma’s van Eisen en juridische kaders
 - [[PvE-Funderingsonderzoek]]
 - [[PvE-QuickScan]]
+- [[Verkoop-en-juridisch]]
 
 ## 7. Techniek
 - [[Kaartkleuren]]
 - [[Technische-componenten]]
 - [[WebApp-checklist]]
+- [[CSV-voorbereiding]]
+- [[Handleiding-CSV-export]]
