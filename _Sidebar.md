@@ -1,16 +1,17 @@
 # FunderMaps Wiki
 
-## 0. Introductie
+## 1. Introductie
 - [[Home]]
 - [[Ontstaan-van-FunderMaps]]
 - [[FAQ]]
 
-## 1. Werkwijze
-- [[Funderingsloketten]]
-- [[Herstelkosten]]
+## 2. Werkwijze
 - [[Samenwerking]]
+- [[Funderingsloketten]]
+- [[Herstelregister]]
+- [[Onderzoeksbureaus]]
 
-## 2. Platform
+## 3. Platform
 - [[Platformoverzicht]]
 - [[Kaartlagen-overzicht]]
 - [[Kaartlaag-Funderingsrisico]]
@@ -22,29 +23,21 @@
 - [[Kaartlaag-Funderingstypes]]
 - [[Kaartlaag-Herstelde-funderingen]]
 
-## 3. Funderingsrisico's
-- [[Funderingsproblematiek Nederland]]
-- [[Shadeontwikkeling en Kansen]]
+## 4. Funderingsrisico's
+- [[Funderingsproblematiek-Nederland]]
+- [[Shadeontwikkeling-en-Kansen]]
+- [[Risicoduiding]]
+- [[Herstelkosten]]
 
-## 3. QuickScan
-- [[Wat is een QuickScan]]
+## 5. QuickScan
+- [[Wat-is-een-QuickScan]]
 - [[Beoordeling]]
 - [[Software]]
 
-## 4. Data en Risico
-- [[Register]]
-- [[Risicoduiding]]
-- [[Verrijking]]
-
-## 5. API en Techniek
+## 6. API
 - [[API-analysis]]
 - [[API-statistics]]
 - [[Webservice-overzicht]]
-
-## 6. Programma’s van Eisen en juridische kaders
-- [[PvE-Funderingsonderzoek]]
-- [[PvE-QuickScan]]
-- [[Verkoop-en-juridisch]]
 
 ## 7. Techniek
 - [[Kaartkleuren]]
@@ -52,3 +45,9 @@
 - [[WebApp-checklist]]
 - [[CSV-voorbereiding]]
 - [[Handleiding-CSV-export]]
+
+## 6. Programma’s van Eisen en juridische kaders
+- [[PvE-Funderingsonderzoek]]
+- [[PvE-QuickScan]]
+- [[Verkoop-en-juridisch]]
+
