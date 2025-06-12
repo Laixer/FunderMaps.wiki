@@ -27,7 +27,7 @@
 - [[Kaartlaag-Herstelde-funderingen]]
 
 ## 3. QuickScan
-- [[Wat-is-QuickScan]]
+- [[Wat is QuickScan]]
 - [[Beoordelingsproces]]
 - [[Software]]
 
