@@ -1,3 +1,16 @@
+## Overzicht Funderingsproblematiek in Nederland
+
+De funderingsproblematiek in Nederland varieert op basis van funderingstype, bouwjaar en regio. Er zijn verschillende oorzaken van funderingsproblemen, waaronder:
+
+- Droogstand houten palen (paalrot)
+- Optrekkend vocht in panden met ondiepe funderingen
+- Bacteriële aantasting houten palen (palenpest)
+- Negatieve kleef aan palen (extra belasting door historische ophogingen)
+
+Voor een accurate risicoanalyse is het funderingstype cruciaal. Tot voor kort ontbrak er een landelijke database voor funderingstypes. In 2020 startte FunderMaps met het vastleggen van funderingstypes voor panden in Nederland. Hierbij worden archief- en onderzoeksgegevens verzameld in samenwerking met gemeenten, corporaties, onderzoeksbureaus, makelaars, taxateurs en banken. 
+
+Anno 2024 is ongeveer **35% van de 6.424.561 panden** met een woon- of commerciële functie geïnventariseerd op funderingstype. Voor panden met onbekende funderingstypes wordt een inschatting gemaakt op basis van een getraind model. Dit model classificeert funderingstypes met verschillende betrouwbaarheidsniveaus, van *indicatief* tot *vastgesteld*. Zie de documentatie voor meer details over het funderingstypemodel.
+
 
 De funderingsproblematiek in Nederland varieert op basis van funderingstype, bouwjaar en regio:
 <<afbeelding Nederland en problemen>>
