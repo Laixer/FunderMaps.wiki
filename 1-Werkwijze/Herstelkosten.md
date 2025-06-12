@@ -35,7 +35,7 @@ Andere technieken, zoals *paalkopverlaging*, worden **niet meer meegenomen** van
 
 | Herstelmethode         | Richtprijs per m² |
 |------------------------|-------------------|
-| Injectietechniek       | € 300,-           |
+| Injectietechniek       | € 450,-           |
 | Tafelmethode (palen)   | € 1.800,-         |
 
 De benodigde **paallengte** is regioafhankelijk en beïnvloedt de prijs. In gebieden zoals Rotterdam zijn langere palen nodig dan bijvoorbeeld in Friesland, waar de draagkrachtige zandlaag minder diep ligt.
