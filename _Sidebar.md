@@ -14,7 +14,6 @@
 - [[Platformoverzicht]]
 - [[Kaartlagen-overzicht]]
 - [[Kaartlaag-Funderingsrisico]]
-- [[Funderingsrisico-methode]]
 - [[Funderingsrisico-interpretatie]]
 - [[Funderingsrisico-uitbreiding]]
 - [[Kaartlaag-Pandzakking]]
