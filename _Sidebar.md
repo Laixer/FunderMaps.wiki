@@ -23,7 +23,7 @@
   - [Pandzakking](Kaartlaag-Pandzakking)
   - [Funderingsrisico](Kaartlaag-Funderingsrisico)
 
-## 🔍 QuickScan (voorheen FunderScan)
+## 🔍 QuickScan
 - [Wat is QuickScan?](Wat-is-QuickScan)
 - [Beoordelingsproces (metingen, interpretatie)](Beoordelingsproces)
 - [QuickScan Software](Software)
