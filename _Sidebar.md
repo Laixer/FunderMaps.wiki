@@ -28,7 +28,7 @@
 
 ## 3. QuickScan
 - [[Wat is een QuickScan]]
-- [Beoordleingn]]
+- [[Beoordleingn]]
 - [[Software]]
 
 ## 4. Data en Risico
