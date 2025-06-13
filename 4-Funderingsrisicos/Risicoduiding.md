@@ -1,12 +1,123 @@
-# Risico FunderMaps
+# Risicolabels binnen FunderMaps
 
-## Categorie C: Licht verhoogd risico
-Panden in risicocategorie C vertonen een licht verhoogd risico op funderingsproblemen. Dit komt doordat bepaalde factoren in de ondergrond of in de funderingsconstructie gevoelig zijn voor verzakkingen of andere funderingsschade. Daarom geldt het volgende advies:
-Beperk structurele wijzigingen: Vermijd ingrijpende aanpassingen aan het gebouw die kunnen leiden tot verzwaring van de constructie, zoals het plaatsen van zware installaties of het toevoegen van extra verdiepingen.
+## <img src="https://github.com/user-attachments/assets/51386138-9e25-4b84-83cf-36248359f0c4" alt="a" height="20"/> Risicolabel A – Geen verhoogd risico
+**Kans op schade:** < 0,1%  
+**Interpretatie binnen FunderMaps-context**
 
-**Risico bij investeringen:** Wees voorzichtig met investeringen in deze panden. De kwaliteit van de fundering kan mogelijk onvoldoende zijn om de afschrijving van nieuwe investeringen te rechtvaardigen. Er bestaat een kans dat de fundering verder achteruitgaat, waardoor de levensduur van investeringen wordt beperkt.
+Panden in deze categorie zijn óf voorzien van een duurzame fundering die niet gevoelig is voor grondwatergerelateerde risico’s, zoals betonpalen of prefab funderingen, óf zijn aantoonbaar hersteld. Hierdoor is het risico op funderingsschade in de toekomst verwaarloosbaar klein.
 
-**Advies voor exploitatie:** Wij adviseren doorgaans een exploitatieperiode van circa 20 jaar, onder de aanname van stabiele omstandigheden. 
-Actieve monitoring: Houd het effect van grondwaterstand en bodemomstandigheden nauwlettend in de gaten. Wanneer er afwijkingen of veranderingen worden waargenomen, zoals verzakkingen of scheuren, is aanvullend funderingsonderzoek noodzakelijk. Dit kan met elke 3-5 jaar een evaluatie op basis van de FunderMaps analyses met niet grondwaterstandsuitgangspunten en satellietdata of eventueel andere monitoringtools om veranderingen (vroegtijdig) te signaleren.
+### 🚩 Oorzaken voor dit label:
+- Funderingsherstel uitgevoerd en geregistreerd  
+- Funderingstype met bewezen bestendigheid tegen droogstand of vochtbelasting  
+- Geen signalen van afwijkend zakkingsgedrag of schade  
 
-**Waakzaamheid bij omgevingsveranderingen:** Let extra goed op bij bodemdaling, fluctuaties in de grondwaterstand en werkzaamheden in de directe omgeving, zoals rioolvervanging of ophoging van de straat. Dit soort veranderingen kunnen de stabiliteit van de fundering beïnvloeden. Periodieke controles en alertheid bij klachten van bewoners zijn daarom sterk aan te raden. Er is hier een relatie / goed contact met de Gemeente noodzakelijk inzake haar onderhoudsplanning.
+### 💡 Advies bij label A
+- Geen extra maatregelen nodig  
+- Geen verder funderingsonderzoek nodig  
+- Regelmatige inspecties volgens normaal meerjarenonderhoudsplan volstaan  
+- Blijf alert bij grootschalige omgevingsingrepen (zoals ophoging of bemaling), maar verder geen bijzonderheden  
+
+---
+
+## <img src="https://github.com/user-attachments/assets/2f5c1bd9-073b-46f1-b791-ed16fca83588" alt="b" height="20"/> Risicolabel B – Geen verhoogd risico, wel gevoelig
+**Kans op schade:** < 1%  
+**Interpretatie binnen FunderMaps-context**
+
+De fundering van het pand behoort tot een type dat in theorie gevoelig kan zijn voor funderingsschade (bijvoorbeeld houten palen of fundering op staal), maar op basis van de beschikbare data en modelberekeningen zijn er geen aanwijzingen voor verhoogd risico. Er zijn ook geen meetgegevens of onderzoeksresultaten bekend die duiden op schade of verhoogde zakking.
+
+### 🚩 Oorzaken voor dit label:
+- Geen verhoogde zakkingssnelheid of afwijkingen uit satellietmetingen  
+- Geen meldingen of visuele schade  
+- Funderingstype wel potentieel kwetsbaar, maar géén signalen van verslechtering  
+
+### 💡 Advies bij label B
+- Geen direct onderzoek nodig, tenzij veranderingen optreden  
+- Houd de situatie in de gaten bij (her)ontwikkeling of renovatie  
+- Controleer grondwaterdata bij grotere werkzaamheden in de buurt  
+- Mogelijk geschikt voor investeringen met normale afschrijvingstermijn  
+
+---
+
+## <img src="https://github.com/user-attachments/assets/ad47fe7b-a669-48eb-9068-e5d46944b072" alt="c" height="20"/> Risicolabel C – Licht verhoogd risico
+**Kans op schade:** < 10%  
+**Interpretatie binnen FunderMaps-context**
+
+Panden in deze categorie hebben geen directe funderingsproblemen, maar wel verhoogde gevoeligheid vanwege de ondergrond, ouderdom of specifieke constructie.
+
+### 🚩 Oorzaken van verhoogde kwetsbaarheid:
+- Houten paalfundering in zone met lage of fluctuerende grondwaterstand  
+- Fundering op staal in gebied met beperkte ontwateringsdiepte  
+- Funderingstype is modelmatig of afgeleid bepaald  
+- Leeftijd en bouwperiode vallen in risicovolle categorie  
+
+### 💡 Advies bij label C
+- Beperk structurele aanpassingen (geen extra verdiepingen of zware installaties)  
+- Pas exploitatieplanning aan op 20 jaar  
+- Monitor elke 3–5 jaar met FunderMaps-analyse of satellietdata  
+- Wees alert bij omgevingsveranderingen zoals straatophogingen of bemalingen  
+
+---
+
+## <img src="https://github.com/user-attachments/assets/d49d6ab4-af99-4e9d-84f8-72d2f5382708" alt="d" height="20"/> Risicolabel D – Verhoogd risico
+**Kans op schade:** < 30%  
+**Interpretatie binnen FunderMaps-context**
+
+Bij panden in deze categorie zijn er meerdere signalen die wijzen op een verhoogd risico op funderingsschade. De uitgangspunten uit de FunderMaps-modellen worden hierbij overschreden. Dit label wordt ook toegekend wanneer:
+- Er een funderingsonderzoek is dat schade bevestigt  
+- Een pand zakt aantoonbaar sneller dan vergelijkbare panden  
+- In hetzelfde bouwblok een ander pand funderingsproblemen of herstel heeft  
+
+### 🚩 Oorzaken voor dit label:
+- Afwijkend zakkingsgedrag (InSAR of optisch)  
+- Onderzoeksgegevens tonen schade of zwakte  
+- Funderingstype in combinatie met bodem- en grondwatercondities vormt een verhoogd risico  
+
+### 💡 Advies bij label D
+- Aanvullend funderingsonderzoek noodzakelijk (QuickScan, archiefonderzoek of funderingsinspectie)  
+- Beperk ingrijpende bouwkundige wijzigingen  
+- Bereid je voor op mogelijk herstel binnen 5–10 jaar  
+- Prioriteer maatregelen in MJOP of vastgoedstrategie  
+
+---
+
+## <img src="https://github.com/user-attachments/assets/c33abfd9-e517-4b87-b66f-831b70b3541e" alt="e" height="20"/> Risicolabel E – Zeer hoog risico
+**Kans op schade:** > 30%  
+**Interpretatie binnen FunderMaps-context**
+
+Het risico is hier aangetoond: het pand heeft een slechte funderingskwaliteit, vastgesteld door funderingsonderzoek of zakkingsmetingen. De kwaliteit is zodanig slecht dat herstel onvermijdelijk is, of zelfs al dringend nodig is. In sommige gevallen is aanvullend onderzoek niet meer nodig; de situatie is helder.
+
+### 🚩 Oorzaken voor dit label:
+- Funderingsonderzoek bevestigt ernstige gebreken  
+- Zakkingsnelheid is extreem ten opzichte van vergelijkbare panden  
+- Constructieve schade zichtbaar of gemeld  
+- Herstel is vaak al gepland of in voorbereiding  
+
+### 💡 Advies bij label E
+- Direct hersteltraject starten (indien nog niet opgepakt)  
+- Geen verdere investeringen doen zonder funderingsherstel  
+- Onderzoek is vaak reeds afgerond – focus op aanpak en financiering  
+- Informeer bewoners, eigenaren of andere stakeholders proactief  
+
+---
+
+## 📘 Tabel: Risicoclassificatie FunderMaps
+
+| Label | Risico op schade | Omschrijving |
+|-------|------------------|--------------|
+| <img src="https://github.com/user-attachments/assets/51386138-9e25-4b84-83cf-36248359f0c4" alt="a" height="16"/> A | < 0,1% | Geen verhoogd risico – fundering hersteld of op beton |
+| <img src="https://github.com/user-attachments/assets/2f5c1bd9-073b-46f1-b791-ed16fca83588" alt="b" height="16"/> B | < 1%   | Geen verhoogd risico, maar wel gevoelig voor veranderingen |
+| <img src="https://github.com/user-attachments/assets/ad47fe7b-a669-48eb-9068-e5d46944b072" alt="c" height="16"/> C | < 10%  | Licht verhoogd risico – kwetsbare bodem of fundering |
+| <img src="https://github.com/user-attachments/assets/d49d6ab4-af99-4e9d-84f8-72d2f5382708" alt="d" height="16"/> D | < 30%  | Verhoogd risico – aanwijzingen voor problematiek |
+| <img src="https://github.com/user-attachments/assets/c33abfd9-e517-4b87-b66f-831b70b3541e" alt="e" height="16"/> E | > 30%  | Zeer hoog risico – aangetoonde schade of metingen aanwezig |
+
+---
+
+## 🧭 Belang van juiste interpretatie
+
+Hoewel panden in categorie C geen direct bewijs van schade vertonen, betekent dit niet dat het risico verwaarloosbaar is. Het risiconiveau is gebaseerd op een combinatie van funderingsparameters, lokale data en modellen. In sommige gebieden kan de classificatie enigszins conservatief zijn, vooral wanneer directe onderzoeksdata beperkt is. Monitoring en toetsing op basis van aanvullende gegevens blijft dan ook essentieel.
+
+---
+
+## 🤝 Samenwerking en opvolging
+
+Het is raadzaam om in contact te blijven met de gemeente over geplande werkzaamheden in de openbare ruimte. Werkzaamheden zoals ophogingen, bemaling of rioolvervanging kunnen lokaal effect hebben op grondwaterstanden en daarmee de fundering beïnvloeden. Bij signalen van schade is een aanvullend funderingsonderzoek aan te bevelen.
