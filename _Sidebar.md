@@ -25,8 +25,8 @@
 
 ## 4. Funderingsrisico's
 - [[Funderingsproblematiek-Nederland]]
-- [[Shadeontwikkeling-en-Kansen]]
 - [[Risicoduiding]]
+- [[Shadeontwikkeling-en-Kansen]]
 - [[Herstelkosten]]
 
 ## 5. QuickScan
