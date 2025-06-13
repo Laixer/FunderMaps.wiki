@@ -27,39 +27,6 @@ In Rotterdam is op basis van kansklassen en een simulatie tot 2040 de volgende i
 
 ---
 
-## Inzicht in categorie D en E
-Binnen risicocategorie **D** (verhoogd risico) zijn twee subgroepen te onderscheiden:
-- Panden met verhoogde kans op schade
-- Panden met aangetoonde schade of metingen → ingedeeld als **categorie E**
-
-Wanneer panden in categorie E uit de analyse worden gefilterd, neemt de schadeverwachting binnen categorie D af. De interpretatie is echter niet altijd zuiver: in probleemgebieden is meer onderzoek uitgevoerd, waardoor daar een hogere datadekking en betrouwbaarheid geldt. In niet-geanalyseerde gebieden is het mogelijk dat de risicobeoordeling juist een overschatting is. Dit was reden voor FunderMaps om sinds 2021 ook buiten bekende risicogebieden meer vastgestelde gegevens te verzamelen.
-
----
-
-## Risicocategorie C – Toelichting
-**Categorie C: Licht verhoogd risico**  
-Panden in deze categorie hebben geen directe funderingsproblemen, maar wel verhoogde gevoeligheid vanwege de ondergrond, ouderdom of specifieke constructie. Het advies luidt:
-
-- **Structurele aanpassingen beperken** (vermijd extra belasting op de fundering)
-- **Voorzichtig investeren** (korte afschrijvingstermijn mogelijk)
-- **Exploitatieadvies**: doorgaans ca. 20 jaar
-- **Monitoring**: controleer elke 3–5 jaar met analyses of satellietmetingen
-- **Alertheid op omgevingsinvloeden**: straatwerkzaamheden, grondwaterfluctuaties, bodemdaling, e.d.
-
----
-
-## Interpretatie risicolabels (A–E)
-
-| Label | Risico op droogstand | Kans op schade | Toelichting |
-|-------|-----------------------|----------------|-------------|
-| A     | Geen verhoogd risico | < 0,1%         | Geen aandachtspunten |
-| B     | Geen verhoogd risico, wel gevoelig | < 1% | Oudere fundering, of omgeving kan veranderen |
-| C     | Licht verhoogd risico | < 10%          | Kwetsbare funderings- of bodemfactoren aanwezig |
-| D     | Verhoogd risico       | < 30%          | Meerdere signalen funderingsproblematiek |
-| E     | Zeer hoog risico      | > 30%          | Aangetoonde schade of meetresultaten |
-
----
-
 ## Relatie met schade-inschattingen en normen
 Binnen FunderMaps wordt funderingsproblematiek beoordeeld op basis van een combinatie van waargenomen schade, metingen en modelberekeningen. Hierbij worden drie systemen gehanteerd:
 
