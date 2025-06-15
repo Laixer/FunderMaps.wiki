@@ -7,18 +7,11 @@ Deze kaartlaag geeft per pand inzicht in verschillende vormen van funderingsrisi
 
 ## 1. Bacteriële aantasting (palenpest)
 
-<table>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/97e90181-da84-40ca-bf46-e7cf87952329" alt="Artboard 2" width="750"></td>
-    <td>
-      Bacteriën kunnen, net als schimmels, houten funderingspalen verzwakken. Dit wordt ook wel **palenpest** genoemd. Het betreft een consortium van circa tien bacteriesoorten die hout als voedingsstof gebruiken. In tegenstelling tot wat vaak wordt gedacht, gaat het hierbij niet om de anaerobe _Pseudomonas_. Deze bacteriën kunnen zonder zuurstof overleven en elkaar in stand houden.
+Bacteriën kunnen, net als schimmels, houten funderingspalen verzwakken. Dit wordt ook wel **palenpest** genoemd. Het betreft een consortium van circa tien bacteriesoorten die hout als voedingsstof gebruiken. In tegenstelling tot wat vaak wordt gedacht, gaat het hierbij niet om de anaerobe _Pseudomonas_. Deze bacteriën kunnen zonder zuurstof overleven en elkaar in stand houden.
 
 Vooral **grenenhout** (Pinus sylvestris) is gevoelig vanwege de open celstructuur. Hierdoor kunnen water en bacteriën gemakkelijk binnendringen. **Vurenhout** (Picea abies) is iets beter bestand tegen aantasting, dankzij de dichtere structuur.
 
-Bacteriële aantasting treft circa **33% van de houten paalfunderingen** in Nederland. Het komt voornamelijk voor in gebieden met een **ondiepe zandlaag**, zoals de Zaanstreek, Gouda en Amsterdam. In gebieden met een diepere zandlaag, zoals Rotterdam, zijn langere en vaak vurenhouten palen gebruikt, waardoor bacteriële aantasting minder voorkomt.</p>
-    </td>
-  </tr>
-</table>
+Bacteriële aantasting treft circa **33% van de houten paalfunderingen** in Nederland. Het komt voornamelijk voor in gebieden met een **ondiepe zandlaag**, zoals de Zaanstreek, Gouda en Amsterdam. In gebieden met een diepere zandlaag, zoals Rotterdam, zijn langere en vaak vurenhouten palen gebruikt, waardoor bacteriële aantasting minder voorkomt.
 
 ### Uitgangspunten
 - Diepteligging van de draagkrachtige zandlaag (GeoTOP)
@@ -39,6 +32,7 @@ Bacteriële aantasting treft circa **33% van de houten paalfunderingen** in Nede
 - *Afgeleid*: Op basis van gegevens van vergelijkbaar pand binnen de bouwkundige eenheid  
 - *Vastgesteld*: Gebaseerd op daadwerkelijk funderingsonderzoek
 
+<img src="https://github.com/user-attachments/assets/97e90181-da84-40ca-bf46-e7cf87952329" alt="Artboard 2" width="750">
 ---
 
 ## 2. Droogstand (paalrot)
@@ -62,6 +56,7 @@ Schimmels tasten houten funderingspalen aan wanneer deze boven de grondwaterstan
 ### Betrouwbaarheid
 - *Indicatief* / *Afgeleid* / *Vastgesteld* (zoals hierboven)
 
+<img src="https://github.com/user-attachments/assets/111c44f8-5b60-42cc-9eae-c862ed4a7fd8" alt="Artboard 3" width="750">
 ---
 
 ## 3. Negatieve kleef
@@ -72,6 +67,8 @@ Schimmels tasten houten funderingspalen aan wanneer deze boven de grondwaterstan
 
 ### Betrouwbaarheid
 - *Indicatief* / *Afgeleid* / *Vastgesteld*
+
+<img src="https://github.com/user-attachments/assets/2afea841-8929-45aa-8d62-a8da110a4869" alt="Artboard 3" width="750">
 
 ---
 
@@ -96,25 +93,10 @@ Bij panden op staalfundering kan een hoge grondwaterstand leiden tot optrekkend 
 ### Betrouwbaarheid
 - *Indicatief* / *Afgeleid* / *Vastgesteld*
 
+<img src="https://github.com/user-attachments/assets/988c650e-625b-4ab6-bfe4-30846f01ac57" alt="Artboard 3" width="750">
 ---
 
-## 5. Vastgestelde funderingskwaliteit
-
-Als er sprake is van **funderingsonderzoek**, wordt een classificatie toegekend op basis van de kwaliteit en verwachte levensduur.
-
-### Risicoclassificatie
-- **A**: Fundering is hersteld
-- **B**: Kwaliteit goed/matig, levensduur > 25 jaar
-- **C**: (Niet in gebruik)
-- **D**: Kwaliteit matig, levensduur > 10 jaar
-- **E**: Kwaliteit slecht, levensduur < 10 jaar
-
-### Betrouwbaarheid
-- Altijd **vastgesteld** via funderingsonderzoek
-
----
-
-## 6. Verschilzakking
+## 5. Verschilzakking
 
 Bij panden op staal kunnen hoogteverschillen in ophoging, zetting of fundering leiden tot spanningen in het casco. Deze spanningen ontstaan doordat panden binnen één bouwkundige eenheid ongelijk zakken.
 
@@ -130,6 +112,23 @@ Bij panden op staal kunnen hoogteverschillen in ophoging, zetting of fundering l
 
 ### Betrouwbaarheid
 - Alleen **vastgesteld**, op basis van meetgegevens
+
+<img src="https://github.com/user-attachments/assets/d346ba4c-b342-452e-8641-190aac8d230e" alt="Artboard 3" width="750">
+---
+
+## 6. Vastgestelde funderingskwaliteit
+
+Als er sprake is van **funderingsonderzoek**, wordt een classificatie toegekend op basis van de kwaliteit en verwachte levensduur.
+
+### Risicoclassificatie
+- **A**: Fundering is hersteld
+- **B**: Kwaliteit goed/matig, levensduur > 25 jaar
+- **C**: (Niet in gebruik)
+- **D**: Kwaliteit matig, levensduur > 10 jaar
+- **E**: Kwaliteit slecht, levensduur < 10 jaar
+
+### Betrouwbaarheid
+- Altijd **vastgesteld** via funderingsonderzoek
 
 ---
 
