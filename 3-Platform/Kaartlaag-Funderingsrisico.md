@@ -7,11 +7,18 @@ Deze kaartlaag geeft per pand inzicht in verschillende vormen van funderingsrisi
 
 ## 1. Bacteriële aantasting (palenpest)
 
-Bacteriën kunnen, net als schimmels, houten funderingspalen verzwakken. Dit wordt ook wel **palenpest** genoemd. Het betreft een consortium van circa tien bacteriesoorten die hout als voedingsstof gebruiken. In tegenstelling tot wat vaak wordt gedacht, gaat het hierbij niet om de anaerobe _Pseudomonas_. Deze bacteriën kunnen zonder zuurstof overleven en elkaar in stand houden.
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/97e90181-da84-40ca-bf46-e7cf87952329" alt="Artboard 2" width="750"></td>
+    <td>
+      Bacteriën kunnen, net als schimmels, houten funderingspalen verzwakken. Dit wordt ook wel **palenpest** genoemd. Het betreft een consortium van circa tien bacteriesoorten die hout als voedingsstof gebruiken. In tegenstelling tot wat vaak wordt gedacht, gaat het hierbij niet om de anaerobe _Pseudomonas_. Deze bacteriën kunnen zonder zuurstof overleven en elkaar in stand houden.
 
 Vooral **grenenhout** (Pinus sylvestris) is gevoelig vanwege de open celstructuur. Hierdoor kunnen water en bacteriën gemakkelijk binnendringen. **Vurenhout** (Picea abies) is iets beter bestand tegen aantasting, dankzij de dichtere structuur.
 
-Bacteriële aantasting treft circa **33% van de houten paalfunderingen** in Nederland. Het komt voornamelijk voor in gebieden met een **ondiepe zandlaag**, zoals de Zaanstreek, Gouda en Amsterdam. In gebieden met een diepere zandlaag, zoals Rotterdam, zijn langere en vaak vurenhouten palen gebruikt, waardoor bacteriële aantasting minder voorkomt.
+Bacteriële aantasting treft circa **33% van de houten paalfunderingen** in Nederland. Het komt voornamelijk voor in gebieden met een **ondiepe zandlaag**, zoals de Zaanstreek, Gouda en Amsterdam. In gebieden met een diepere zandlaag, zoals Rotterdam, zijn langere en vaak vurenhouten palen gebruikt, waardoor bacteriële aantasting minder voorkomt.</p>
+    </td>
+  </tr>
+</table>
 
 ### Uitgangspunten
 - Diepteligging van de draagkrachtige zandlaag (GeoTOP)
