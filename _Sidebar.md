@@ -12,6 +12,7 @@
 - [[Onderzoeksbureaus]]
 
 ## 3. Funderingstype
+- [[Funderingstypes-Nederland]] (volgt)
 - [[Funderingstypes]]
 
 ## 4. Funderingsrisico's
