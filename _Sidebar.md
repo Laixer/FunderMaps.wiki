@@ -14,7 +14,7 @@
 ## 3. Funderingstype
 - [[Funderingstypes-Nederland]] (volgt)
 - [[Funderingstypes]]
-- [[Kaartlaag-herstelde-funderingen]]
+- [[Herstelde-funderingen]]
 
 ## 4. Funderingsrisico's
 - [[Funderingsproblematiek-Nederland]]
