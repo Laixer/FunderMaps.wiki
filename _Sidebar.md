@@ -26,9 +26,9 @@
 ## 5. Data
 - [[Soorten rapportages]]
 - [[Pandzakking]]
-- [[Kaartlaag-BAG-AHN]]
-- [[Kaartlaag-Bouwkundige-Eenheden]]
-- [[Kaartlaag-Eigendom]]
+- [[BAG-&-AHN]]
+- [[Bouwkundige-Eenheden]]
+- [[Eigendom]]
 
 ## 6. Platform
 - [[Platformoverzicht]]
