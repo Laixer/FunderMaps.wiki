@@ -24,8 +24,8 @@
 - [[Herstelkosten]]
 
 ## 5. Data
-- [[Kaartlaag-Pandzakking]]
-- [[Kaartlaag-Rapportagegegevens]]
+- [[Soorten rapportages]]
+- [[Pandzakking]]
 - [[Kaartlaag-BAG-AHN]]
 - [[Kaartlaag-Bouwkundige-Eenheden]]
 - [[Kaartlaag-Eigendom]]
