@@ -1,5 +1,3 @@
-# Bouwkundige Eenheden
-
 ## Bouwkundige Eenheden
 
 Bouwkundige eenheden kenmerken zich door panden met dezelfde uitgangspunten:
