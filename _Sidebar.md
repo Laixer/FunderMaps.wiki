@@ -23,14 +23,16 @@
 - [[Shadeontwikkeling-en-Kansen]]
 - [[Herstelkosten]]
 
-## 5. Platform
-- [[Platformoverzicht]]
-- [[Kaartlagen-overzicht]]
+## 5. Data
 - [[Kaartlaag-Pandzakking]]
 - [[Kaartlaag-Rapportagegegevens]]
 - [[Kaartlaag-BAG-AHN]]
 - [[Kaartlaag-Bouwkundige-Eenheden]]
 - [[Kaartlaag-Eigendom]]
+
+## 6. Platform
+- [[Platformoverzicht]]
+- [[Kaartlagen-overzicht]]
 
 ## 6. QuickScan
 - [[Wat-is-een-QuickScan]]
