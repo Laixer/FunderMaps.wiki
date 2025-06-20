@@ -6,6 +6,5 @@ Juridisch gezien heeft alleen een perceel een eigenaar, maar het eigendom rust o
 Voor woningen is de WBOB (Woning Basisregistratie Ondersteuning Basisregistraties) een nuttige optie. Deze registratie combineert verschillende basisregistraties, waaronder de BRK (Basisregistratie Kadaster), BAG (Basisregistratie Adressen en Gebouwen), WOZ (Waardering Onroerende Zaken) en BRP (Basisregistratie Personen). 
 
 Het inzicht in eigendom helpt niet alleen bij het identificeren van funderingsrisico's voor corporaties, maar biedt ook een overzicht van gebieden met gespikkeld bezit, wat essentieel is voor een gedegen funderingsrisicoanalyse en beheer.
-## Inhoud
 
-Deze pagina bevat momenteel beperkte inhoud.
+
