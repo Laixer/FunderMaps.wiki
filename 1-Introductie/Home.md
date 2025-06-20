@@ -1,3 +1,5 @@
+![FunderMaps-slim-RGB](https://github.com/user-attachments/assets/f18886d1-454f-42b7-92cc-af67f7e32729)
+
 # FunderMaps: Innovatie in Funderingsproblematiek
 
 In Nederland worden funderingskenmerken van gebouwen niet vastgelegd in de Basisregistratie Gebouwen (BAG). Dit betekent dat analyses en inschattingen van funderingstypen, zoals funderingen op staal of houten palen, vaak gebaseerd zijn op aannames. Deze aannames zijn gedaan op basis van het bouwjaar van het pand en de globale typering van de ondergrond, maar de betrouwbaarheid hiervan is laag. FunderMaps heeft als doel deze leemte te vullen door nauwkeurige en gedetailleerde funderingsdata te verzamelen en te analyseren.
