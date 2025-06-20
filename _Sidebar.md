@@ -32,7 +32,7 @@
 
 ## 6. Platform
 - [[Platformoverzicht]]
-- [[Kaartlagen-overzicht]]
+- [[Kaartlagen-overzicht]] (volgt)
 
 ## 6. QuickScan
 - [[Wat-is-een-QuickScan]]
