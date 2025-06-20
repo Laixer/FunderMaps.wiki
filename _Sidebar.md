@@ -11,17 +11,8 @@
 - [[Herstelregister]]
 - [[Onderzoeksbureaus]]
 
-## 3. Platform
-- [[Platformoverzicht]]
-- [[Kaartlagen-overzicht]]
-- [[Kaartlaag-Funderingsrisico]]
-- [[Kaartlaag-Pandzakking]]
-- [[Kaartlaag-Rapportagegegevens]]
-- [[Kaartlaag-BAG-AHN]]
-- [[Kaartlaag-Bouwkundige-Eenheden]]
-- [[Kaartlaag-Eigendom]]
-- [[Kaartlaag-Funderingstypes]]
-- [[Kaartlaag-Herstelde-funderingen]]
+## 3. Funderingstype
+- [[Funderingstypes]]
 
 ## 4. Funderingsrisico's
 - [[Funderingsproblematiek-Nederland]]
@@ -29,24 +20,36 @@
 - [[Shadeontwikkeling-en-Kansen]]
 - [[Herstelkosten]]
 
-## 5. QuickScan
+## 5. Platform
+- [[Platformoverzicht]]
+- [[Kaartlagen-overzicht]]
+- [[Kaartlaag-Funderingstypes]]
+- [[Kaartlaag-Herstelde-funderingen]]
+- [[Kaartlaag-Funderingsrisico]]
+- [[Kaartlaag-Pandzakking]]
+- [[Kaartlaag-Rapportagegegevens]]
+- [[Kaartlaag-BAG-AHN]]
+- [[Kaartlaag-Bouwkundige-Eenheden]]
+- [[Kaartlaag-Eigendom]]
+
+## 6. QuickScan
 - [[Wat-is-een-QuickScan]]
 - [[Beoordeling]]
 - [[Software]]
 
-## 6. API
+## 7. API
 - [[API-analysis]]
 - [[API-statistics]]
 - [[Webservice-overzicht]]
 
-## 7. Techniek
+## 8. Techniek
 - [[Kaartkleuren]]
 - [[Technische-componenten]]
 - [[WebApp-checklist]]
 - [[CSV-voorbereiding]]
 - [[Handleiding-CSV-export]]
 
-## 6. Programma’s van Eisen en juridische kaders
+## 9. Programma’s van Eisen en juridische kaders
 - [[PvE-Funderingsonderzoek]]
 - [[PvE-QuickScan]]
 - [[Verkoop-en-juridisch]]
