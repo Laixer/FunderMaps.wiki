@@ -18,6 +18,7 @@
 
 ## 4. Funderingsrisico's
 - [[Funderingsproblematiek-Nederland]]
+- [[Kaartlaag-Funderingsrisico]]
 - [[Risicoduiding]]
 - [[Shadeontwikkeling-en-Kansen]]
 - [[Herstelkosten]]
@@ -25,7 +26,6 @@
 ## 5. Platform
 - [[Platformoverzicht]]
 - [[Kaartlagen-overzicht]]
-- [[Kaartlaag-Funderingsrisico]]
 - [[Kaartlaag-Pandzakking]]
 - [[Kaartlaag-Rapportagegegevens]]
 - [[Kaartlaag-BAG-AHN]]
