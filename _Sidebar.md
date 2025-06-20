@@ -24,7 +24,7 @@
 - [[Herstelkosten]]
 
 ## 5. Data
-- [[kaartlaag-rapporten]]
+- [[Soorten-rapporten]]
 - [[Pandzakking]]
 - [[BAG-&-AHN]]
 - [[Bouwkundige-Eenheden]]
