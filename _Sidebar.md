@@ -18,7 +18,7 @@
 
 ## 4. Funderingsrisico's
 - [[Funderingsproblematiek-Nederland]]
-- [[Kaartlaag-Funderingsrisico]]
+- [[Soorten Funderingsrisico]]
 - [[Risicoduiding]]
 - [[Shadeontwikkeling-en-Kansen]]
 - [[Herstelkosten]]
