@@ -8,7 +8,7 @@ Bouwkundige eenheden kenmerken zich door panden met dezelfde uitgangspunten:
 - Pandhoogte
 - Funderingsoppervlak
 
-In FunderMaps worden aan elkaar grenzende panden met eenzelfde bouwjaar en oppervlak (binnen een bepaalde tolerantie) als cluster geclassificeerd. Dit staat in FunderMaps gelijk aan een bouwkundige eenheid.
+In FunderMaps worden aan elkaar grenzende panden met eenzelfde bouwjaar en oppervlak (binnen een bepaalde tolerantie) als cluster geclassificeerd. Dit staat in FunderMaps gelijk aan een bouwkundige eenheid of een funderingseenheid.
 
 ## Bouwstromen
 
