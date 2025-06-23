@@ -1,0 +1,35 @@
+# Bestandsoverdrachtproces (Client ↔ FunderMaps) (NL)
+Stap 1. Opzetten van een standalone PC met virtuele machine
+Op een standalone PC wordt tijdelijk een virtuele machine ingericht.
+
+Stap 2. Kopie van de FunderMaps-database
+Voorafgaand aan de overdracht wordt een kopie van de relevante FunderMaps-database geladen op de virtuele machine.
+
+Stap 3. Bestandsoverdracht vanuit de client
+Een .csv-bestand wordt door de client aangeboden of opgehaald via een tweeweg-bestandsoverdracht (2-way file transfer), en klaargezet voor verwerking.
+
+Stap 4. Aanvullen van de .csv met FunderMaps-data
+De aangeleverde .csv wordt verrijkt met gegevens uit de FunderMaps-database, zoals risicoclassificaties, funderingstypes en andere relevante kenmerken.
+
+Stap 5. Upload van het verrijkte bestand & verwijdering van de VM
+Het verrijkte .csv-bestand wordt teruggestuurd naar de client. Aansluitend wordt de virtuele machine verwijderd.
+
+# File Transfer Process (Client ↔ FunderMaps) (ENG)
+Step 1. Setup of a standalone PC with virtual machine
+A virtual machine is temporarily set up on a standalone PC.
+
+Step 2. Copy of the FunderMaps database
+Before the transfer, a copy of the relevant FunderMaps database is loaded onto the virtual machine.
+
+Step 3. File transfer from the client
+A .csv file is provided or retrieved by the client via a two-way file transfer, and prepared for processing.
+
+Step 4. Enrichment of the .csv file with FunderMaps data
+The provided .csv is enriched with data from the FunderMaps database, such as risk classifications, foundation types, and other relevant attributes.
+
+Step 5. Upload of the enriched file & removal of the VM
+The enriched .csv file is returned to the client. Afterwards, the virtual machine is deleted.
+
+<h1>Flowchart Transfer Proces</h1>
+<img src="https://github.com/user-attachments/assets/378822a7-6e7c-4719-869d-c6aa420e18d4" alt="flowchart_filetransfer" width="500"/>
+
