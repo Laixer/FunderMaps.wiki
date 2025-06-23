@@ -34,26 +34,26 @@
 - [[Platformoverzicht]]
 - [[Kaartlagen-overzicht]] (volgt)
 
-## 6. QuickScan
+## 7. QuickScan
 - [[Wat-is-een-QuickScan]]
 - [[Beoordeling]]
 - [[Software]]
 
-## 7. API
+## 8. API
 - [[API-analysis]]
 - [[API-statistics]]
 - [[Webservice-overzicht]]
 - [[Bestandsoverdrachtproces-via-.csv‐file]]
   (API alternatief)
 
-## 8. Techniek
+## 9. Techniek
 - [[Kaartkleuren]]
 - [[Technische-componenten]]
 - [[WebApp-checklist]]
 - [[CSV-voorbereiding]]
 - [[Handleiding-CSV-export]]
 
-## 9. Programma’s van Eisen en juridische kaders
+## 10. Programma’s van Eisen en juridische kaders
 - [[PvE-Funderingsonderzoek]]
 - [[PvE-QuickScan]]
 - [[Verkoop-en-juridisch]]
