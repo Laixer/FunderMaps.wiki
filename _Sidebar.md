@@ -43,6 +43,7 @@
 - [[API-analysis]]
 - [[API-statistics]]
 - [[Webservice-overzicht]]
+- [[Bestandsoverdrachtproces-via-.csv‐file]] (API alternatief)
 
 ## 8. Techniek
 - [[Kaartkleuren]]
