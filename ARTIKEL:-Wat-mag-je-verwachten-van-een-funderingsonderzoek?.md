@@ -82,7 +82,7 @@ Een voorbeeldtekst bij een “gemiddeld risico” zou kunnen zijn:
 
 KCAF beheert een erkenningsregeling voor onderzoeksbureaus. Alleen erkende partijen mogen funderingsonderzoek uitvoeren volgens de landelijke richtlijn. Zo garanderen we dat de onderzoeken op een eenduidige, professionele en controleerbare manier worden uitgevoerd.
 
-De lijst van erkende bureaus is te vinden op [kcaf.nl/erkenning](https://kcaf.nl/erkenning)
+De lijst van erkende bureaus is te vinden op [kcaf.nl/erkenning](https://www.kcaf.nl/erkenningslijst)
 
 ## Waarom is dit belangrijk?
 
