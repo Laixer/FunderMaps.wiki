@@ -19,7 +19,7 @@ In steden als Rotterdam, waar de draagkrachtige zandlaag dieper ligt, werd daare
 ## Overgang naar betonnen heipalen
 Tot in de jaren 60 was het gebruik van grenenhouten palen gangbaar. Door toenemende bewustwording van de risico’s rond bacteriële aantasting en beperkingen in paallengte is het gebruik geleidelijk afgenomen. Vanaf circa 1970 vond een bredere toepassing van betonnen heipalen plaats. Deze omslag werd mede ingegeven door wijzigingen in regelgeving en een beter begrip van draagkrachtberekeningen.
 
-## Conclusie
+## Wat je mee moet nemen
 Bacteriële aantasting vormt tot op de dag van vandaag een aanzienlijk risico voor gebouwen met houten funderingen, vooral bij panden die dateren van vóór de jaren 70. Voor vastgoedprofessionals en funderingsspecialisten is het essentieel om deze problematiek mee te nemen bij beoordeling, onderhoudsplanning en risicobeheersing.
 
 Een goed begrip van regionale verschillen en historische bouwwijzen draagt bij aan een effectievere aanpak. Dit is van belang om de veiligheid, levensduur en waarde van het Nederlandse vastgoedbestand te waarborgen.
