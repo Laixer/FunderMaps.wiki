@@ -58,3 +58,8 @@
 - [[PvE-QuickScan]]
 - [[Verkoop-en-juridisch]]
 
+## 11. Artikelen
+- [[ARTIKEL: 11 redenen waarom gemeenten funderingsmeldingen zouden moeten registreren met FunderMaps]]
+- [[ARTIKEL: Alles wat u moet weten over funderingsproblemen]]
+- [[]]
+
