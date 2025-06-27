@@ -4,8 +4,6 @@ De term *fundering op staal* is een gevestigd begrip binnen de bouwkunde en fund
 
 In Nederland wordt een *fundering op staal* vooral toegepast bij kleinere constructies, op voorwaarde dat de ondergrond (vaak zand) voldoende stabiel en draagkrachtig is. Historisch gezien werd deze methode echter ook gebruikt op klei- en veengronden, bijvoorbeeld bij arbeiderswoningen in de Randstad. Destijds werd aangenomen dat deze grondlagen voldoende draagkracht boden. Met hedendaagse rekenmethoden blijkt echter dat dit in veel gevallen niet haalbaar is vanwege de risico's op grote zettingen. De verzakkingen van deze panden bevestigen achteraf dat de ondergrond niet geschikt was; veel panden zijn in de loop van de tijd aanzienlijk gezakt ten opzichte van hun omgeving.
 
-> **Bron: FunderMaps**
-
 ## Traditionele en moderne uitvoering
 
 In zandige gebieden waar de ondergrond volgens moderne normen voldoende draagkracht biedt, begint de uitvoering van een *fundering op staal* doorgaans met het graven van sleuven tot circa 80 cm diepte. Dit zorgt voor een vorstvrije ligging van de fundering en voorkomt schade door opvriezen van de ondergrond.
@@ -27,8 +25,6 @@ Toch tonen historisch- en funderingsonderzoek aan dat de term *fundering op staa
 - Houten ondervloeren direct op de grond  
 
 De term fungeert daarmee als verzamelnaam voor uiteenlopende typen ondiepe funderingen. Bovendien leidt de benaming soms tot de onjuiste aanname dat het om een fundering van het materiaal *staal* gaat.
-
-> **Bron: FunderMaps**
 
 ## Misverstanden over de term
 
