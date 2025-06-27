@@ -31,3 +31,8 @@ Hoewel technieken zoals de resistograaf waardevolle informatie geven, blijft een
 ## Conclusie
 
 Houtmonsteronderzoek levert essentiële gegevens op voor de beoordeling van houten funderingspalen. Het biedt inzicht in sterkte, degradatie en risico’s op de langere termijn. Daarmee vormt het een onmisbare schakel in het zorgvuldig en verantwoord analyseren van funderingen in gebieden met houten paalsystemen. De combinatie van veldmetingen, laboratoriumanalyse en normen maakt het mogelijk om de veiligheid en duurzaamheid van een gebouw betrouwbaar in te schatten.
+
+![image](https://github.com/user-attachments/assets/e4138170-1146-49f7-95b1-4ed69e08b8b6)
+**Bron:** Nebest, 2025
+
+
