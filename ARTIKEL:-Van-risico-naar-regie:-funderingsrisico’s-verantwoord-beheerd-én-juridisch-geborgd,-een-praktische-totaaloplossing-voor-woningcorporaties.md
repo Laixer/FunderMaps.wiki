@@ -1,5 +1,3 @@
-# Van risico naar regie: funderingsrisico’s verantwoord beheerd én juridisch geborgd, een praktische totaaloplossing voor woningcorporaties
-
 ### Inleiding
 
 Funderingsproblemen zijn lastig zichtbaar, maar vormen een groeiend risico voor woningcorporaties. Met FunderMaps, de QuickScan-methodiek van het KCAF en juridische begeleiding bij verkoop is een compleet product beschikbaar: een integraal proces waarmee funderingsrisico’s beheersbaar worden — zowel in het vastgoedbeheer als bij overdracht aan derden.  
@@ -100,10 +98,3 @@ Deze aanpak is geen losse tool, maar een volledig procesproduct:
 ✔ Juridisch sluitende verkoopaanpak  
 ✔ Geïntegreerd beheer via het platform  
 ✔ Inzicht en regie voor zowel corporatie als koper
-
----
-
-### Meer informatie of kennismaken?
-
-FunderMaps biedt ondersteuning bij opstart, implementatie en uitvoering.  
-Neem contact op met **[jouw naam]** via **[e-mailadres]** of plan een kennismakingsgesprek via [www.fundermaps.com](https://www.fundermaps.com).
