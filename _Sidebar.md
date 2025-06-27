@@ -61,5 +61,17 @@
 ## 11. Artikelen
 - [[ARTIKEL: 11 redenen waarom gemeenten funderingsmeldingen zouden moeten registreren met FunderMaps]]
 - [[ARTIKEL: Alles wat u moet weten over funderingsproblemen]]
-- [[]]
+- [[ARTIKEL: Bacteriële Aantasting in Houten Paalfunderingen: Een Onderschat probleem]]
+- [[ARTIKEL: De funderingsproblematiek: droogstand van houten palen]]
+- [[ARTIKEL: De oorsprong van de term 'Fundering op staal']]
+- [[ARTIKEL: De Verantwoordelijkheid van Gemeenten bij Funderingsproblematiek]]
+- [[ARTIKEL: De wereld achter het houtmonsteronderzoek]]
+- [[ARTIKEL: Diepgaand Inzicht in Funderingsproblematiek: Een Werkwijze voor Woningcorporaties en Gemeentes]]
+- [[ARTIKEL: Het fenomeen van negatieve kleef: Een cruciale uitdaging voor vastgoed in de Randstad]]
+- [[ARTIKEL: Juridische afwegingen bij verkoop van woningen met funderingsrisico]]
+- [[ARTIKEL: Optrekkend vocht: een taai maar oplosbaar probleem]]
+- [[ARTIKEL: Optrekkend vocht: een taai maar oplosbaar probleem]]
+- [[ARTIKEL: Sloop en vervangende nieuwbouw: funderingsproblemen structureel oplossen]]
+- [[ARTIKEL: Van risico naar regie: funderingsrisico’s verantwoord beheerd én juridisch geborgd, een praktische totaaloplossing voor woningcorporaties]]
+- [[ARTIKEL: Wat mag je verwachten van een funderingsonderzoek?]]
 
