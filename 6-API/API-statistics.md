@@ -19,8 +19,9 @@ Na het gebruik van de staging omgeving kan naadloos en zonder extra gegevens geb
 
 # Catalogus
 ## Attributen en vertalingen
-Download hier de tabel
-[statistics_03022025.xlsx](https://github.com/user-attachments/files/18641247/statistics_03022025.xlsx)
+Download hier de tabel: 
+[taxanomie_03072025.xlsx](https://github.com/user-attachments/files/21035307/taxanomie_03072025.xlsx)
+
 
 ## Toelichting catalogus
 
