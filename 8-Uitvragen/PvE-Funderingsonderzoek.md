@@ -11,7 +11,7 @@ Het doel van deze uitvraag is het laten uitvoeren van funderingsonderzoek aan é
 
 Het onderzoek dient volledig te worden uitgevoerd conform:
 
-- *Richtlijn Funderingen onder Gebouwen – KCAF, oktober 2023* (gecombineerde richtlijn houten paalfunderingen en funderingen op staal)
+- *Richtlijn Funderingen onder Gebouwen – KCAF, november 2022* (gecombineerde richtlijn houten paalfunderingen en funderingen op staal)
 - De uitvoerende partij moet zijn opgenomen in het openbare register van gecertificeerde onderzoeksbedrijven conform de [KCAF-erkenningsregeling](https://www.kcaf.nl/erkenningsregeling/).
 
 ## 3. Te verrichten werkzaamheden
