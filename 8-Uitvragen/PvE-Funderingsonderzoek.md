@@ -2,7 +2,7 @@
 
 **Projectlocatie:** [_Vul hier de locatie of adres(sen) in_]  
 **Projectnummer:** [_Projectnummer invullen_]  
-**Documentnummer:** [_Documentnummer invullen_]  
+**Documentnummer:** [_Uniek rapportnummer, conform richtlijn par. 5.1_]  
 **Versie:** [_Versienummer invullen_]  
 **Datum:** [_Datum invullen_]  
 **Opdrachtgever:** [_Naam opdrachtgever invullen_]  
@@ -12,144 +12,146 @@
 
 ## 1. Doelstelling
 
-Deze uitvraag betreft het uitvoeren van funderingsonderzoek aan [_omschrijving van het pand of blok_], dat op basis van een eerder uitgevoerde QuickScan is geclassificeerd als ‘hoog risico’.
+Deze uitvraag betreft het uitvoeren van funderingsonderzoek aan [_omschrijving pand of blok_], dat op basis van een eerder uitgevoerde QuickScan is geclassificeerd als ‘hoog risico’.
 
-Het onderzoek heeft als doel:
-- Vaststellen of het geconstateerde verhoogde risico terecht is;
-- In kaart brengen van de huidige funderingstoestand en de verwachte restlevensduur;
-- Ondersteunen van beleidsvorming en het bepalen van passende onderhouds- of herstelmaatregelen, eventueel ook voor vergelijkbare gebouwen in de omgeving.
+Doel van het onderzoek:
+- Bevestigen of het verhoogde risico terecht is;
+- In kaart brengen van funderingstype, conditie en restlevensduur;
+- Ondersteunen van beheer, beleid en herstelmaatregelen.
 
-**Op basis van archiefinformatie** wordt aangenomen dat de fundering bestaat uit [_invullen: houten palen / staal / combinatie met oplanger_]. Over de precieze uitvoering bestaat onzekerheid. Het onderzoek dient uitsluitsel te geven over funderingstype, conditie en invloed van grondwaterstand.
+**Aannames vooraf:**  
+Op basis van archiefinformatie wordt verondersteld dat de fundering bestaat uit [_houten palen / staal / combinatie met oplanger_]. De inspectie dient dit te verifiëren en de dragende werking te beoordelen.
 
 ---
 
-## 2. Toepasselijke richtlijnen en kwaliteitseisen
+## 2. Richtlijnen en certificering
 
 Het onderzoek dient volledig te worden uitgevoerd conform:
-- *Richtlijn Funderingen onder Gebouwen* – KCAF, november 2022
-- De uitvoerende partij is opgenomen in het openbare register van gecertificeerde onderzoeksbedrijven volgens de KCAF-erkenningsregeling
+
+- **KCAF Richtlijn “Onderzoek funderingen onder gebouwen”**, november 2022  
+  (_hierna: “de richtlijn”_)
+- Conformiteit met hoofdstukken 3 t/m 5 en bijlagen A t/m F is verplicht
+- Uitvoering door partij opgenomen in het KCAF-register van gecertificeerde onderzoeksbedrijven
 
 ---
 
 ## 3. Te verrichten werkzaamheden
 
-### 3.1 Vooronderzoek
+### 3.1 Vooronderzoek (cf. richtlijn §4.1)
 
-- Verzamelen en analyseren van archiefgegevens (bouwtekeningen, sonderingen, funderingsgegevens, peilgegevens, riooltekeningen, eerdere onderzoeken)
-- Analyse grondwaterstanden via:
-  - Lokale peilbuizen (gemeente of opdrachtgever)
-  - DINO-loket
-  - BRO (Basisregistratie Ondergrond)
-  - PDOK en overige open bronnen
-- Controle op bodembelastingen via DCMR GIS (indien van toepassing) en gemeentelijke bodemloketten
-- Uitvoeren van KLIC-melding (graafmelding)
+- Verzameling en beoordeling van archiefgegevens (bouwtekeningen, sonderingen, eerdere onderzoeken)
+- Analyse van grondwaterstanden via:
+  - Lokale peilbuizen
+  - DINO-loket / BRO / PDOK
+- Bodemverontreiniging via gemeentelijk bodemloket en DCMR (indien van toepassing)
+- KLIC-melding verplicht
 
-### 3.2 Visuele inspecties en metingen
+### 3.2 Visuele inspecties (cf. richtlijn §4.2–4.3)
 
-- Interne visuele inspectie (begane grond en indien mogelijk 1e verdieping)
-- Externe visuele inspectie van gevels, inclusief schadeclassificatie volgens KCAF
-- Vloerwaterpassing (voorkeur: eerste verdieping)
-- Lintvoegwaterpassing
-- Loodmeting (scheefstand)
-- Digitale fotorapportage met schadebeeldmarkering
-- Controle en hergebruik bestaande meetbouten (indien aanwezig)
+- Volledige interne en externe inspectie (begane grond en 1e verdieping, alle gevels)
+- Classificatie van schadebeelden conform richtlijn bijlage B
+- Vloerwaterpassing (liefst 1e verdieping)
+- Lintvoegwaterpassing (alle gevels)
+- Loodmetingen (verticaalverloop)
+- Digitale fotorapportage (cf. richtlijn §4.5.5)
+- Controle op meetbouten; hergebruik indien mogelijk
 
-> Let op: reeds beschikbare gegevens mogen hergebruikt worden indien deze voldoende betrouwbaar zijn
+Let op: Toegankelijkheid en bodemgesteldheid van kruipruimte dienen te worden gedocumenteerd (cf. §4.2).
 
-### 3.3 Funderingsinspectie
+### 3.3 Funderingsinspectie (cf. richtlijn §4.4)
 
-- Voorstel locatie(s) inspectieputten aanleveren ter goedkeuring
-- Graven van funderingsputten conform ARBO-wet en CROW 400
-- Bodemkwaliteitsonderzoek voorafgaand aan graafwerk
-- Inmeten en tekenen van funderingsdetail t.o.v. NAP
-- Inspectie van houten funderingsdelen (indien aanwezig), inclusief inslagmetingen
-- Grondwaterstand meten tijdens inspectie en één week na sluiting van de put (NEN 5740)
-- Bepaling resterend dragend oppervlak houten palen
-- Funderingsclassificatie: groen / oranje / rood
-- Monstername hout (2–3 per paal per put), conform KCAF-beslisdiagram
-- Analyse van monsters in gecertificeerd laboratorium:
+- Minimaal één inspectieput per **bouwkundige eenheid**
+- Putten tot max. 2,5 meter diep, tenzij anders overeengekomen
+- Vooraf bodemkwaliteitsonderzoek (cf. Arbowetgeving)
+- Inmeten en tekenen funderingsdetail t.o.v. NAP
+- **Twee meetmomenten voor grondwater**:
+  - Tijdens inspectie (binnen 2 uur na openen)
+  - Eén week na sluiting (cf. §4.6.1)
+- Inspectie van houten onderdelen (indien aanwezig), incl. inslagmetingen
+- Classificatie van fundering: groen / oranje / rood conform bijlage C
+
+#### Houtmonstername (cf. richtlijn §4.4.5 en bijlage A)
+
+- **Verplicht bij paalfundering**: minimaal 2–3 monsters per paal
+- Monsters altijd nemen, ook als visuele inspectie geen aantasting toont
+- Monsters worden conform beslisboom bijlage D geselecteerd, verpakt en geanalyseerd
+
+##### Eisen aan monstername en -verwerking:
+
+- Koel, intact, representatief (inclusief bast en kern)
+- Boven GWS droog verpakken; onder GWS nat
+- Indien monster mislukt: hernemen
+- Analyse in gecertificeerd laboratorium:
   - Houtsoort
-  - Aantasting (schimmel, bacterie, bruinrot)
+  - Aantasting (schimmel, bacterie)
   - Vochtgehalte
+  - Eventueel: verwachte reststerkte over 25–30 jaar (facultatief)
 
-#### Kwaliteitseisen houtmonsters
+### 3.4 Analyse en rapportage (cf. richtlijn §5.1)
 
-- Monsters dienen **gekoeld bewaard** en op correcte wijze verpakt en vervoerd te worden
-- Indien monsters worden genomen boven de grondwaterstand, moeten deze **zonder grondwater** worden verpakt; binnen de grondwaterzone: **met grondwater**
-- Indien een monster **beschadigd of onvolledig** uit de boor komt (bijv. verdraaid of gebroken), dient **een nieuw monster** te worden genomen
-- Monsters worden zo volledig mogelijk uitgenomen, bij voorkeur **inclusief bast en kern**
-- Indien het niet lukt om een bruikbaar monster te verkrijgen door technische beperkingen of slechte houtkwaliteit, wordt dit gemotiveerd gerapporteerd
-- Indien een monster wordt ingestuurd, wordt dit beschouwd als **voltooid monsteronderzoek**, ook als het later niet bruikbaar blijkt
-
-### 3.4 Analyse en rapportage
-
-- Analyse van metingen, observaties en monsterresultaten
-- Draagkrachtberekening en toetsing conform KCAF
-- Prognose restlevensduur
+- Analyse van alle meetresultaten en laboratoriumdata
+- Draagkrachtberekening per pand
+- Funderingsclassificatie per pand volgens bijlage C
+- Prognose restlevensduur fundering
 
 De rapportage bevat:
-- Situatietekeningen en foto’s
-- Meetresultaten en berekeningen
-- Funderingsclassificatie per pand
-- Samenvattende conclusies
-- Optioneel: samenvattende tabel conform bijlage E1/E2 van de richtlijn
-- Rapport aanleveren in **PDF én bewerkbaar Word-formaat**
 
-#### Facultatief: restlevensduur hout
-
-Indien houtmonsters worden genomen, bevat de rapportage desgewenst een **voorspelling van de verwachte reststerkte** van het hout voor een periode van 25 tot 30 jaar. Deze inschatting is gebaseerd op laboratoriumanalyse van de aantasting en spinthoutontwikkeling. Deze paragraaf is **facultatief**, maar gewenst bij twijfel over de functiegeschiktheid op de middellange termijn.
+- Situatietekeningen, foto’s, meetwaarden, toelichting
+- Classificatieoverzicht (bijlage C-indeling)
+- Optioneel: samenvattende tabel bijlage E1/E2
+- Aanlevering in **PDF én Word-formaat**
+- Documentnummer (cf. §5.1)
 
 ---
 
 ## 4. Aanvullende voorwaarden
 
-Bij het uitvoeren van inspectieputten dient rekening gehouden te worden met de volgende mogelijke obstakels in de ondergrond, die kunnen leiden tot verrekenposten:
-- Niet-gekarteerde of anders gelegen kabels en leidingen
-- Restanten van oude funderingen of metselwerk
-- Grote betondelen of puin
-- Kapotte rioolaansluitingen of onbekende gemetselde putten
-
-Indien dergelijke obstakels worden aangetroffen en het werk daardoor niet conform plan kan worden uitgevoerd, worden uitsluitend de werkelijk gemaakte kosten verrekend. Onder 'onvoorziene omstandigheden' wordt in deze uitvraag verstaan: fysiek onwerkbare situaties die niet uit de archiefgegevens of KLIC-melding blijken.
+- Obstakels zoals leidingen, gemetselde putten, puin e.d. vallen onder **verrekenbare stelpost**
+- Onvoorziene omstandigheden worden gedefinieerd als situaties die niet uit het vooronderzoek of KLIC blijken
+- Tijdelijk verwijderde verharding of beplanting wordt hersteld
+- Inspectie onder water alleen na overleg
+- Bij asbestverdacht materiaal: werk staken en overleggen
+- Harde kruipruimtebodems: overleg voorafgaand aan graven
 
 ---
 
 ## 5. Veiligheid en regelgeving
 
-Alle werkzaamheden worden uitgevoerd conform:
-- Arbowet
-- CROW 400
-- Wet bodembescherming
-- Lokale regelgeving
-- KLIC- en graafprocedures
+- Alle werkzaamheden conform:
+  - **Arbowet**
+  - **CROW 400**
+  - **Wet bodembescherming**
+  - **Lokale regelgeving**
+  - **KLIC-procedures**
 
 ---
 
 ## 6. Planning
 
-- Uitvoering in overleg, bij voorkeur binnen 2 weken na gunning
-- Oplevering conceptrapportage uiterlijk 4 weken na laatste graafdag
-- De aanbieding dient **minimaal 60 dagen geldig** te zijn na dagtekening, tenzij anders overeengekomen
+- Start werkzaamheden: binnen 2 weken na gunning (in overleg)
+- Oplevering rapport: binnen 4 weken na afronding inspecties
+- Geldigheid van offerte: **minimaal 60 dagen na dagtekening**
 
 ---
 
 ## 7. Eigendomsrechten
 
-- Alle intellectuele eigendomsrechten op het eindrapport en onderliggende data liggen bij de opdrachtgever
-- Rechten worden overgedragen bij totstandkoming van het werk
-- Bij gebruik van bestaand intellectueel eigendom door opdrachtnemer geldt een niet-exclusief, onbeperkt gebruiksrecht voor de opdrachtgever
+- Rapport en onderliggende data zijn eigendom van opdrachtgever
+- Intellectuele eigendomsrechten worden overgedragen bij totstandkoming
+- Indien opdrachtnemer gebruik maakt van eigen IP: niet-exclusief en onbeperkt gebruiksrecht
 
 ---
 
 ## 8. Offerte-aanvraag
 
-De offerte dient de volgende onderdelen te bevatten:
+De offerte dient te bevatten:
 
-- Kostenopbouw (incl. stelposten voor graafdiepte, obstakels, houtmonsters)
+- Kostenopbouw (incl. stelposten voor extra diepte, obstakels, monsters)
 - Geplande doorlooptijd
-- Certificaat KCAF-erkenning
+- KCAF-erkenningsbewijs
 - Voorbeeldrapportage (indien beschikbaar)
-- Namen en ervaring van betrokken onderzoekers
-- **Betaalvoorstel, bij voorkeur gespecificeerd (bijv. 25% bij opdracht, 75% na oplevering)**
-- **Geldigheidsduur van de offerte (minimaal 60 dagen)**
+- Betrokken onderzoekers: namen en ervaring
+- **Betalingsvoorstel (bv. 25% bij opdracht, 75% bij oplevering)**
+- **Offertegeldigheid (minimaal 60 dagen)**
 
 ---
