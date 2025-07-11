@@ -2,7 +2,7 @@
 
 **Projectlocatie:** [_Vul hier de locatie of adres(sen) in_]  
 **Projectnummer:** [_Projectnummer invullen_]  
-**Documentnummer:** [_Uniek rapportnummer, conform richtlijn par. 5.1_]  
+**Documentnummer:** [_Uniek documentnummer_]  
 **Versie:** [_Versienummer invullen_]  
 **Datum:** [_Datum invullen_]  
 **Opdrachtgever:** [_Naam opdrachtgever invullen_]  
