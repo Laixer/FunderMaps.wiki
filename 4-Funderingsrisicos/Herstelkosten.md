@@ -1,105 +1,145 @@
+# Indicatie van herstelkosten los van risiconiveau
 
-FunderMaps geeft een indicatie van de funderingsherstelkosten, **ongeacht het risiconiveau** dat aan een pand is toegekend. Deze kosteninschatting is bedoeld als hulpmiddel voor:
+FunderMaps berekent een indicatie van de funderingsherstelkosten, **ongeacht het risiconiveau** dat aan een pand is toegekend. Deze inschatting is bedoeld als praktisch hulpmiddel voor:
 
-- Bewustwording bij eigenaren
-- Inzicht voor makelaars en taxateurs in de waardedaling van panden
-- Ondersteuning van gemeenten bij WOZ-aanpassingen
-- Input voor het Fonds voor Duurzaam Funderingsherstel
+- Bewustwording bij woningeigenaren  
+- Inzicht voor makelaars en taxateurs in mogelijke waardevermindering  
+- Gemeenten bij het herzien van WOZ-waarden  
+- Het Fonds voor Duurzaam Funderingsherstel als input voor afwegingen  
 
-De herstelkosten worden alleen getoond wanneer dit relevant is. In het platform wordt in een aparte paragraaf toegelicht **wanneer** deze kosten zichtbaar worden.
+De herstelkosten worden getoond in het FunderMaps-platform ([maps.fundermaps.com](https://maps.fundermaps.com)) en meegeleverd via de webservice, **mits er sprake is van een vastgesteld risiconiveau B, C, D of E**. Voor panden met een A-label (laag risico) worden **geen herstelkosten weergegeven**.
+
+> **Let op:** In het funderingsrisicorapport van het NWWI gelden andere voorwaarden. Daar worden herstelkosten alleen opgenomen als het risiconiveau **D of E** is én de **betrouwbaarheid van de analyse is vastgesteld of afgeleid**.
 
 ---
 
 ## Hoe worden de herstelkosten bepaald?
 
-De berekening is gebaseerd op actuele marktinformatie, verzameld door FunderMaps in samenwerking met het KCAF en de erkenningsregeling. Jaarlijks worden meerdere prijspeilingen uitgevoerd waarbij minimaal **10 gespecialiseerde funderingsbedrijven** worden betrokken. Elk bedrijf levert minstens vijf recente facturen of offertes aan.
+De berekening is gebaseerd op actuele marktinformatie, verzameld door FunderMaps in samenwerking met het KCAF en de erkenningsregeling. Jaarlijks worden meerdere prijspeilingen uitgevoerd, waarbij minimaal **10 gespecialiseerde funderingsbedrijven** worden betrokken. Elk bedrijf levert minstens vijf recente facturen of offertes aan.
 
 Daarnaast wordt informatie verwerkt van pandeigenaren die hun gegevens vrijwillig beschikbaar stellen. Regionale prijsverschillen worden gecorrigeerd: zo liggen de herstelkosten in de Randstad gemiddeld **20% hoger** dan in andere regio’s.
+
+De exacte eenheidsprijzen (€/m² en vaste bedragen) worden niet gedeeld om marktverstoring te voorkomen.
 
 ---
 
 ## Uitgangspunten bij de berekening
 
-De indicatie is gebaseerd op het funderingsoppervlak (*gelijk aan het beganegrondoppervlak*), vermenigvuldigd met een gemiddelde m²-prijs. De toegepaste herstelmethode hangt af van het funderingstype:
+### Legacy-model voor herstelkosten (<2026)
 
-- **Houten palen**: herstel op basis van de *tafelmethode*
-- **Fundering op staal**: standaard via *injectietechniek*
-- **Overige typen**: gekozen methode wordt bepaald door een funderingsadviseur
+De indicatie is gebaseerd op het funderingsoppervlak (*gelijk aan het beganegrondoppervlak*), vermenigvuldigd met een gemiddelde m²-prijs. Deze prijs is afhankelijk van het funderingstype en de toegepaste herstelmethode:
 
-Andere technieken, zoals *paalkopverlaging*, worden **niet meer meegenomen** vanwege risico’s en vergunningseisen.
+- **Houten palen**: herstel op basis van de *tafelmethode*  
+- **Ondiepe fundering**: standaard via *injectietechniek*
 
-**Gemiddelde richtprijzen:**
+#### Gemiddelde (locatie-onafhankelijke) richtprijzen:
 
 | Herstelmethode         | Richtprijs per m² (2021) | Richtprijs per m² (2023) |
-|------------------------|-------------------|-----------------------------|
-| Injectietechniek       | € 350,-           | € 450,-                     |
-| Tafelmethode (palen)   | € 1.800,-         | € 1.950,-                   |
+|------------------------|---------------------------|---------------------------|
+| Injectietechniek       | € 350,-                   | € 350,-                   |
+| Tafelmethode (palen)   | € 1.800,-                 | € 1.950,-                 |
 
+Tot de nieuwe calculator volledig is geïmplementeerd in FunderMaps, blijft deze eenvoudige berekeningsmethode van kracht:  
+**richtprijs per m² × funderingsoppervlak**.
 
-De benodigde **paallengte** is regioafhankelijk en beïnvloedt de prijs. In gebieden zoals Rotterdam zijn langere palen nodig dan bijvoorbeeld in Friesland, waar de draagkrachtige zandlaag minder diep ligt.
+### Model V4 (beta in 2025, release in 2026)
 
----
+Het nieuwe rekenmodel (V4) is uitgebreider en specifieker opgebouwd uit zowel vaste als variabele componenten:
 
-## Verdeling van kosten bij meerdere eigenaren
+- Kernherstelkosten per m² (afhankelijk van funderingstype en herstelmethode)  
+- Herinbouwkosten (afhankelijk van afwerkingsniveau)  
+- Vaste kosten zoals engineering, sonderingen en verhuizing  
+- Optionele kosten zoals opslag en tijdelijke huur  
+- Schaalvoordeel bij blokherstel  
+- Kostenverdeling bij meerdere eigenaren  
+- Mogelijkheid tot uitbreiding met kelder
 
-Wanneer een pand onderdeel is van een **bouwkundige eenheid** met meerdere eigenaren (bijv. een appartementencomplex), wordt uitgegaan van **gezamenlijk herstel**. Partieel herstel binnen één constructieve eenheid is **niet toegestaan**, vanwege risico’s voor de rest van het pand.
+### Kernherstelkosten
 
-De totale herstelkosten worden in dat geval evenredig verdeeld over alle betrokken eigenaren.
+De kernherstelkosten worden berekend op basis van het funderingsoppervlak, vermenigvuldigd met een **regioafhankelijke m²-prijs** voor de herstelmethode, afhankelijk van het funderingstype:
 
----
+- **Houten palen**: herstel via *tafelmethode*  
+- **Ondiepe fundering**: standaard via *injectietechniek*, of indien technisch noodzakelijk via de *tafelmethode*
 
-## Schaalvoordeel bij blokgewijs herstel
+> Andere technieken, zoals *paalkopverlaging*, worden **niet meer meegenomen** vanwege risico’s en vergunningseisen.
 
-Wanneer meerdere panden gezamenlijk worden hersteld (bijvoorbeeld in één blok), geldt een gemiddelde **kostenbesparing van 20%** door:
+**Opmerkingen:**
+- De benodigde **paallengte** verschilt per regio. In bijvoorbeeld Rotterdam zijn langere palen nodig dan in Friesland, waar de draagkrachtige zandlaag hoger ligt.  
+- Herstel in binnenstedelijke gebieden is doorgaans complexer en duurder dan in landelijke gebieden.  
+- In sommige regio’s zijn prijzen significant hoger vanwege lokale marktdynamiek.
 
-- Lagere mobilisatie- en overheadkosten
-- Efficiëntere uitvoering
+### Herinbouwkosten (afhankelijk van afwerkingsniveau)
 
-Deze besparing wordt automatisch toegepast bij berekeningen voor grotere eenheden.
+Voorbeelden van bijkomende kosten:
+- Terugplaatsen of vervangen van de keuken: € 3.000 – € 10.000  
+- Afwerking van binnenmuren: € 1.500 – € 5.000  
 
----
+Afwerkingskosten zijn afhankelijk van materiaalkeuze en afwerkniveau. In de calculator zijn verschillende scenario’s opgenomen.
 
-## Niet inbegrepen kosten (indicatief overzicht)
+### Vaste kosten
 
-De herstelkosten in FunderMaps omvatten alleen de **constructieve funderingswerkzaamheden**. Aanvullende kosten voor afwerking binnen het pand zijn niet inbegrepen, maar zijn essentieel voor een volledig financieel beeld.
+Funderingsherstel is vergunningsplichtig. Dat betekent dat er kosten zijn voor:
+- Constructieve berekeningen  
+- Technische tekeningen  
+- Engineering  
+- Grondonderzoek (zoals sonderingen)
 
-**Gemiddelde aanvullende kosten:**
+### Optionele kosten
 
-| Post                                    | Indicatiekosten      |
-|-----------------------------------------|-----------------------|
-| Nieuwe begane grondvloer                | € 5.000 – € 15.000    |
-| Vervangen of terugplaatsen van keuken   | € 3.000 – € 10.000    |
-| Herstel leidingen en aansluitingen      | € 2.000 – € 6.000     |
-| Afwerking binnenmuren                   | € 1.500 – € 5.000     |
+Afhankelijk van de gekozen methode kan het nodig zijn om tijdelijk elders te wonen:
+- In sommige gevallen kan onder de vloer worden gewerkt zonder te verhuizen  
+- Bij ingrijpend herstel (bijv. vloer eruit) is vaak **tijdelijke huisvesting nodig voor ca. 6 maanden**  
+- Mogelijke kosten: opslag van inboedel, tijdelijke huur, verplaatsing
 
-> Let op: dit zijn gemiddelde bandbreedtes. Werkelijke kosten zijn afhankelijk van afwerking, materiaalkeuze en gebruik.
+### Verdeling van kosten bij meerdere eigenaren
 
----
+Bij panden met meerdere eigenaren (zoals VvE’s of gestapelde bouw) geldt:
+- **Gezamenlijk herstel** is verplicht binnen een constructieve eenheid  
+- Herstelkosten worden naar rato verdeeld over de woningeigenaren  
+- **Partieel herstel is niet toegestaan** vanwege technische risico’s
 
-## Herstelkostencalculator beschikbaar
+### Schaalvoordeel bij blokgewijs herstel
 
-Sinds 2025 is de online herstelkostencalculator beschikbaar via het KCAF:
+Als meerdere panden gezamenlijk worden aangepakt (bijvoorbeeld een heel blok), geldt gemiddeld **circa 20% kostenbesparing** door:
+- Lagere mobilisatiekosten  
+- Efficiëntere uitvoering  
+- Minder overhead
+
+### Kelderuitbouw (optioneel)
+
+In sommige situaties kan tijdens het funderingsherstel een kelder worden toegevoegd.  
+Deze uitbreiding is relatief kostenefficiënt omdat het werk al in uitvoering is.  
+- Hogere kosten, maar wel een waardevermeerdering van de woning  
+- Keldervergroting kan het woonoppervlak met tientallen vierkante meters uitbreiden  
+
+## Herstelkostencalculator
+
+Sinds 2025 is de online herstelkostencalculator (bèta) beschikbaar via het KCAF:
 
 🔗 [Funderingsherstelcalculator (KCAF)](https://www.kcaf.nl/funderingsherstelcalculator/)
 
-Deze calculator helpt woningeigenaren, gemeenten en andere betrokkenen om op basis van een beperkt aantal kenmerken een betrouwbare inschatting te maken van de funderingsherstelkosten. De rekenmethode maakt onderscheid tussen houten paalfunderingen en ondiepe funderingen en houdt rekening met zaken zoals vloeropenbreking, kelderaanwezigheid, afwerkingsniveau, schaalvoordeel, tijdelijke huisvesting en engineeringkosten.
+Deze calculator biedt een **betrouwbare inschatting** van funderingsherstelkosten op basis van een beperkt aantal kenmerken. De tool houdt onder andere rekening met:
 
-De calculator wordt jaarlijks geactualiseerd op basis van marktdata, projectervaringen en statistische analyse van offertedata.
+- Funderingstype  
+- Funderingsoppervlak  
+- Bouwkundige eenheid  
+- Afwerkingsniveau  
+- Tijdelijke huisvesting  
+- Aantal woningen per pand  
+- Blokherstel  
 
-## Methodologie en uitgangspunten
-
-De herstelkosten zijn opgebouwd uit vaste en variabele componenten:
-
-- Kernherstelkosten per m² (verschillend per herstelmethode)
-- Herinbouwkosten (afhankelijk van afwerkingsniveau)
-- Vaste kosten zoals engineering, sonderingen, verhuizing
-- Optionele kosten zoals opslag en tijdelijke huur
-- Schaalvoordeel bij blokherstel (vanaf 3 of 8 panden)
-
-De onderliggende kengetallen zijn afgeleid uit een analyse van tientallen offertes uit de afgelopen jaren. De regressieanalyse waarmee deze kengetallen zijn berekend is openbaar beschreven, maar de exacte eenheidsprijzen (€/m² en vaste bedragen) worden niet gedeeld om marktverstoring te voorkomen.
-
-Voor inhoudelijke toelichting op het model of brondata kan contact worden opgenomen met KCAF of FunderMaps.
+De calculator wordt jaarlijks geactualiseerd op basis van marktdata, projectervaringen en statistische analyse van offertes.
 
 ## Toekomstige uitbreiding
 
-De calculator wordt binnenkort gekoppeld aan FunderMaps, zodat gegevens zoals funderingstype, bouwkundige eenheid, aantal adressen en herstelfase automatisch kunnen worden meegenomen in de kostenraming.
+Het V4-model is inmiddels geïmplementeerd in de online herstelkostencalculator en zal in 2026 ook volledig beschikbaar zijn binnen FunderMaps.
+
+Zodra dit is gerealiseerd, worden gegevens zoals:
+- Funderingstype  
+- Bouwkundige eenheid  
+- Aantal adressen  
+- Herstelfase  
+
+...automatisch meegenomen in de kostenraming binnen het platform en via de webservice.
+
+Tot die tijd blijft het **legacy-model** actief binnen FunderMaps.
