@@ -8,8 +8,6 @@ FunderMaps geeft een indicatie van de funderingsherstelkosten, **ongeacht het ri
 
 De herstelkosten worden alleen getoond wanneer dit relevant is. In het platform wordt in een aparte paragraaf toegelicht **wanneer** deze kosten zichtbaar worden.
 
-> FunderMaps werkt aan een aparte **herstelcalculator** waarmee gebruikers zelf scenario’s kunnen doorrekenen op basis van locatie, oppervlak en funderingstype.
-
 ---
 
 ## Hoe worden de herstelkosten bepaald?
