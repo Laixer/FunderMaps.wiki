@@ -1,57 +1,75 @@
-## Een verkenning van historische en moderne interpretaties, inclusief de befaamde toepassing van ‘koeienhuiden’
-De term *fundering op staal* is een gevestigd begrip binnen de bouwkunde en funderingstechniek, maar leidt daarbuiten regelmatig tot verwarring en misvattingen. Met een *fundering op staal* wordt een funderingstechniek bedoeld waarbij constructies niet op palen zijn gefundeerd, maar direct op de ondergrond rusten, eventueel na grondverbetering.
+## De Oorsprong van de term 'Fundering op Staal'
 
-In Nederland wordt een *fundering op staal* vooral toegepast bij kleinere constructies, op voorwaarde dat de ondergrond (vaak zand) voldoende stabiel en draagkrachtig is. Historisch gezien werd deze methode echter ook gebruikt op klei- en veengronden, bijvoorbeeld bij arbeiderswoningen in de Randstad. Destijds werd aangenomen dat deze grondlagen voldoende draagkracht boden. Met hedendaagse rekenmethoden blijkt echter dat dit in veel gevallen niet haalbaar is vanwege de risico's op grote zettingen. De verzakkingen van deze panden bevestigen achteraf dat de ondergrond niet geschikt was; veel panden zijn in de loop van de tijd aanzienlijk gezakt ten opzichte van hun omgeving.
+**Een Verkenning van Historische en Moderne Interpretaties en de Befaamde Toepassing van ‘Koeienhuiden’ Daarbij.**
 
-## Traditionele en moderne uitvoering
-In zandige gebieden waar de ondergrond volgens moderne normen voldoende draagkracht biedt, begint de uitvoering van een *fundering op staal* doorgaans met het graven van sleuven tot circa 80 cm diepte. Dit zorgt voor een vorstvrije ligging van de fundering en voorkomt schade door opvriezen van de ondergrond.
+De term 'fundering op staal' is niet alleen een gevestigd begrip binnen de bouwkunde en funderingstechniek, maar ook een term die daarbuiten tot verwarring en misvattingen leidt. Met een 'fundering op staal' wordt de funderingstechniek bedoeld waarbij constructies niet op palen zijn gefundeerd, maar direct op de ondergrond zijn geplaatst, eventueel met grondverbetering.
 
-De moderne uitvoering bestaat uit:
-- Plaatsing van een kantplank in de sleuf  
-- Aanbrengen van wapening tussen de planken  
-- Storten van beton tot bovenkant kantplank  
-- Opmetselen van funderingsmuren tot de onderzijde van de vloer  
+In Nederland wordt een 'fundering op staal' vooral toegepast bij kleinere constructies, waarbij een stabiele, vaak zandige ondergrond vereist is. Historisch gezien werd deze funderingsmethode ook gebruikt voor kleinere bebouwing op klei- en zelfs veengronden. De arbeiderswoningen in de Randstad zijn hier een mooi voorbeeld van een 'fundering op staal' op kleigronden. Destijds werd verondersteld dat deze (klei)grondlagen stabiel genoeg waren om voldoende draagkracht te bieden. 
 
-Hiermee ontstaat een zogenoemde *strokenfundering*. Deze aanpak is eenduidig en goed gedefinieerd.
+Met de hedendaagse rekenmethoden blijkt echter dat in klei- en veenrijke gebieden een ‘fundering op staal’ doorgaans niet haalbaar is, vanwege de grote zettingen die kunnen ontstaan door de belasting van de constructie op de ondergrond. Een ander teken dat deze panden niet op een 'fundering op staal' gebouwd hadden mogen worden, is dat veel van deze panden over de afgelopen eeuw zijn verzakt of met de bodem zijn meegezakt, waardoor ze een stuk lager zijn komen te liggen ten opzichte van de omgeving.
 
-Toch tonen historisch- en funderingsonderzoek aan dat de term *fundering op staal* in het verleden ook andere technieken omvatte, zoals:
-- Gemetselde of betonnen poeren  
-- Wijnvaten (barrels)  
-- Verticaal geplaatste houten takken (slieten)  
-- Houten ondervloeren direct op de grond  
+![image](https://github.com/user-attachments/assets/843fe1a0-e239-46ed-be92-275fc1b5038c)  
+*Bron: FunderMaps*
 
-De term fungeert daarmee als verzamelnaam voor uiteenlopende typen ondiepe funderingen. Bovendien leidt de benaming soms tot de onjuiste aanname dat het om een fundering van het materiaal *staal* gaat.
+In zandige gebieden waar de ondergrond voldoende draagkracht biedt, ook volgens hedendaagse rekenmethoden en voorschriften, begint de praktische uitvoering van een 'fundering op staal' traditioneel met het graven van sleuven tot ongeveer 80 cm onder het maaiveld, waarmee de fundering vorstvrij wordt aangelegd. In strengere winters voorkomt dit dat vorst de fundering bereikt, wat vervorming van het pand door grondbewegingen onder het funderingsniveau minimaliseert.
 
-## Misverstanden over de term
-De term *fundering op staal* suggereert ten onrechte dat de fundering uit staal is opgebouwd. In werkelijkheid is staal door zijn gevoeligheid voor corrosie en de hoge kosten ongeschikt als dragend funderingsmateriaal. Zelfs bij modern funderingsherstel, waar stalen segmentpalen worden toegepast, wordt het staal na plaatsing opgevuld met beton om aantasting te voorkomen.
+Tegenwoordig wordt in deze sleuven een kantplank geplaatst, waartussen de wapening komt te liggen. Vervolgens wordt beton gestort en afgewerkt tot de bovenkant van de kantplanken, waarna de funderingsmuren opgemetseld worden tot de onderkant van de vloer: een strokenfundering. Een ‘fundering op staal’ is daarmee tegenwoordig goed gedefinieerd. 
 
-Deze verwarring wordt verder gevoed doordat dergelijke herstelpalen aan de buitenzijde stalen elementen tonen, terwijl de fundering zelf geen “stalen fundering” is in de letterlijke zin.
-> **Bron: De Coogh BV**
+Historisch- en funderingsonderzoek tonen echter aan dat een 'fundering op staal' van oudsher ook diverse andere technieken beschrijft, zoals gemetselde bakstenen poeren, betonnen poeren, wijnvaten (barrels), verticaal geplaatste houten takken (slieten) en houten ondervloeren (planken) direct op de ondergrond. Deze diversiteit zorgt voor onduidelijkheid over wat nu precies onder de term 'fundering op staal' valt; het is daarmee meer een verzamelnaam voor verschillende soorten ‘ondiepe funderingen’. Daarnaast lijkt de term vanuit de interpretatie van de term zelf te duiden dat het een fundering op het materiaal staal is. Dit leidt tot onjuiste aannames en interpretaties in het publieke debat.
 
-## Etymologie: een verbastering?
-De oorsprong van het woord *staal* in deze context is waarschijnlijk een verbastering van oudere termen zoals:
-- *Stal* (Oudgermaans): vaste plaats of stand  
-- *Estal* (Oudfrans): fundamentele basis  
-- *Opstal*: een constructie die met de grond is verbonden  
+![image](https://github.com/user-attachments/assets/7ba7a30c-5029-4070-968e-de4e5e740c25)  
+*Bron: FunderMaps*
 
-Ook bestaat de theorie dat *staal* verwijst naar de draagkrachtige bodemlaag, die door een deskundige werd beoordeeld voor funderingstoepassing. De evolutie van deze termen kan geleidelijk hebben geleid tot de gangbare uitdrukking *fundering op staal*.
+De herkomst en betekenis van de term 'fundering op staal' lijken daarmee diverser te zijn dan algemeen aangenomen wordt. Ook de toepassing en/of het gebruik van koeienhuiden bij een ondiepe fundering maakt dit funderingstype bijna tot een enigma. Dit artikel biedt een overzicht van de verschillende mogelijke oorsprongen van deze term en doet een voorstel om verdere verwarring in de toekomst te voorkomen.
 
-## Scheepshuiden en ‘huyen’
-In het boek *Geschiedenis van Amsterdam tot 1578* wordt melding gemaakt van het gebruik van scheepshuiden of houten planken als drukverdelende laag op slappe ondergronden, soms in combinatie met houten palen. Dit illustreert de diversiteit aan historische technieken die onder de noemer *fundering op staal* vielen.
+## Fundering van Staal
 
-Daarnaast verwijst de term *huyen* of *huien* naar korte houten paaltjes of takken die dienden ter verdichting van de ondergrond. Ook dit kan een alternatieve bron van de term zijn.
-> **Bron: Geschiedenis van Amsterdam tot 1578**
+Interessant is wat de term zelf lijkt aan te geven. De benaming 'op staal' doet namelijk denken aan een stalen constructie, maar historisch gezien is een fundering op staal nooit van staal gemaakt. Zelfs vandaag de dag wordt een ‘ondiepe fundering’, voor een levensduur van 100 jaar of langer, niet van staal gemaakt. Het materiaal is daarvoor simpelweg niet geschikt genoeg: het corrodeert en roest. Daarnaast is het relatief duur, zeker ten opzichte van geschiktere alternatieven zoals betonnen stroken.
 
-## De mythe van koeienhuiden
-Hoewel soms wordt beweerd dat funderingen in het verleden op koeienhuiden zijn aangelegd, is hier geen sluitend bewijs voor. Dierenhuiden zijn incidenteel aangetroffen op historische bouwlocaties, maar waarschijnlijker is dat deze dienden als tijdelijke werkvloer of vochtkering, niet als structureel onderdeel van de fundering.
+Een andere verwarring met de term is er bij panden met funderingsherstel. Funderingsherstel wordt veelal uitgevoerd met stalen segmentpalen. Die palen worden gevuld met beton, om dezelfde reden dat er geen stalen constructies gebruikt worden: ze corroderen. Maar de kenmerkende stalen segmenten die gebruikt worden voor het maken van die nieuwe palen kunnen tot de verkeerde associatie leiden: ‘een fundering op staal’.
 
-De verwarring kan voortkomen uit auditieve overeenkomsten met termen als *scheepshuiden* of *huyen*, die wél gerelateerd zijn aan funderingstechnieken.
+![image](https://github.com/user-attachments/assets/0ff98dac-d3b9-4795-b275-4767cfd308b6)  
+*Bron: de Coogh BV*
 
-## Terminologische evolutie
-De term *fundering op staal* weerspiegelt een lange ontwikkeling van funderingstechnieken. Door de historische diversiteit en hedendaagse verwarring wordt in de moderne bouwsector steeds vaker de term *ondiepe fundering* gebruikt. Dit sluit beter aan bij de internationale term *shallow foundation* en voorkomt verwarring met stalen constructies.
+## Een Verbastering
 
-Een alternatieve term die soms wordt gebruikt is *niet-onderheide fundering*, maar deze kan onterecht de suggestie wekken dat er sprake is van een fout in het funderingsontwerp.
+Het is aannemelijk dat de term ‘op staal’ is ontstaan uit verbasteringen. In het Oudgermaans kan de term afkomstig zijn van 'stal' of het Oudfranse 'estal', wat 'stand', 'vaste plaats' of 'rusten op' betekent. Dit suggereert dat 'staal' eigenlijk verwijst naar de harde ondergrond waarop gebouwd wordt.
 
-## Wat je mee moet nemen
-De term *fundering op staal* heeft zijn eenduidigheid verloren en omvat zowel historische technieken als moderne toepassingen. De rijke herkomst maakt de term interessant, maar tegelijkertijd vatbaar voor misverstanden. Voor duidelijke communicatie verdient *ondiepe fundering* de voorkeur in hedendaagse context.
+Een andere mogelijkheid is een verbastering van de term ‘opstal’, zoals we dat kennen van de opstalverzekering. "Opstal" verwijst naar gebouwen of constructies die op de grond zijn gebouwd. In juridische termen betekent "opstal" elke constructie die vastzit aan de grond, zoals een huis of een schuur.
 
+Nog een andere mogelijkheid is dat er in het verleden de grond tot het funderingsniveau werd afgegraven, waarna een deskundige de kwaliteit van de grond ('staal') beoordeelde voor de bouw.
+
+De verbastering van ‘stal’, ‘estal’, ‘opstal’ en ‘staal’ naar een ‘fundering op staal’ lijkt daarmee over eeuwen heen een logische ontwikkeling. In dat verlengde is het aannemelijk dat al deze termen een verenigde oorsprong hebben.
+
+De benaming "fundering op staal" heeft dus niets te maken met het materiaal staal. De term komt uit het Oudgermaans *stal* en Oudfrans *estal*, wat *stand*, *vaste plaats* of *staan op*, *rusten op* betekent.
+
+## Scheepshuiden als Funderingsbasis
+
+Bijdragen van archeologen Jerzy Grawonski en Jorgen Veerkamp in hun werk *Geschiedenis van Amsterdam tot 1578* illustreren het gebruik van materialen zoals scheepshuiden in funderingen. Deze praktijk duidt op het gebruik van houten planken, vergelijkbaar met scheepshuiden, om een drukverdelende laag te creëren in klei- en veengronden, vaak bovenop eerder aangebrachte palen.
+
+![image](https://github.com/user-attachments/assets/545aedfa-ddcd-4c68-a31d-93c126c73dbc)  
+*Bron: Geschiedenis van Amsterdam tot 1578*
+
+De afbeelding toont een fundering waarbij scheepshuiden zijn toegepast als basis om het metselwerk op aan te brengen. De afbeelding komt uit het boek *Geschiedenis van Amsterdam tot 1578* (ISBN 90 5875 181 3). De betreffende tekst is geschreven door Jerzy Grawonski en Jorgen Veerkamp, beiden archeologen van Amsterdam.
+
+## 'Huyen' of 'Huien': Oud-Nederlandse Terminologie
+
+Een andere interpretatie is dat de term oorspronkelijk verwees naar 'huyen' of 'huien', korte paaltjes of takken die in de grond werden geslagen om de grond te verdichten voor het metselen. Dit biedt een alternatieve verklaring voor de etymologie van de term.
+
+## Misvatting rondom Koeienhuiden
+
+De veelgehoorde associatie van de term met het gebruik van koeienhuiden lijkt eerder een misvatting. Hoewel er historische vondsten zijn van dierenhuiden in bouwcontexten, lijkt hun rol meer gericht te zijn geweest op het creëren van een droog en stabiel werkterrein, in plaats van een integraal onderdeel van de fundering zelf.
+
+Daarnaast zijn misvattingen voortkomend uit het verkeerd horen, begrijpen of associëren van ‘scheepshuiden’ en het 'huyen' of 'huien' mogelijk verantwoordelijk voor de oorsprong van de term 'op huiden gefundeerd'.
+
+De term "op huiden funderen" komt waarschijnlijk niet van dierenhuiden, maar van het gebruik van scheepshuiden = houten planken. Die kunnen als drukverdelende laag dienen in klei en veen. Meestal zijn er eerst palen geheid alvorens de planken (langshout) aan te brengen. In beide gevallen dient het hout als vaste onderlaag voor het metselwerk.
+
+## Evolutie naar 'Ondiepe Fundering'
+
+In de loop der tijd heeft de term 'fundering op staal' een rijke geschiedenis van bouwtechnieken en -praktijken weerspiegeld, waarbij elke interpretatie zijn eigen unieke toepassing en verhaal heeft. Of het nu gaat om de historische toepassing van scheepshuiden, de oud-Nederlandse praktijk van 'huyen' of allerlei verbasteringen en misvattingen, de diversiteit van de term benadrukt de complexiteit en evolutie van funderingstechnieken door de eeuwen heen.
+
+Het is goed om bewust te zijn van deze historische contexten en vanuit dat kader de hedendaagse terminologie correct toe te passen voor een heldere en effectieve communicatie. Maar het kan simpelweg zo zijn dat we het niet (meer) weten.
+
+Gezien de rijke historische achtergrond en de hedendaagse toepassing lijkt de term 'fundering op staal' zijn specifieke betekenis te hebben verloren. In de moderne bouwsector wordt daarom steeds vaker de term *ondiepe fundering* gebruikt, in lijn met de internationale term *shallow foundation*, als een nauwkeuriger alternatief voor 'fundering op staal'. Deze terminologische verschuiving draagt bij aan meer duidelijkheid en voorkomt verwarring met stalen constructie-elementen. 
+
+Een andere term die soms nog gebruikt wordt is 'niet-onderheide fundering', maar deze kan de indruk wekken dat er een fout is gemaakt in het funderingsproces.
