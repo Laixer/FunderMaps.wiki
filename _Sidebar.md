@@ -70,7 +70,6 @@
 - [[ARTIKEL: Het fenomeen van negatieve kleef: Een cruciale uitdaging voor vastgoed in de Randstad]]
 - [[ARTIKEL: Juridische afwegingen bij verkoop van woningen met funderingsrisico]]
 - [[ARTIKEL: Optrekkend vocht: een taai maar oplosbaar probleem]]
-- [[ARTIKEL: Optrekkend vocht: een taai maar oplosbaar probleem]]
 - [[ARTIKEL: Sloop en vervangende nieuwbouw: funderingsproblemen structureel oplossen]]
 - [[ARTIKEL: Van risico naar regie: funderingsrisico’s verantwoord beheerd én juridisch geborgd, een praktische totaaloplossing voor woningcorporaties]]
 - [[ARTIKEL: Wat mag je verwachten van een funderingsonderzoek?]]
