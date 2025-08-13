@@ -2,10 +2,10 @@
 
 ## FunderMaps Platform
 
-**Datum:** 08-01-2025 
-**Versie:** 1.9
+* **Datum:** 08-01-2025 
+* **Versie:** 1.9
+* **Downloaden als PDF:** [FunderMaps Algemene Leveringsvoorwaarden v1.9.pdf](https://github.com/user-attachments/files/21754073/FunderMaps.Algemene.Leveringsvoorwaarden.v1.9.pdf)
 
-FunderMaps – Kennis Centrum Aanpak Funderingsproblematiek
 
 ---
 
