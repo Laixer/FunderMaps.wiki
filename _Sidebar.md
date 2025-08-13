@@ -10,7 +10,7 @@
 - [[Funderingsloketten]]
 - [[Herstelregister]]
 - [[Onderzoeksbureaus]]
-- [[Algemene-Voorwaarden-2025]]
+- [[Algemene-Voorwaarden]]
 
 ## 3. Funderingstype
 - [[Funderingstypes-Nederland]] (volgt)
