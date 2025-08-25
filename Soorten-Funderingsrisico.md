@@ -1,7 +1,9 @@
 
-# Risicoanalyse in de kaartlaag Funderingsrisico
+# Funderingsrisico met modelanalyses
 
-Deze kaartlaag geeft per pand inzicht in verschillende vormen van funderingsrisico. Voor elk risico worden uitgangspunten, classificaties en betrouwbaarheidsniveaus weergegeven. FunderMaps gebruikt hiervoor een combinatie van landelijke en lokale data, modelanalyses en eventueel aanvullende metingen.
+Er zijn verschillende funderingsrisico’s waarvoor met modellen analyses kunnen worden uitgevoerd.
+
+Deze analyses geven per pand inzicht in het funderingsrisico. Voor elk risico worden de uitgangspunten, classificaties en betrouwbaarheidsniveaus weergegeven. FunderMaps maakt hiervoor gebruik van een combinatie van landelijke en lokale data, modelanalyses en – waar beschikbaar – aanvullende metingen. Elk risico wordt afzonderlijk ontsloten in een kaartlaag binnen het FunderMaps-portaal. Alleen uitgevoerde analyses zijn zichtbaar in het FunderMaps-platform.
 
 ---
 
@@ -116,9 +118,25 @@ Bij panden op staal kunnen hoogteverschillen in ophoging, zetting of fundering l
 <img src="https://github.com/user-attachments/assets/d346ba4c-b342-452e-8641-190aac8d230e" alt="Artboard 3" width="750">
 ---
 
-## 6. Vastgestelde funderingskwaliteit
+# Vastgestelde funderingsrisico's
+Leidend boven de funderingsrisico’s op basis van modelanalyses zijn er ook risico’s vastgesteld op basis van uitgevoerd onderzoek. Deze onderzoeken zijn alleen beschikbaar voor panden waar daadwerkelijk onderzoek is uitgevoerd. De onderzoeksresultaten worden daarnaast ook gebruikt op pand- en buurtniveau in de modelrisicoanalyses.
 
-Als er sprake is van **funderingsonderzoek**, wordt een classificatie toegekend op basis van de kwaliteit en verwachte levensduur.
+We maken onderscheid tussen twee soorten onderzoeksrapporten: de **QuickScan **en het **Funderingsonderzoek**. Beide volgen de formele onderzoeksrichtlijnen van het KCAF.
+
+## 1. QuickScan
+Als er sprake is van **QuickScan**, wordt een classificatie toegekend op basis van de metingen of het door de expert afgegeven advies.
+
+### Risicoclassificatie
+- **A**: Geen risico
+- **B** & **C**: Kwaliteit goed/matig. Geen verder onderzoek noodzakelijk.
+- **D** & **E**: Kwaliteit slecht, verder onderzoek noodzakelijk. 
+
+### Betrouwbaarheid
+- Altijd **vastgesteld** via QuickScan
+Als er sprake is van **QuickScan**, wordt een classificatie toegekend op basis van de kwaliteit en verwachte levensduur.
+
+## 2. Funderingsonderzoek
+Als er sprake is van **Funderingsonderzoek**, wordt een classificatie toegekend op basis van de metingen of het door de expert afgegeven advies.
 
 ### Risicoclassificatie
 - **A**: Fundering is hersteld
