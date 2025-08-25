@@ -51,7 +51,6 @@
 - [[Kaartkleuren]]
 - [[Technische-componenten]]
 - [[WebApp-checklist]]
-- [[CSV-voorbereiding]]
 
 ## 10. Programma’s van Eisen en juridische kaders
 - [[PvE-Funderingsonderzoek]]
