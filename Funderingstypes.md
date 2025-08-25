@@ -9,7 +9,8 @@ Globaal zijn er twee typen funderingen:
 * **Paalfundering:** Bij een paalfundering worden betonnen of houten palen de grond in geheid of geschroefd tot ze een voldoende draagkrachtige laag bereiken. Deze fundering wordt veelal gebruikt bij zwaardere constructies en op locaties waar de draagkrachtige bodemlaag diep in de grond ligt. Paalfunderingen zijn globaal onder te verdelen in prefab betonpalen, in de grond gevormde palen en houten palen.
 
 Binnen deze types zijn er verschillende varianten:
-![web_funderingstype_fm](https://github.com/Laixer/FunderMaps/assets/46600362/8ec30130-d605-4876-9b87-e134b6b51a4d)
+<img width="2562" height="778" alt="funderingstype_2025" src="https://github.com/user-attachments/assets/18ee5e9a-6697-474f-bc51-d18dbdd9d318" />
+
 
 # Betrouwbaarheid
 
