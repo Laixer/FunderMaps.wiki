@@ -5,8 +5,10 @@ In Nederland zijn er diverse typen funderingen die toegepast worden bij de bouw 
 
 Globaal zijn er twee typen funderingen:
 
+* **Houten Paalfundering:** Bij een houten paalfundering zijn houten palen de grond in geheid tot ze een voldoende draagkrachtige laag bereiken. Deze fundering is vroeger veelal gebruikt bij zwaardere constructies en op locaties waar de draagkrachtige bodemlaag diep in de grond ligt.
 * **Ondiepe fundering:** Dit type fundering wordt direct op de draagkrachtige bodemlaag aangebracht, al dan niet met een deel grondverbetering onder de fundering. Het is een relatief eenvoudige en goedkope funderingstechniek die voornamelijk wordt toegepast bij lichte constructies en op locaties waar de draagkrachtige grond dicht bij het maaiveld ligt.
-* **Paalfundering:** Bij een paalfundering worden betonnen of houten palen de grond in geheid of geschroefd tot ze een voldoende draagkrachtige laag bereiken. Deze fundering wordt veelal gebruikt bij zwaardere constructies en op locaties waar de draagkrachtige bodemlaag diep in de grond ligt. Paalfunderingen zijn globaal onder te verdelen in prefab betonpalen, in de grond gevormde palen en houten palen.
+* **Moderne funderingen:** Bij een beton paalfundering worden betonnen palen de grond in geheid, getrild of geschroefd tot ze een voldoende draagkrachtige laag bereiken. Deze fundering wordt veelal gebruikt bij zwaardere constructies en op locaties waar de draagkrachtige bodemlaag diep in de grond ligt. De ondiepe fundering die vandaag de dag worden gebruikt is ook een moderne fundering.
+
 
 Binnen deze types zijn er verschillende varianten:
 <img alt="funderingstype_2025" src="https://github.com/user-attachments/assets/18ee5e9a-6697-474f-bc51-d18dbdd9d318" />
