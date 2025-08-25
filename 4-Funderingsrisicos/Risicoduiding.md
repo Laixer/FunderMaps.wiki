@@ -118,6 +118,12 @@ Hoewel panden in categorie C geen direct bewijs van schade vertonen, betekent di
 
 ---
 
-## 🤝 Samenwerking en opvolging
+## 🎯 HotSpots
 
-Het is raadzaam om in contact te blijven met de gemeente over geplande werkzaamheden in de openbare ruimte. Werkzaamheden zoals ophogingen, bemaling of rioolvervanging kunnen lokaal effect hebben op grondwaterstanden en daarmee de fundering beïnvloeden. Bij signalen van schade is een aanvullend funderingsonderzoek aan te bevelen.
+Binnen FunderMaps worden HotSpots bepaald op basis van de uitkomsten van de verschillende risicoanalyses. Voor elk pand wordt de hoogste (meest kritische) risicocategorie aangehouden, ongeacht of deze afkomstig is uit modelanalyses of uit vastgestelde onderzoeksresultaten.
+
+De HotSpot-kaart bestaat uitsluitend uit panden die zijn ingedeeld in categorie D (Verhoogd risico) of categorie E (Zeer hoog risico). Deze panden hebben dus aantoonbare signalen van funderingsproblemen of een sterk verhoogde kans daarop en worden beschouwd als prioritair in de beoordeling en opvolging.
+
+Voor de volledigheid worden in de onderliggende tabellen ook de aantallen van categorie A, B en C weergegeven. Deze categorieën dragen echter niet bij aan de bepaling van de HotSpots en dienen enkel ter context en volledigheid van de rapportage.
+
+
