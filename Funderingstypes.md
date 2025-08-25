@@ -11,8 +11,7 @@ Globaal zijn er twee typen funderingen:
 
 
 Binnen deze types zijn er verschillende varianten:
-<img alt="funderingstype_2025" src="https://github.com/user-attachments/assets/18ee5e9a-6697-474f-bc51-d18dbdd9d318" />
-
+<img alt="funderingstype_2025" src="https://github.com/user-attachments/assets/a50a6c5a-149e-456e-a25b-1e50df862863" />
 
 # Betrouwbaarheid
 
