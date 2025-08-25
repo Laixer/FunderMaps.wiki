@@ -49,7 +49,6 @@
 
 ## 9. Techniek
 - [[Kaartkleuren]]
-- [[Technische-componenten]]
 - [[WebApp-checklist]]
 
 ## 10. Programma’s van Eisen en juridische kaders
