@@ -52,7 +52,6 @@
 - [[Technische-componenten]]
 - [[WebApp-checklist]]
 - [[CSV-voorbereiding]]
-- [[Handleiding-CSV-export]]
 
 ## 10. Programma’s van Eisen en juridische kaders
 - [[PvE-Funderingsonderzoek]]
