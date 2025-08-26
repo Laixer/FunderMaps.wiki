@@ -140,9 +140,6 @@
 **Vraag: Hoeveel funderingsproblemen worden er daadwerkelijk gemeld?**  
 **Antwoord:** In 2023 ontvingen wij 1.024 meldingen via het Nationaal Loket. Dit staat los van onderzoeken. Niet alle eigenaren melden zich en niet alle onderzoeken worden gedeeld. Het aantal meldingen fluctueert sterk door maatschappelijke aandacht, maar sinds de introductie van de QuickScan zien we een duidelijke stijging.  
 
-**Vraag: Hoeveel meldingen zijn er in het ABN-portfolio?**  
-**Antwoord:** Dat hangt af van wat bedoeld wordt: meldingen door eigenaren of uitgevoerde onderzoeken. Het onderscheid daartussen is belangrijk.  
-
 **Vraag: Wat zijn de belangrijkste stappen bij schadeontwikkeling en kansenanalyse?**  
 **Antwoord:** De belangrijkste stappen omvatten het verzamelen van historische schadegegevens, statistische analyse, ontwikkeling van voorspellende modellen en integratie van deze bevindingen in het platform om nauwkeurige risico- en schaderamingen te bieden.  
 
