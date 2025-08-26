@@ -24,7 +24,7 @@ Na het gebruik van de staging omgeving kan naadloos en zonder extra gegevens geb
 ## Attributen en taxanomie
 Download hier de tabel:
 * [taxanomie_03072025.xlsx](https://github.com/user-attachments/files/21036766/taxanomie_03072025.xlsx) (fasing out)
-* [taxanomie_25082025.xlsx](https://github.com/user-attachments/files/21976378/taxanomie_25082025.xlsx)
+* [taxanomie_25082025.xlsx](https://github.com/user-attachments/files/21997871/taxanomie_25082025.xlsx)
 
 ## Toelichting catalogus
 ### Betrouwbaarheden
