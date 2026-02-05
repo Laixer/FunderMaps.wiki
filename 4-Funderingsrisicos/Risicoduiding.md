@@ -87,26 +87,6 @@ Dit risico staat inhoudelijk naast *Droogstand*, maar vormt samen met Droogstand
 
 ---
 
-## Relatie tussen Droogstand, Ontwateringsdiepte en Overall
-
-- **Droogstand**  
-  → Primair risico voor **houten paalfunderingen**  
-
-- **Ontwateringsdiepte**  
-  → Primair risico voor **funderingen op staal**  
-
-Samen vormen deze twee risico’s:
-- De **dominante basis** voor het overall funderingsrisico
-- De meest landsdekkende en datagedreven componenten
-
-In de overall risicoweging geldt:
-- Label **D of E** op Ontwateringsdiepte **of** Droogstand  
-  → leidt vrijwel altijd tot **overall C of hoger**
-- Vastgestelde schade of zakking  
-  → leidt direct tot **overall D**
-
----
-
 ## Overall funderingsrisicolabel
 
 ### Definitie en scope
@@ -162,6 +142,14 @@ Vastgestelde onderzoeken zijn altijd leidend boven modelanalyses.
   - Beleids- en beheervraagstukken
 - Afwijkingen t.o.v. individuele risicolabels (zoals Droogstand) zijn **bewust en verklaarbaar**.
 
-**Samenvattend:**  
-Het droogstandlabel verklaart **waarom** een risico kan ontstaan.  
-Het overall label bepaalt **hoe zwaar het totale funderingsrisico weegt**.
+## Relatie tussen Droogstand, Ontwateringsdiepte en Overall
+
+- **Droogstand**  
+  → Primair risico voor **houten paalfunderingen**  
+
+- **Ontwateringsdiepte**  
+  → Primair risico voor **funderingen op staal**  
+
+Samen vormen deze twee risico’s:
+- De **dominante basis** voor het overall funderingsrisico
+- De meest landsdekkende en datagedreven componenten
