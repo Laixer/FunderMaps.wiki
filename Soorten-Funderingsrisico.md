@@ -152,9 +152,41 @@ Als er sprake is van **Funderingsonderzoek**, wordt een classificatie toegekend 
 
 ### Overzicht betrouwbaarheidsscores
 
-| Type              | Omschrijving                                                      |
-|-------------------|-------------------------------------------------------------------|
-| *Indicatief*      | Op basis van generieke of modeldata zonder validatie              |
-| *Afgeleid*        | Afgeleid van nabijgelegen pand(en) binnen bouwkundige eenheid of vergelijkbare eenheid in de straat     |
-| *Vastgesteld*     | Gebaseerd op concreet funderingsonderzoek of metingen             |
+| Type                     | Omschrijving                                                                 |
+|--------------------------|------------------------------------------------------------------------------|
+| *Indicatief*             | Op basis van generieke of modeldata zonder validatie                         |
+| *Afgeleid 2e orde*       | Afgeleid van nabijgelegen bouwkundige eenheid in de straat                   |
+| *Afgeleid 1e orde*       | Afgeleid van nabijgelegen pand(en) binnen dezelfde bouwkundige eenheid       |
+| *Vastgesteld*            | Gebaseerd op concreet funderingsonderzoek of metingen                        |
 
+
+
+## 7. Gecombineerde funderingsrisicoset (overall risicolabel)
+
+Naast de afzonderlijke funderingsrisico’s hanteert FunderMaps een **gecombineerde funderingsrisicoset**, waarin alle beschikbare risicoanalyses **gezamenlijk worden gewogen**. Het doel hiervan is om per pand te komen tot **één eenduidig overall risicolabel**, bruikbaar voor beleid, beheer, taxatie en prioritering.
+
+Deze gecombineerde risicoset brengt alle relevante **modelanalyses**, **metingen** en **vastgestelde onderzoeksresultaten** samen tot één integrale risicoaanduiding.
+
+### Werking van de gecombineerde risicoset
+- Alle beschikbare funderingsrisico’s (modelmatig én vastgesteld) worden samengenomen.
+- Per pand wordt gekeken naar:
+  - De **hoogste risicoklasse** binnen de beschikbare analyses
+  - De **betrouwbaarheid** van de onderliggende data
+  - De **consistentie tussen signalen** (bijv. zakking, grondwater, onderzoek)
+- Vastgestelde risico’s uit **QuickScan** of **Funderingsonderzoek** zijn altijd leidend boven modelanalyses.
+- De uitkomst is **één overall funderingsrisicolabel per pand**.
+
+### Dekking en beperkingen van de data
+Niet alle risicoanalyses zijn landelijk beschikbaar. Dit is expliciet meegenomen in de weging en interpretatie van de gecombineerde risicoset.
+
+**Beschikbaarheid per risico:**
+- **Droogstand**: landelijk dekkend  
+- **Ontwateringsdiepte**: landelijk dekkend  
+- **Verschilzakking**: onderdeel van de ontwateringsdiepte-analyse, niet landelijk beschikbaar  
+- **Bacteriële aantasting (palenpest)**: Noord- en West-Nederland  
+- **Negatieve kleef**: regio Rijnmond en Drechtsteden  
+
+De overall risicoaanduiding is daarmee een **zo goed mogelijk integraal beeld**, gebaseerd op alle beschikbare data en analyses, inclusief lokale datasets en aanvullende metingen waar beschikbaar.
+
+### Belangrijke kanttekening
+Door het ontbreken van volledige landelijke dekking en de gefragmenteerde beschikbaarheid en validatie van brondata, blijft deze gecombineerde risicoset een **benadering**. De uitkomst weerspiegelt het best mogelijke beeld op basis van de huidige stand van data, modellen en onderzoeken.
