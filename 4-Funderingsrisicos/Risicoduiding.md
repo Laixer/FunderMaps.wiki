@@ -1,6 +1,7 @@
 ## Risicolabel Droogstand (paalrot)
 
-Het **risicolabel Droogstand** geeft inzicht in het risico op aantasting van **houten funderingspalen door schimmels** als gevolg van een te lage grondwaterstand. Dit label heeft uitsluitend betrekking op **dit specifieke schade­mechanisme** en staat los van andere funderingsrisico’s.
+### Definitie en scope
+Het **risicolabel Droogstand** geeft inzicht in het risico op aantasting van **houten funderingspalen door schimmels** als gevolg van een te lage grondwaterstand. Dit label heeft uitsluitend betrekking op **dit specifieke schademechanisme** en staat los van andere funderingsrisico’s.
 
 De beoordeling is gebaseerd op grondwaterstanden (GLG), meetgegevens en modelanalyses.
 
@@ -38,11 +39,15 @@ De beoordeling is gebaseerd op grondwaterstanden (GLG), meetgegevens en modelana
 - Het label kan afwijken van het overall funderingsrisicolabel.
 
 ---
-## Risiconiveau Ontwateringsdiepte
 
-Het risiconiveau **Ontwateringsdiepte** beschrijft het risico dat ontstaat door een **structureel te hoge grondwaterstand ten opzichte van vloer- en funderingsniveau**, met name bij **funderingen op staal**. Dit risico staat inhoudelijk naast *Droogstand*, maar vormt samen met Droogstand de **kern van het overall funderingsrisico** (afgezien van lokale en kleinere risicomodellen zoals bacteriële aantasting en negatieve kleef).
+## Risicolabel Ontwateringsdiepte
 
-### Risicolabels Ontwateringsdiepte
+### Definitie en scope
+Het **risicolabel Ontwateringsdiepte** beschrijft het risico dat ontstaat door een **structureel te hoge grondwaterstand ten opzichte van vloer- en funderingsniveau**, met name bij **funderingen op staal**.  
+
+Dit risico staat inhoudelijk naast *Droogstand*, maar vormt samen met Droogstand de **kern van het overall funderingsrisico** (afgezien van lokale en kleinere risicomodellen zoals bacteriële aantasting en negatieve kleef).
+
+### Risicolabels en betekenis
 
 **Risicolabel A – Geen risico**  
 - Grondwaterstand structureel onder ontwateringsdiepte  
@@ -75,17 +80,24 @@ Het risiconiveau **Ontwateringsdiepte** beschrijft het risico dat ontstaat door 
   - Aantoonbare verhoogde zakkingssnelheid
 - Kans op schade: **> 95%**
 
+### Gebruik en interpretatie
+- Dit label beschrijft **één afzonderlijk risico**.
+- Het is bedoeld voor **technische duiding** en inhoudelijke analyse.
+- Het label kan afwijken van het overall funderingsrisicolabel.
+
 ---
 
-## Relatie tussen Ontwateringsdiepte, Droogstand en Overall
+## Relatie tussen Droogstand, Ontwateringsdiepte en Overall
 
 - **Droogstand**  
   → Primair risico voor **houten paalfunderingen**  
+
 - **Ontwateringsdiepte**  
   → Primair risico voor **funderingen op staal**  
-- Samen vormen deze twee risico’s:
-  - De **dominante basis** voor het overall funderingsrisico
-  - De meest landsdekkende en datagedreven componenten
+
+Samen vormen deze twee risico’s:
+- De **dominante basis** voor het overall funderingsrisico
+- De meest landsdekkende en datagedreven componenten
 
 In de overall risicoweging geldt:
 - Label **D of E** op Ontwateringsdiepte **of** Droogstand  
@@ -94,8 +106,10 @@ In de overall risicoweging geldt:
   → leidt direct tot **overall D**
 
 ---
-## Overall funderingsrisicolabel (gecombineerde risicoset)
 
+## Overall funderingsrisicolabel
+
+### Definitie en scope
 Het **overall funderingsrisicolabel** is een **integrale beoordeling**, waarin alle beschikbare funderingsrisico’s **gezamenlijk worden gewogen**. Dit label geeft per pand één eenduidige risicoaanduiding voor beleid, beheer, taxatie en prioritering.
 
 In de weging worden meegenomen:
