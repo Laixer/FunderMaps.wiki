@@ -118,43 +118,43 @@ Bij panden op staal kunnen hoogteverschillen in ophoging, zetting of fundering l
 <img src="https://github.com/user-attachments/assets/d346ba4c-b342-452e-8641-190aac8d230e" alt="Artboard 3" width="750">
 ---
 
-# Vastgestelde funderingsrisico's
+## 6. Vastgestelde funderingsrisico's uit onderzoeken
 Leidend boven de funderingsrisico’s op basis van modelanalyses zijn er ook risico’s vastgesteld op basis van uitgevoerd onderzoek. Deze onderzoeken zijn alleen beschikbaar voor panden waar daadwerkelijk onderzoek is uitgevoerd. De onderzoeksresultaten worden daarnaast ook gebruikt op pand- en buurtniveau in de modelrisicoanalyses.
 
 We maken onderscheid tussen twee soorten onderzoeksrapporten: de **QuickScan **en het **Funderingsonderzoek**. Beide volgen de formele onderzoeksrichtlijnen van het KCAF.
 
-## 1. QuickScan
+### 1. QuickScan
 Als er sprake is van **QuickScan**, wordt een classificatie toegekend op basis van de metingen of het door de expert afgegeven advies.
 
-### Risicoclassificatie
+#### Risicoclassificatie
 - **A**: Geen risico
 - **B** & **C**: Kwaliteit goed/matig. Geen verder onderzoek noodzakelijk.
 - **D** & **E**: Kwaliteit slecht, verder onderzoek noodzakelijk. 
 
-### Betrouwbaarheid
+#### Betrouwbaarheid
 - Altijd **vastgesteld** via QuickScan
 Als er sprake is van **QuickScan**, wordt een classificatie toegekend op basis van de kwaliteit en verwachte levensduur.
 
-## 2. Funderingsonderzoek
+### 2. Funderingsonderzoek
 Als er sprake is van **Funderingsonderzoek**, wordt een classificatie toegekend op basis van de metingen of het door de expert afgegeven advies.
 
-### Risicoclassificatie
+#### Risicoclassificatie
 - **A**: Fundering is hersteld
 - **B**: Kwaliteit goed/matig, levensduur > 25 jaar
 - **C**: (Niet in gebruik)
 - **D**: Kwaliteit matig, levensduur > 10 jaar
 - **E**: Kwaliteit slecht, levensduur < 10 jaar
 
-### Betrouwbaarheid
+#### Betrouwbaarheid
 - Altijd **vastgesteld** via funderingsonderzoek
 
 ---
 
-## Overzicht betrouwbaarheidsscores
+### Overzicht betrouwbaarheidsscores
 
 | Type              | Omschrijving                                                      |
 |-------------------|-------------------------------------------------------------------|
 | *Indicatief*      | Op basis van generieke of modeldata zonder validatie              |
-| *Afgeleid*        | Afgeleid van nabijgelegen pand(en) binnen bouwkundige eenheid     |
+| *Afgeleid*        | Afgeleid van nabijgelegen pand(en) binnen bouwkundige eenheid of vergelijkbare eenheid in de straat     |
 | *Vastgesteld*     | Gebaseerd op concreet funderingsonderzoek of metingen             |
 
